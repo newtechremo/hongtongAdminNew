@@ -1,0 +1,11 @@
+export type AttendanceCompanyType = keyof typeof ATTENDANCE_COMPANY_TYPE;
+export enum ATTENDANCE_COMPANY_TYPE {
+  CONTRACTOR = 'CONTRACTOR',
+  PARTNER_COMPANY = 'PARTNER_COMPANY',
+  TONG_PLACE = 'TONG_PLACE',
+}
+export enum ATTENDANCE_COMPANY_TYPE_SWAGGER {
+  CONTRACTOR = '시공사',
+  PARTNER_COMPANY = '협력사',
+  TONG_PLACE = '현장',
+}

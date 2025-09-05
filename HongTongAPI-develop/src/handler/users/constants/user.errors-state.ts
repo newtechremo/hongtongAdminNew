@@ -1,0 +1,11 @@
+export enum CreateShortLinkUserErrorStateEnum {
+  CONFLICT_ACCOUNT,
+  CONFLICT_ACCOUNT_TO_OTHER_TONG_PLACE_PARTICIPATED,
+  CONFLICT_ACCOUNT_TO_THIS_TONG_PLACE_PARTICIPATED,
+}
+
+export enum CreateShortLinkUserErrorStateSwaggerEnum {
+  CONFLICT_ACCOUNT = '이미 가입된 계정입니다.',
+  CONFLICT_ACCOUNT_TO_OTHER_TONG_PLACE_PARTICIPATED = '다른 현장에 참여중인 계정입니다.',
+  CONFLICT_ACCOUNT_TO_THIS_TONG_PLACE_PARTICIPATED = '해당 현장에 참여중인 계정입니다.',
+}

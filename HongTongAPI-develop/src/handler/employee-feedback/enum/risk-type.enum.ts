@@ -1,0 +1,40 @@
+export enum RiskTypeEnum {
+  ENTANGLEMENT,
+  FALLING,
+  DROPPING,
+  TOPPING,
+  COLLISION,
+  STABBING,
+  CUTTING,
+  COLLAPSE,
+  ELECTRIC_SHOCK,
+  FIRE,
+  OTHERS,
+}
+export const RiskTypeNumberKeyEnum = {
+  0: '협착',
+  1: '추락',
+  2: '낙하',
+  3: '전도',
+  4: '충돌',
+  5: '찔림',
+  6: '베임',
+  7: '붕괴',
+  8: '감전',
+  9: '화재',
+  10: '기타',
+} as const;
+export enum RiskTypeForSwaggerEnum {
+  '협착',
+  '추락',
+  '낙하',
+  '전도',
+  '충돌',
+  '찔림',
+  '베임',
+  '붕괴',
+  '감전',
+  '화재',
+  '기타',
+}
+export type RiskType = keyof typeof RiskTypeNumberKeyEnum;

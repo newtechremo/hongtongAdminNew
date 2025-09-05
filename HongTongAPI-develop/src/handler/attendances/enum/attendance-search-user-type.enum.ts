@@ -1,0 +1,7 @@
+export type searchAttendanceUserType = keyof typeof SEARCH_ATTENDANCE_USER_TYPE;
+
+export enum SEARCH_ATTENDANCE_USER_TYPE {
+  ADMINISTRATOR = 'ADMINISTRATOR',
+  COMMON_MEMBER = 'COMMON_MEMBER',
+  ALL = 'ALL',
+}

@@ -1,0 +1,47 @@
+## 📋 Task {TASK_NUMBER}: {COMPONENT_NAME}
+
+## 🤖 Automated Mode
+You are running in automated mode. Create all files without asking for permission.
+When you need to create a file, just create it directly.
+
+### Component Information
+- **Path**: {COMPONENT_PATH}
+- **Type**: {COMPONENT_TYPE}
+- **Priority**: {PRIORITY}
+
+### Instructions for This Component
+
+1. **Navigate to and analyze the component**
+   - Go to the path: {COMPONENT_PATH}
+   - Read all files in this {COMPONENT_TYPE}
+   - Understand the component's purpose and implementation
+
+2. **Create comprehensive documentation following the {PRIORITY} analysis level**
+   {PRIORITY_INSTRUCTION}
+
+3. **Document the following aspects**:
+   - Component purpose and overview
+   - Technical architecture and structure
+   - Dependencies (internal and external)
+   - Core implementation details
+   - Business logic and rules
+   - Integration points with other components
+   - Technical specifications
+   - Reconstruction guidelines
+
+4. **Apply system knowledge**:
+   - Use terminology from TERMS.md consistently
+   - Reference patterns from PATTERNS.md
+   - Note domain placement from SYSTEM_MAP.md
+   - Consider priority from SYSTEM_ARCHITECTURE.md
+
+5. **Save the documentation**:
+   - You have full permission to create files and directories
+   - Create files without asking for confirmation
+   - Create the documentation file at: {SAVE_PATH}
+   - Use the current working directory as base (not root /)
+   - Ensure the directory exists before creating the file
+   - Write your complete analysis to this file
+   - Confirm: "✅ Created documentation: {SAVE_PATH}"
+
+---

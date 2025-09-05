@@ -1,0 +1,701 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>(전체) 개인정보수집이용및제공동의서 </title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 3px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.column-list {
+	display: flex;
+	justify-content: space-between;
+}
+
+.column {
+	padding: 0 1em;
+}
+
+.column:first-child {
+	padding-left: 0;
+}
+
+.column:last-child {
+	padding-right: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+    margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-block;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1.25em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(55, 53, 47, 1);
+}
+.highlight-gray {
+	color: rgba(120, 119, 116, 1);
+	fill: rgba(120, 119, 116, 1);
+}
+.highlight-brown {
+	color: rgba(159, 107, 83, 1);
+	fill: rgba(159, 107, 83, 1);
+}
+.highlight-orange {
+	color: rgba(217, 115, 13, 1);
+	fill: rgba(217, 115, 13, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 145, 47, 1);
+	fill: rgba(203, 145, 47, 1);
+}
+.highlight-teal {
+	color: rgba(68, 131, 97, 1);
+	fill: rgba(68, 131, 97, 1);
+}
+.highlight-blue {
+	color: rgba(51, 126, 169, 1);
+	fill: rgba(51, 126, 169, 1);
+}
+.highlight-purple {
+	color: rgba(144, 101, 176, 1);
+	fill: rgba(144, 101, 176, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(212, 76, 71, 1);
+	fill: rgba(212, 76, 71, 1);
+}
+.highlight-gray_background {
+	background: rgba(241, 241, 239, 1);
+}
+.highlight-brown_background {
+	background: rgba(244, 238, 238, 1);
+}
+.highlight-orange_background {
+	background: rgba(251, 236, 221, 1);
+}
+.highlight-yellow_background {
+	background: rgba(251, 243, 219, 1);
+}
+.highlight-teal_background {
+	background: rgba(237, 243, 236, 1);
+}
+.highlight-blue_background {
+	background: rgba(231, 243, 248, 1);
+}
+.highlight-purple_background {
+	background: rgba(244, 240, 247, 0.8);
+}
+.highlight-pink_background {
+	background: rgba(249, 238, 243, 0.8);
+}
+.highlight-red_background {
+	background: rgba(253, 235, 236, 1);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(120, 119, 116, 1);
+	fill: rgba(120, 119, 116, 1);
+}
+.block-color-brown {
+	color: rgba(159, 107, 83, 1);
+	fill: rgba(159, 107, 83, 1);
+}
+.block-color-orange {
+	color: rgba(217, 115, 13, 1);
+	fill: rgba(217, 115, 13, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 145, 47, 1);
+	fill: rgba(203, 145, 47, 1);
+}
+.block-color-teal {
+	color: rgba(68, 131, 97, 1);
+	fill: rgba(68, 131, 97, 1);
+}
+.block-color-blue {
+	color: rgba(51, 126, 169, 1);
+	fill: rgba(51, 126, 169, 1);
+}
+.block-color-purple {
+	color: rgba(144, 101, 176, 1);
+	fill: rgba(144, 101, 176, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(212, 76, 71, 1);
+	fill: rgba(212, 76, 71, 1);
+}
+.block-color-gray_background {
+	background: rgba(241, 241, 239, 1);
+}
+.block-color-brown_background {
+	background: rgba(244, 238, 238, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 236, 221, 1);
+}
+.block-color-yellow_background {
+	background: rgba(251, 243, 219, 1);
+}
+.block-color-teal_background {
+	background: rgba(237, 243, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(231, 243, 248, 1);
+}
+.block-color-purple_background {
+	background: rgba(244, 240, 247, 0.8);
+}
+.block-color-pink_background {
+	background: rgba(249, 238, 243, 0.8);
+}
+.block-color-red_background {
+	background: rgba(253, 235, 236, 1);
+}
+.select-value-color-uiBlue { background-color: rgba(35, 131, 226, .07); }
+.select-value-color-pink { background-color: rgba(245, 224, 233, 1); }
+.select-value-color-purple { background-color: rgba(232, 222, 238, 1); }
+.select-value-color-green { background-color: rgba(219, 237, 219, 1); }
+.select-value-color-gray { background-color: rgba(227, 226, 224, 1); }
+.select-value-color-transparentGray { background-color: rgba(227, 226, 224, 0); }
+.select-value-color-translucentGray { background-color: rgba(255, 255, 255, 0.0375); }
+.select-value-color-orange { background-color: rgba(250, 222, 201, 1); }
+.select-value-color-brown { background-color: rgba(238, 224, 218, 1); }
+.select-value-color-red { background-color: rgba(255, 226, 221, 1); }
+.select-value-color-yellow { background-color: rgba(253, 236, 200, 1); }
+.select-value-color-blue { background-color: rgba(211, 229, 239, 1); }
+.select-value-color-pageGlass { background-color: undefined; }
+.select-value-color-washGlass { background-color: undefined; }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="6b258ede-cef7-4351-8eb5-81bd2692e764" class="page sans"><header><h1 class="page-title">(전체) 개인정보수집이용및제공동의서 </h1><p class="page-description"></p></header><div class="page-body"><p id="f27b5936-f84c-451a-9502-588c99fbd75f" class="">
+</p><p id="67db8057-0ec6-4f6a-9b7c-ab3e82d8ec29" class="">
+</p><h3 id="09b6bbbe-717f-4d42-a662-30856f95915f" class="">[ 개인정보 취급방침 ]</h3><p id="3690d218-7871-4476-8a0d-9e2460e5db62" class="">
+</p><p id="20487aaa-d2d2-4daa-b9ce-b80f1cbc8204" class="">㈜통하는사람들(이하 ‘회사’)는 정보통신망 이용촉진 및 정보보호 등에 관한 법률(이하’정보통신망법’)과 개인정보 보호법 등 국내 관련 법령을 준수합니다,</p><p id="cb83b420-75a2-4d71-9c1f-1f91c49f232c" class="">㈜통하는사람들의 서비스 ‘현장통 2.0’의 회원 가입을 신청하시는 이용자에게 개인정보의 수집항목 및 이용목적, 개인정보의 보유 및 이용기간 등에 대하여 아래와 같이 안내드립니다.</p><h3 id="c9ef455f-9be3-425a-bb7f-d09bfcf2ee12" class=""><strong>제1조 개인정보의 처리 목적</strong></h3><p id="3623c2b8-d5a9-40c0-90c3-23e474335315" class="">가. 회사는 기본적으로 아래 목적 달성을 위해 개인정보를 처리합니다. 단, 법률에서 요구하는 의무 사항을 이행하기 위해서는 정보주체의 동의없이 개인정보를 처리할 수 있습니다. <br/><br/>나. <br/><strong>[동의가 필요한 개인정보 처리 목적]</strong></p><p id="0a06dbbb-85ce-4eb9-9e1b-aabd3e1835b2" class="">①가입의사 확인 :  회원가입, 부가서비스 등 가입의사 확인 및 계약 체결</p><p id="3d002634-8889-4d9b-a98f-af6476d12949" class="">②회원인증 : 회원의 본인 식별 및 본인인증 수단 제공</p><p id="9afadbd7-6e58-49d0-8777-9f6ab5ef9bd3" class="">③현장가입 : 특정 현장 가입시 필요한 회원의 본인 식별 및 경력 정보 제공, 현장 근무 계약 체결</p><p id="e131ee96-abc5-4404-8e72-eb5cf436d7e9" class="">④위치정보의 제공: 위급사이렌 발동시 해당현장에 출근한 모든 작업자의 위치정보를 30초에 1번씩 받는 등</p><p id="475ac4b8-e731-4f76-a4a5-b05def0aefc7" class="">⑤기타 관행상 회사의 서비스 운영에 필요한 활동</p><p id="2ce1f3b2-061f-4048-8b92-bb4cb5f22e64" class="">
+</p><p id="ee8fdb77-72a2-443d-82f9-7c5a45efe019" class="">다. 회사는 위 기본 목적과 별개로, 정보주체로부터 별도의 동의를 얻은 경우 해당 목적의 이행을 위해 개인정보를 이용할 수 있습니다.  </p><p id="c255d3b4-de0c-46a0-8bcb-de9639b3db25" class="">①신규 서비스에 대한 소식 전달</p><p id="c341bbdc-2a4e-4efd-b599-3ea3106f65c8" class="">②상품 권유 혹은 이벤트 참여 제안</p><p id="45e651b6-ac68-4a64-b44c-02e655727a3e" class="">③광고성 정보의 송ㆍ수신(이메일, 문자, 앱푸시 등)</p><p id="d7ec24fc-7b8d-41fa-8150-4df5d97fe7b8" class=""><mark class="highlight-default">④관행상 마케팅 행위로 간주되는 활동</mark></p><p id="a4586753-c94c-4f9f-867b-fd4c2ecd8b92" class=""><mark class="highlight-default">⑤사용자가 근무할 소속 회사와 현장 운영 회사 및 관계회사에 제출할 신규채용자 교육이수 및 보호구 수령확인서 작성, 신규근로자 건강문진표 작성, 안전관리 서약서 작성, 개인정보 수집.이용 및 제공 동의서 작성 제공 등 근로와 관련된 목적  </mark></p><p id="24ab042b-2955-4841-85f7-6529112edc17" class=""><mark class="highlight-default">⑥</mark><mark class="highlight-default">서비스 방문 및 이용 기록의 분석과 서비스 이용에 대한 통계 등을 기반으로 맞춤형 서비스 제공 및 기존 서비스 개선, 신규 서비스 요소 개발 (근로자 경력관리, 문서자동작성 서비스 및  교육서비스, 근로자 건강관리 서비스, 애플리케이션 “현장통2.0)” 서비스 알고리즘 개발(학습용) 등 서비스 이용 환경 구축</mark><mark class="highlight-default">과 관련된 목적</mark></p><p id="2a492306-f617-4665-9241-eb2580d74249" class="">⑦과학적 연구, 통계작성, 공익적 기록보존을 위한 목적<div class="indented"><ol type="1" id="9f0b1c6e-8356-4c05-ad2f-0e9d2d9a83f3" class="numbered-list" start="1"><li>공공의 이익을 해치지 않는 목적에 대해서 익명화 및 비식별화를 적용한 데이터</li></ol><ol type="1" id="25854258-5c36-4d50-af01-0f8aacbabfe8" class="numbered-list" start="2"><li>개인정보의 침해의 우려가 없는 데이터</li></ol><ol type="1" id="b9831329-fde7-44d2-ae30-32af039ae97a" class="numbered-list" start="3"><li>개인을 특정할 수 없는 데이터</li></ol></div></p><p id="56d24ad6-6987-4dc0-a1c8-5d2d2923390c" class=""><mark class="highlight-default">⑧ 부정 이용(거래) 등의 법령 및 이용약관을 위배하거나 부정 이용 행위를 포함하여 서비스의 원활한 운영에 지장을 주는 이용자에 대한 제한 조치 및 제재, 계정도용 및 부정거래 방지, 약관 개정 등의 고지사항 전달, 분쟁조정을 위한 기록 보존, 민원처리 등 이용자 보호 및 서비스 운영</mark></p><ol type="1" id="7108cf21-5113-4160-ac35-84876e93d042" class="numbered-list" start="1"><li><mark class="highlight-default">특정 금융거래정보의 보고 및 이용 등에 관한 법률 상의 고객 확인 의무 및 강화된 고객 확인 수행</mark></li></ol><ol type="1" id="1fc15620-74bb-4eab-b95b-1afe8e5c6364" class="numbered-list" start="2"><li><mark class="highlight-default">광고성 정보 제공 등 마케팅 및 프로모션 소식 전달, 이벤트 정보 및 참여기회 제공</mark></li></ol><ol type="1" id="0633374b-0cf2-4ea3-b163-7b6600f909e4" class="numbered-list" start="3"><li><mark class="highlight-default">서비스 이용기록과 접속 빈도 분석, 서비스 이용에 대한 통계, 서비스 분석 및 통계에 따른 맞춤 서비스 제공 및 광고 게재</mark></li></ol><ol type="1" id="f78c23bb-b79d-4611-9a89-2a2cca69dfd0" class="numbered-list" start="4"><li><mark class="highlight-default">보안, 프라이버시, 안전 측면에서 이용자가 안심하고 이용할 수 있는 서비스 이용환경 구축</mark></li></ol><p id="737084f7-7427-4f89-a7d4-c699e0d6b643" class="">
+</p><p id="c573c828-a6c5-442e-96c2-a7502f4c87b3" class="">라.<strong> </strong>[동의가 필요하지 않은 개인정보 처리 목적]</p><p id="7c5ac192-9edc-4478-8283-38257c11867c" class="">① 계약의 체결 및 이행 : 서비스 약관 체결 및 부가 서비스 가입 시 약관에 따른 회사의 의무 이행</p><p id="922c5b3a-354a-4b74-9f9e-2312e122b549" class="">② 고객관리 : 서비스 운영과 관련한 문의의 신청, 접수, 답변 등 의사소통 진행</p><p id="4feea3e9-1a12-48d4-bc8f-d2937db0671b" class="">③ 서비스운영 : 서비스 부정이용 방지를 위한 조치, 서비스의 개선, 질적 향상을 위한 분석, 행태정보를 이용한 개인 맞춤형 서비스 설계 및 제공, 제휴 서비스 연계, 위탁 업무의 수행</p><p id="373447ae-277c-4899-b5d6-500ebb28ce78" class="">
+</p><h3 id="e9d1bbe8-b035-4642-9d35-f32ddd695b24" class="">제2조 처리하는 개인정보의 항목</h3><p id="c1468e23-8ad5-4f2e-9363-d5f2d2d4481b" class="">가. 회사는 제1조에 명시한 목적 달성 및 서비스 이용약관에 명시한 회사의 의무 사항을 이행하기 위해 개인정보를 처리하며 각 서비스 제공 절차별 처리하는 개인정보의 항목과 그 이용 및 보유기간은 아래에 명시하는 바와 같습니다. </p><p id="4f37e2d9-dbd4-4b9d-9d6f-47932d41abc8" class=""><mark class="highlight-default"><strong>① 현장통 2.0 사용자 앱 </strong></mark></p><ol type="1" id="e19a003c-5438-4386-a0a3-0c7406381498" class="numbered-list" start="1"><li>회원정보 : 회원 탈퇴 시까지<ul id="41b7fdeb-c57a-4be3-9a13-11c74f01bddb" class="bulleted-list"><li style="list-style-type:disc">전화번호로 가입: [필수] <mark class="highlight-default">이름, 전화번호, 성별, 생년월일, 국적</mark></li></ul><ul id="e65bb3ca-cdf7-47f2-a79a-b614c9e13528" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">[선택] 혈액형, 흡연량, 음주량, 혈압, 기저질환유무 (단 현장 가입 시 필수 사항이 된다)</mark></li></ul></li></ol><ol type="1" id="a7fafd9e-c2d4-4621-ab8f-fa81c9f2978c" class="numbered-list" start="2"><li>본인확인정보 : 회원 탈퇴 시까지<ul id="aadd9ce0-84ae-45bb-9957-7e99d7002daf" class="bulleted-list"><li style="list-style-type:disc">전<mark class="highlight-default">화번호 인증으로 본인확인 : 생년월일, 성별, 이름, 휴대폰번호</mark></li></ul></li></ol><ol type="1" id="9ccc8774-6413-4ee2-ab71-b1c0d47871cb" class="numbered-list" start="3"><li><mark class="highlight-default">개인서류정보: 회원 탈퇴 시까지</mark><ul id="0033edcf-7fe7-465c-886b-5bc31ec40f8b" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">내국인인 경우, 주민등록증, 여권번호, 운전면허번호, </mark></li></ul><ul id="e3e7650b-b5b5-4919-b8df-15add43159db" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">외국인인 경우,  외국인 등록증 또는 여권앞면, </mark></li></ul><ul id="3a594986-07a3-4e49-9c71-7354c395bd91" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">각종 자격 인증서류: 보건안전교육증, 건설기계조종사면허증, 자격증, 장비등록증, 장비검사증, 장비보험증, 통장사본, 자동차등록증 및 개인이 개별 등록한 서류</mark></li></ul><p id="d27a759b-0688-4d1e-86ba-e68dbd3d1677" class="">
+</p></li></ol><ol type="1" id="47c14a19-33f4-4675-b2c4-2a5de2c6d197" class="numbered-list" start="4"><li><mark class="highlight-default">관리자의 현장등록정보: 현장통 개설시 필요한 정보, 현장 종료 후 3년까지 </mark><ul id="11ea8b44-b7b1-480b-9244-a45c779b05d5" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">현장명, 회사명, 공사기간, 현장주소, 현장전화번호, 공사금액, 사업자등록증, 통장사본</mark></li></ul><p id="ebf773ef-781f-4e22-9040-5a0f860df6b7" class=""><mark class="highlight-default"> </mark></p></li></ol><ol type="1" id="c3c22689-0489-41f5-b3a8-4225f6e96e07" class="numbered-list" start="5"><li><mark class="highlight-default">근로자의 </mark><mark class="highlight-default">현장정보: 현장 출근 근로자로 등록된 시점부터 현장의 종료 후 3년</mark><mark class="highlight-default">까지</mark><ul id="0ee8da5e-5c4a-4b71-b52f-6a7b884edfa8" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">개인정보: 이름, 전화번호, 성별, 생년월일, 국적,</mark></li></ul><ul id="795a8bca-9a3d-4c35-9ff4-8e17662d228a" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">소속정보: 회사명, 팀, 직책직종</mark></li></ul><ul id="f009c066-3845-4695-a788-29df5f81b84c" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">비상연락처정보: 비상 연락 등록된 이름, 성별, 연락처, 관계 정보,</mark></li></ul><ul id="1b9bedd2-4372-4894-97a2-0ab4250367f0" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">건강정보의 혈액형, 흡연량, 음주량, 혈압, 기저질환유무, 산업안전보건법상 건강진단내역, CCTV/바디캠/드론 영상정보</mark></li></ul><ul id="18095133-15da-480a-9ec5-4c7580202a18" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">개인이 업로드 등록한 서류: 자격증, 교육정보(수료증 등)</mark></li></ul></li></ol><p id="e70a843c-3214-4536-972b-6850d84ffb3a" class="">
+</p><p id="b24c4649-9da4-4743-80c1-34c8b0f96d45" class=""><mark class="highlight-default"><strong>② 현장통 2.0 의 PC관리자 (안전관리자) 웹사이트  </strong></mark></p><ol type="1" id="dbc97027-13ca-441a-bb39-3b7240c4f0a8" class="numbered-list" start="1"><li><mark class="highlight-default">회원</mark>정보 : 회원 탈퇴 시까지<ul id="1e814556-ad99-4e7a-9fb8-4b947b574401" class="bulleted-list"><li style="list-style-type:disc">전화번호로 가입: [필수] <mark class="highlight-default">이름, 전화번호, 성별, 생년월일, 국적</mark></li></ul><ul id="e58876bf-c0ab-4a3c-85d6-bb34c6ed113b" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">[선택] 혈액형, 흡연량, 음주량, 혈압, 기저질환유무 (단 현장 가입 시 필수 사항이 된다)</mark></li></ul></li></ol><ol type="1" id="b33975bc-8b0c-4488-aa4a-2d561c3fe7ae" class="numbered-list" start="2"><li>본인확인정보 : 회원 탈퇴 시까지<ul id="32f160a9-4ebb-4daa-8a51-1a1bc0685602" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">전화번호 인증으로 본인확인 : 생년월일, 성별, 이름, 휴대폰번호</mark></li></ul></li></ol><ol type="1" id="b50790c0-70c6-4c8c-bec3-c82e9be6c01b" class="numbered-list" start="3"><li><mark class="highlight-default">개인서류정보: 회원 탈퇴 시까지</mark><ul id="bef7266f-7e79-47e5-b81d-806a6f70ccd1" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">내국인인 경우, 주민등록증, 여권번호, 운전면허번호, </mark></li></ul><ul id="729a2089-c874-4002-bbee-fae1c85c9900" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">외국인인 경우,  외국인 등록증 또는 여권앞면, </mark></li></ul><ul id="b5fd4139-ec5f-43d6-889c-a512bf7b69aa" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">각종 자격 인증서류: 보건안전교육증, 건설기계조종사면허증, 자격증, 장비등록증, 장비검사증, 장비보험증, 통장사본, 자동차등록증 및 개인이 개별 등록한 서류</mark></li></ul><p id="42fbed49-36db-4d91-92ca-5a619d97b071" class="">
+</p></li></ol><ol type="1" id="c99a36bc-6480-44dc-bb95-903215e7ba75" class="numbered-list" start="4"><li><mark class="highlight-default">관리자의 현장등록정보: 현장통 개설시 필요한 정보, 현장 종료 후 3년까지 </mark><ul id="419afb21-572f-47b8-ba8d-13682003fe8c" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">현장명, 소속 회사명, 공사기간, 현장주소, 현장전화번호, 공사금액, 사업자등록증, 통장사본</mark></li></ul><ul id="721e85e1-0f34-4ee5-b538-41dae1a3518f" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">현장 결제 카드정보</mark></li></ul></li></ol><p id="a2cb61e3-c089-45ac-ba43-97d38ee32892" class="">
+</p><p id="64860c91-0d57-449e-bace-91700f3a037b" class=""><mark class="highlight-default">나. 현장통2.0은 제3자로부터 개인정보를 제공받을 수 있습니다. 이 때, 제공에 대한 동의 책임은 제공자에게 있습니다. 현장통2.0은 제휴처 혹은 업무 위탁 관계자 외의 제3자로부터 정보주체의 동의와 무관하게 제공받은 개인정보에 대해서는 그 수령 사실을 알릴 것입니다.</mark></p><p id="0b8011c7-7dbd-4987-8f5f-aba3a3e51777" class=""><mark class="highlight-default">다. 회사의 서버에 설치된 자동 수집 장치는 회원이 서비스를 이용하는 과정에서 통신정보(MAC address, IP address), 기기정보(모델명, 사양, 단말기고유식별자, 유저고유식별자, 광고식별자, 연계식별자), OS정보(OS명, 버전)를 자동으로 수집할 수 있습니다. </mark><mark class="highlight-default"><strong>해당 정보는 서비스의 원활한 운영과 제공을 위해 회원의 개인정보와 결합하여 이용</strong></mark><mark class="highlight-default">됩니다.</mark></p><p id="13cc19de-8ca1-4cb7-a895-657f05298f6a" class="">
+</p><h3 id="d0069699-a730-4ff5-98b7-7b92d6f69b57" class=""><strong>제3조 개인정보의 처리 및 보유기간</strong></h3><p id="3a735ed5-a680-416f-a01f-d79590befda5" class="">가. 회사는 이용자로부터 동의받아 처리하는 개인정보는 “개인정보 수집 및 이용 동의” 시 안내한 기간에 따릅니다. 그러나, 제3자로부터 제공받거나 위탁받은 개인정보는 제3자가 고지한 기간에 따라 보유합니다. </p><p id="f462d0d3-065d-4b88-87e2-939da564c9ed" class="">나. 회사가 직접 수집하여 처리하는 개인정보의 보유기간은 본 처리방침의 “제2조 처리하는 개인정보의 항목”을 확인하여 주시기 바랍니다.</p><p id="5ce0b0c1-d826-4b91-ba10-560b29b05e0a" class="">다. 개인정보의 보유기간내 개인정보의 이용 목적이 달성되는 경우에는 회사는 지체없이 해당 개인정보를 파기합니다. 단, 아래에서 안내하는 바에 따라 다른 목적의 이행을 위해서 동의없이 보존될 수 있습니<mark class="highlight-default">다. 이 경우 해당 정보는 분리된 환경에 보관하며 해당 목적의 이행에 한하여 처리 됩니다.</mark><div class="indented"><p id="6fdb8b18-89c2-4224-bdfc-faf9b3258892" class=""><mark class="highlight-default">① </mark><mark class="highlight-default">법령에서 정한 바에 따라 의무로 보존하여야 하는 경우 </mark><div class="indented"><ol type="1" id="95e3a2a2-30e0-4639-9345-a260ead01360" class="numbered-list" start="1"><li><mark class="highlight-default">전자상거래 등에서의 소비자보호에 관한 법률</mark><ul id="d33d5c0a-0deb-4ec3-abc3-e9f56321997a" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">표시/광고에 관한 기록 : 6개월</mark></li></ul><ul id="30a2c1d2-e673-4785-8cdd-5c1fb8e88a3f" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">계약 또는 청약 철회 등에 관한 기록 : 5년</mark></li></ul><ul id="a8b65802-61ad-4867-8ed2-1021a10deb34" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">소비자의 불만 또는 분쟁 처리에 관한 기록 : 3년</mark></li></ul></li></ol><ol type="1" id="d762db3a-2d27-44e7-8d4b-0b7d0359f352" class="numbered-list" start="2"><li><mark class="highlight-default">국세기본법 및 지방세기본법 </mark><ul id="68fe6a1b-df53-4778-bc3d-b80f24bedf6b" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">장부 및 증거서류 : 5년 </mark></li></ul></li></ol><ol type="1" id="e7ec09c4-4cd7-4d81-9fc5-8f52207f6463" class="numbered-list" start="3"><li><mark class="highlight-default">위치정보의 보호 및 이용 등에 관한 법률</mark><ul id="8df2af62-85c4-465d-8123-74bba1877bfe" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">개인위치정보에 관한 기록 : 6개월</mark></li></ul></li></ol><ol type="1" id="e3f2fb85-ecdc-42fd-87cf-1645669ff6f9" class="numbered-list" start="4"><li><mark class="highlight-default">통신비밀보호법 제15조</mark><ul id="45bc693e-bcfd-4e56-b275-23cf8cb7c88d" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">서비스 이용 기록 : 3개월</mark></li></ul><ul id="3312c833-1f46-40b9-aed1-a3ca7ed69e16" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">가입자 전기통신일시, 개시·종료시간, 상대방 가입자번호, 사용도수, 발신기지국 위치추적자료 : 1년</mark></li></ul><ul id="1509b8af-fead-4097-9ddf-6e557bc8ad13" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-default">방문(로그)에 관한 기록: 1년</mark></li></ul></li></ol></div></p><p id="e5350000-f93e-4577-92e0-fcb06678cc95" class=""><mark class="highlight-default">② 형의 기소와 </mark>재판에 필요한 정보로써 법원이 요구하는 경우</p><p id="736d6e65-3537-4480-993d-e5207f30ac6a" class="">③ 계약의 미 이행, 채무의 정산을 위한 증거로 필요한 경우</p></div></p><h3 id="4da28af0-2b7d-4eb2-acc8-c71ec09e9e6c" class=""><strong>제4조 개인정보 제3자 제공에 관한 사항</strong></h3><p id="e3a3d96d-3dc6-4ae7-a410-53b75573319f" class="">가.  회사는 기본적으로 이용자의 개인정보를 제3자에게 제공하지 않습니다. 그러나, 아래에서 안내하는 내용에 따라 개인정보를 제3자에게 제공할 수 있습니다.<div class="indented"><p id="24c105d9-7595-4588-b4d3-60cea433d5c0" class="">①개인정보 제3자 제공에 대하여 정보주체가 동의한 경우</p><p id="457b9e8b-d9dc-48f2-9c78-ecd12d4b33ed" class="">②서비스 제공에 따른 요금 정산을 위하여 필요한 경우</p><p id="da0d05eb-8473-4b70-b8a4-e3c814e49437" class="">③회사가 제공하는 서비스를 통하여 거래가 성사된 경우, 거래 당사자간의 원활한 의사소통을 위하여 관련된 정보를 필요한 범위 내에서 거래 당사자에게 제공하는 경우</p><p id="3bb028ce-b86b-4860-8c6f-85fed05d5b44" class="">④통계작성, 학술연구나 시장조사를 위해 특정 개인을 식별할 수 없는 형태로 가명처리하여 제공하는 경우</p><p id="e8e9c7b8-500f-40e7-9a56-636e4b6678d7" class="">⑤법령에서 정한바에 따라 의무로 제공해야 하는 경우</p><p id="e06b492f-af6f-4977-8c35-ea8add1bfdfe" class="">⑥재난, 감염병, 신체상 급박한 위험, 정보주체 혹은 제3자의 재산 피해 등 개인정보 보호위원회에서 긴급한 경우로 정한 상황에 대해 관계자의 개인정보 열람 혹은 제공이 요구되는 경우</p></div></p><p id="2a006890-0e07-444f-a31d-a83b4e195ac6" class="">나. 상기사항에 의해 개인정보를 제공하는 경우에도 본래의 수집∙이용 목적에 반하여 무분별하게 정보가 제공되지 않도록 최대한 노력하겠습니다.</p><p id="cd48ef7f-4d8a-49b5-930d-088a707b4c06" class=""><mark class="highlight-default">다. 회사는 개인정보를 다음의 제3자에게 제공합니다.</mark></p><p id="5f1bc4bd-b833-45a9-8469-469d11682bce" class=""><mark class="highlight-yellow_background">① 회사는 “(주)리모”에게 서비스 이용 기록 또는 수집 된 개인정보를 소프트웨어 개발 및 시스템 운영 목적을 위해 회원 탈퇴 시, 서비스 종료 시 혹은 위탁 계약 종료 시까지 제공합니다.</mark></p><p id="83ce2f14-dfdd-4ab0-aa44-214047195922" class=""><mark class="highlight-yellow_background">② 회사는 “(주)토스페이먼츠”에게 이름, 이메일, 전화번호, 카드 결제 정보, 간편 결제 정보를 결제처리(신용카드, 무통장 입금 및 기타 결제수단) 목적을 위해 회원 탈퇴 시, 서비스 종료 시 혹은 위탁 계약 종료 시까지- 부정이용 방지를 위한 고객 식별정보 (CI, DI)는 탈퇴 DB에서 6개월 후 삭제.- 거래기록 보존을 위해 소비자 식별정보(CI, DI), 결제, 취소환불 및 배송 정보는 5년간 보관(전자상거래 등에서의 소비자보호에 관한 법률)까지 제공합니다.</mark></p><p id="63860e7a-5ea4-4eef-9066-41ee9c1c0658" class=""><mark class="highlight-yellow_background">③ 회사는 “(주)건설인이인정하는사회”에게 서비스 이용 기록 또는 수집된 개인 정보를 현장 영업 관리, 근로자 통계 및 관리 목적을 위해 회원 탈퇴 시, 서비스 종료 시 혹은 위탁 계약 종료 시까지 제공합니다.</mark></p><p id="45f6af99-2a95-4c20-985a-a86192738ebe" class=""><mark class="highlight-yellow_background">④ 회사는 “Amazon Web Services Inc.”에게 서비스 이용 기록 또는 수집된 개인 정보를 현장 영업 관리, 근로자 통계 및 관리 목적을 위해 회원 탈퇴 시, 서비스 종료 시 혹은 위탁 계약 종료 시까지 제공합니다.</mark></p><p id="5916a382-1917-4c34-8b84-0db517f9748f" class=""><mark class="highlight-yellow_background">⑤ 회사는 “구글(Geolocation services API)애플(Apple inc.)”에게 서비스 이용 기록 또는 수집된 개인 정보를 현장 영업 관리, 근로자 통계 및 관리 목적을 위해 회원 탈퇴 시, 서비스 종료 시 혹은 위탁 계약 종료 시까지 제공합니다.</mark></p><p id="18eb5dc2-122e-4324-92e4-e9096295186b" class="">
+</p><p id="e01a96bc-1986-4789-8a3a-bfc812fba8ff" class="">[취급위탁현황]</p><table id="edaadc2b-8fe4-47c5-9faf-93fe5ab66f04" class="simple-table"><tbody><tr id="c63b5f8a-38a0-4cdd-85f8-40c6c3fe84b3"><td id="pAcu" class="">업체명</td><td id="TwYz" class="">제공하는 항목</td><td id="]]Ja" class="">제공받는 자의 이용목적</td><td id="?Rfo" class="">보유 및 이용기간</td></tr><tr id="afa00b0a-277c-40a2-9cb0-c2d5c5ca5670"><td id="pAcu" class="">(주)리모</td><td id="TwYz" class="">서비스 이용 기록 또는 수집된 개인 정보</td><td id="]]Ja" class="">소프트웨어 개발 및 시스템 운영</td><td id="?Rfo" class="">회원 탈퇴 시, 서비스 종료 시 혹은 위탁 계약 종료 시까지</td></tr><tr id="1fc690bc-8210-4a8f-9b9c-7e9deaef4fbe"><td id="pAcu" class="">(주)토스페이먼츠</td><td id="TwYz" class="">이름, 이메일, 전화번호, 카드결제 정보, 간편결제 정보</td><td id="]]Ja" class="">결제처리(신용카드, 무통장 입금 및 기타 결제수단)</td><td id="?Rfo" class="">회원 탈퇴 시, 서비스 종료 시 혹은 위탁 계약 종료 시까지- 부정이용 방지를 위한 고객 식별정보 (CI, DI)는 탈퇴 DB에서 6개월 후 삭제.- 거래기록 보존을 위해 소비자 식별정보(CI, DI), 결제, 취소환불 및 배송 정보는 5년간 보관(전자상거래 등에서의 소비자보호에 관한 법률)</td></tr><tr id="b76d051d-44fa-4f4d-84c4-8688e41760ff"><td id="pAcu" class="">(주)건설인이인정하는사회</td><td id="TwYz" class="">서비스 이용 기록 또는 수집된 개인 정보</td><td id="]]Ja" class="">현장 영업 관리, 근로자 통계 및 관리</td><td id="?Rfo" class="">회원 탈퇴 시, 서비스 종료 시 혹은 위탁 계약 종료 시까지</td></tr><tr id="55226d5c-f934-4da7-984f-8da84af7ff2a"><td id="pAcu" class="">Amazon Web Services Inc.</td><td id="TwYz" class="">서비스 이용 기록 또는 수집된 개인 정보</td><td id="]]Ja" class="">데이터 보관 및 시스템 운영</td><td id="?Rfo" class="">회원 탈퇴 시, 서비스 종료 시 혹은 위탁 계약 종료 시까지</td></tr><tr id="fccdace3-b9a5-4584-8af3-67c3024ad047"><td id="pAcu" class="">구글(Geolocation services API)애플(Apple inc.)</td><td id="TwYz" class="">서비스 이용 기록 또는 수집된 위치 정보</td><td id="]]Ja" class="">데이터 보관 및 시스템 운영</td><td id="?Rfo" class="">회원 탈퇴 시, 서비스 종료 시 혹은 위탁 계약 종료 시까지</td></tr></tbody></table><p id="53703559-7f2a-43e7-b4b1-3d7bb2fc6559" class="">
+</p><h3 id="0563140c-6bac-4243-9e5d-ce997a195f93" class=""><strong>제5조 개인정보처리의 위탁에 관한 사항</strong></h3><p id="c725274c-b359-493a-bfc1-e4b7408d64e9" class="">가. 회사는 양질의 서비스를 제공하기 위해 개인정보 처리를 제3자에게 위탁하여 처리할 수 있습니다. 위탁업무를 하는 경우에는 다음의 내용을 이용자에게 알리고 동의를 받으며, 어느 하나의 사항이 변경된 경우에도 동일합니다.</p><p id="e898c850-8ab4-4bd6-a1e6-da9dd9ea23da" class="block-color-red"><mark class="highlight-default">나. 회사는 정보통신서비스의 제공에 관한 계약을 이행하고 이용자의 편의 증진 등을 위하여 필요한 경우로서 본 개인정보처리방침 인터넷 홈페이지의 첫 화면 또는 첫 화면과 연결된 페이지를 통하여 공개하는 등 정보통신망법에서 정한 방법으로 공개함으로써 이용자께 고지 또는 동의 절차 없이 개인정보 수탁업체에게 처리를 위탁할 수 있습니다.</mark></p><p id="c9aff693-0aef-46c2-8905-ca1c1ed223b7" class="">다. 회사는 위탁계약 체결 시 위탁업무 수행목적 외 개인정보 처리금지, 기술적ㆍ관리적 보호조치, 재위탁 제한, 수탁자에 대한 관리ㆍ감독, 손해배상 등 책임에 관한 사항을 계약서 등 문서에 명시하고, 수탁자가 개인정보를 안전하게 처리하는 지를 감독하고 있습니다.</p><p id="33eccfef-2924-4644-97fa-28b039f298c7" class="">라. 위탁업무의 내용이나 수탁자가 변경될 경우에는 지체 없이 본 개인정보 처리방침을 통하여 공개합니다.</p><h3 id="6a657fce-6a06-4336-b1c6-499e77852fcb" class=""><strong>제6조 개인정보의 파기절차 및 파기방법</strong></h3><p id="b2f54075-430a-486d-b6b1-ba3918925f36" class="">가. 회사는 개인정보 보유기간의 경과, 이용목적 달성 등 개인정보가 불필요하게 되었을 때에는 지체없이 정보주체의 개인정보를 파기합니다. 개인정보는 저장 매체에 따라 복원이 불가능한 방법으로 파기합니다.<div class="indented"><p id="31920a28-db79-44c4-8eca-b3c068413aca" class="">① 전자적 파일 형태로 기록된 개인정보 : 기록을 재생할 수 없는 기술적 방법을 적용하여 파기합니다.</p><p id="11c4538d-bd41-4f64-9449-a7abb734aadc" class="">② 종이 문서에 기록된 개인정보 : 파쇄기를 사용하여 파쇄합니다.</p></div></p><p id="3e7aca0a-2ab3-4dc1-b9fc-a3070bb0d756" class="">나. 처리방침 <strong><span style="border-bottom:0.05em solid">“제3조 개인정보 처리 및 보유기간” 제3항</span></strong>에 따라 개인정보를 파기하지 않고 보존하여야 하는 경우에는 해당 개인정보를 일반 업무 용도로 접근하지 못하도록 분리보관 조치하고, 접근이 가능한 관리자를 별도 지정하여 관리할 것입니다. <div class="indented"><p id="b223ff79-0495-4f20-99f8-93467b3a37ad" class="">① 전자적 파일 형태로 기록된 개인정보 :  물리적 혹은 논리적으로 분리된 공간에 이관하여 보존합니다. 논리적으로 분리된 경우 접근통제 조치를 통해 무분별한 접근을 엄격히 제한합니다.</p><p id="4eba92da-3625-46f7-9955-12aeca3c832c" class="">② 종이 문서에 기록된 개인정보 : 잠금장치가 있는 보관함에 비치하여 보존하며, 해당 보관함에 접근하는 인원에 대한 모니터링 조치 등 통제 정책을 적용합니다.</p></div></p><p id="525af45b-4862-4042-9b7e-750f04e63cd4" class="">
+</p><h3 id="a64d3b3b-cc9c-4aef-9b01-d83597535802" class=""><strong>제7조 </strong>개인정보의 기술적/관리적 보호 대책</h3><p id="76a57d2d-9ecd-4453-bdf6-fb542a2ac08c" class="">가. 기술적 대책이용자의 개인정보 중 비밀번호 등 중요한 데이터는 암호화되어 저장되며, 개인정보는 이중 방화벽의 안전지대에 안전하게 보관되고 있습니다.</p><p id="d78fa763-ebf3-43af-946d-1272e0dbb719" class="">나. 관리적 대책회사는 개인정보관련 취급 직원은 담당자에 한정시키고 있고 이를 위한 별도의 비밀번호를 부여하여 정기적으로 갱신하고 있으며, 담당자에 대한 수시 교육을 통하여 개인정보취급방침의 준수를 강조하고 있습니다.</p><p id="62b4556f-c0b8-403a-831f-6f4adf4532ad" class="">다. 기타「개인정보보호법」「정보통신망 이용 촉진 및 정보보호에 관한 법률」에 의한 기술적, 관리적 대책을 준수합니다.</p><p id="211a6c37-a1c8-4cb4-94a2-772308bba246" class="">
+</p><h3 id="6855564c-7308-4c66-b662-9fadf1f68fa0" class=""><strong>제8조 개인정보 보호책임자에 관한 사항</strong></h3><p id="f931355c-7d3d-4867-b68d-67e51df847c7" class="">가. 회사는 개인정보 처리 및 보호와 관련한 업무의 총괄 책임자를 지정하고, 개인정보 처리와 관련하여 정보주체의 불만처리 및 피해구제 등을 위하여 아래와 같이 개인정보 보호책임자를 지정하고 있습니다.</p><figure class="block-color-gray_background callout" style="white-space:pre-wrap;display:flex" id="3aef29a4-6bcc-4ef1-9514-278421d201d0"><div style="font-size:1.5em"><span class="icon">💡</span></div><div style="width:100%">개인정보 보호책임자: 홍영대<br/>담당부서/직위: 기획전략<br/>전화번호:  02-3272-2302<br/></div></figure><p id="cd5c9809-24c3-4f54-aea0-47410e20ba98" class="">나. 이용자는 회사의 서비스를 이용하면서 발생한 모든 개인정보보호 관련 문의, 불만처리, 피해구제 등에 관한 사항을 개인정보 보호책임자 혹은 <span style="border-bottom:0.05em solid"><strong>제9조 개인정보 열람청구를 접수ㆍ처리하는 부서</strong></span>로 문의하실 수 있습니다. </p><p id="e5ceafec-7724-4512-b1a7-79eedff6ce04" class="">
+</p><h3 id="213bae18-73b7-4046-9e36-8a3d574edea9" class=""><strong>제9조 개인정보의 열람청구를 접수ㆍ처리하는 부서</strong></h3><p id="f91f50e1-29da-49a4-91bd-91b775c21e03" class="">가. 회사는 정보주체와의 원활한 의사소통을 위해 개인정보 열람청구를 접수하는 고객센터를 운영하고 있으며 연락처는 아래와 같습니다.</p><figure class="block-color-gray_background callout" style="white-space:pre-wrap;display:flex" id="382a7ff2-a2b3-4b0d-9dbd-cc4a35a71581"><div style="font-size:1.5em"><span class="icon">💡</span></div><div style="width:100%">1. 고객센터(전화) :  02-3272-2302</div></figure><p id="1ed02c3a-0ee9-49eb-a628-b33f175f54d9" class="">
+</p><h3 id="aa5da312-95aa-4cbf-b020-cbeb26797ec7" class=""><strong>제10조 권익침해 구제방법</strong></h3><p id="58bd7254-88b1-4c0c-a865-07e8bf9d57fb" class="">가. 개인정보에 관한 권익을 침해 당한 경우, 개인정보분쟁조정위원회, 한국인터넷진흥원 개인정보침해신고센터 등에 분쟁해결이나 상담 등을 신청할 수 있습니다. 이 밖에 기타 개인정보침해의 신고, 상담에 대해서는 아래의 기관에 문의하시기 바랍니다.</p><figure class="block-color-gray_background callout" style="white-space:pre-wrap;display:flex" id="93d46a03-1053-4bba-8808-af659735a40a"><div style="font-size:1.5em"><span class="icon">💡</span></div><div style="width:100%">1. 개인정보분쟁조정위원회 / 전화번호(☎️) : (국번없이) 1833-6972 / URL : www.kopico.go.kr<p id="f8f422b5-9844-4ebd-aa26-470e3b18546f" class="">2. 개인정보침해신고센터/ 전화번호(☎️) : (국번없이) 118 / URL : privacy.kisa.or.kr</p><p id="647d3c4f-382f-4282-885f-811404815c65" class="">3. 대검찰청 사이버수사과 / 전화번호(☎️) : (국번없이) 1301 / URL : www.spo.go.kr</p><p id="706ff6c6-fea7-4d19-927a-f19667181350" class="">4. 경찰청 사이버안전국 / 전화번호(☎️) : (국번없이) 182 / URL : ecrm.police.go.kr</p></div></figure><p id="f491365a-d85c-4e53-b57a-281f58d3d136" class="">
+</p><h3 id="3873447c-cc0e-4abc-8798-fca1d77bca39" class=""><strong>제11조 개인정보 처리방침의 변경에 관한 사항</strong></h3><p id="d869a828-c610-4aca-98c5-1fedb50ecc44" class="">가. 개인정보 처리방침의 내용을 변경할 경우에는 개정일로부터 7일 전 운영하는 앱 혹은 대표 홈페이지를 통하여 개정 사실과 변경할 내용을 미리 고지하겠습니다. </p><ul id="8c0896cb-8248-41fb-8761-abbd2df700a7" class="bulleted-list"><li style="list-style-type:disc">공지일자: 2024년 04월 01일</li></ul><ul id="e6f04fd7-b222-44ae-8336-32c433cd8398" class="bulleted-list"><li style="list-style-type:disc">시행일자: 2024년 04월 01일</li></ul><p id="93618736-0fac-4704-92ab-1a360e2bc54f" class="">
+</p><p id="7ed17ae8-3c97-40d0-a663-b65746cafa72" class="">
+</p><p id="d9c6ee8d-e5d0-43e6-b480-b2a81ede10b4" class="">
+</p><p id="9185854b-05db-4e81-9f8c-fcf90493ea4c" class="">
+</p><p id="0a6783bd-9ff8-4016-872d-3e142006a912" class="">
+</p><p id="b2ae1d03-52c7-47a7-9d53-c7613a845cf6" class="">
+</p></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>

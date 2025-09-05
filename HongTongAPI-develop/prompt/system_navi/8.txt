@@ -1,0 +1,177 @@
+# Claude Code: Progressive Documentation Analysis & Domain Refinement
+
+## 🎯 Current Situation Assessment
+You are continuing documentation work on a system that already has:
+- Existing SYSTEM_NAVIGATOR.md with preliminary domain structure (D01-D35)
+- Some domains already documented in detail
+- Remaining undocumented files that need analysis and integration
+
+## 📋 Task Process
+
+### Phase 0: Current State Analysis
+```bash
+# 0.1 Inventory Check
+- Review existing SYSTEM_NAVIGATOR.md structure
+- Identify which domains already have detailed documentation
+- Locate document_inventory.txt for remaining unprocessed files
+- Count total files vs. analyzed files
+
+# 0.2 Status Update
+Update SYSTEM_NAVIGATOR.md progress tracking:
+markdown## 📊 Analysis Progress
+| Item | Count | Status |
+|------|-------|---------|
+| Total Documents | XXX | - |
+| Analyzed Complete | XXX | XX% |
+| Existing Domains | XX | Established |
+| Last Update | YYYY-MM-DD HH:MM | - |
+Phase 1: Incremental Document Analysis (Batch Processing)
+bash# 1.1 Select Next Batch
+"From document_inventory.txt, select the next 10 unanalyzed documents"
+
+# 1.2 Deep Document Analysis
+"For each selected document:
+1. Read complete content thoroughly
+2. Extract key information:
+   - Actual functionality/purpose
+   - Technologies/patterns used
+   - Business context and value
+   - Referenced code files/paths
+   - Relationships to other documents
+3. Verify document-to-code path accuracy
+4. Identify business domain and technical scope"
+
+# 1.3 Domain Classification Decision
+"For each document, determine:
+- Does it fit existing domains (D01-D35)?
+  → YES: Assign to most appropriate existing domain
+  → NO: Is new domain needed?
+    → Criteria: 3+ related documents with distinct business purpose
+    → Create new domain with clear justification
+    → Alternative: Expand scope of closest existing domain"
+Phase 2: Domain Structure Evolution
+yamldomain_management_rules:
+  domain_creation:
+    trigger: "3+ documents with distinct business boundary"
+    format: "D[next_number]: [Clear_Domain_Name]"
+    requirements: "Clear responsibility and scope definition"
+  
+  domain_splitting:
+    trigger: "Domain exceeds 15 documents OR mixed responsibilities"
+    action: "Split into focused sub-domains"
+    documentation: "Record split reasoning"
+  
+  domain_merging:
+    trigger: "Domain has <3 documents AND overlaps with another"
+    action: "Merge with most similar domain"
+    validation: "Ensure logical business grouping"
+  
+  domain_refinement:
+    frequency: "Every 20 documents analyzed"
+    scope: "Review all domain assignments"
+    outcome: "Optimize domain boundaries and names"
+Phase 3: SYSTEM_NAVIGATOR.md Integration
+markdown## 3.1 Document Entry Addition
+For each analyzed document, add to appropriate section:
+
+### ✅ Analysis Complete Documents
+| ID | Path | Summary | Domain | Related Code | Associated Docs |
+|----|------|---------|---------|--------------|-----------------|
+| XXX | /docs/path/file.md | [Functional description] | DXX | /src/actual/path | XXX,XXX |
+
+## 3.2 Domain Section Updates
+Update or create domain entries:
+
+### DXX: [Domain Name] ([Document Count] files)
+**Scope**: [Clear responsibility description]
+**Business Value**: [Why this domain exists]
+**Key Components**: [Main functional areas]
+**Integration Points**: [How it connects to other domains]
+**Documentation**: [docs/domains/DXX_DOMAIN_NAME.md](docs/domains/DXX_DOMAIN_NAME.md)
+Phase 4: Quality Validation
+bash# 4.1 Consistency Checks (After each batch)
+"Verify for the completed batch:
+1. Domain assignment logic and consistency
+2. Cross-reference accuracy between documents
+3. Code path validation (do referenced files exist?)
+4. Business logic coherence within domains"
+
+# 4.2 Issue Tracking
+"Document any problems found:"
+markdown## 🔍 Validation Issues
+| Issue Type | Document | Description | Resolution |
+|------------|----------|-------------|------------|
+| Missing Code | /docs/path | Referenced /src/path not found | [Action taken] |
+| Domain Mismatch | /docs/path | Content doesn't match assigned domain | [Reassignment] |
+| Broken Reference | /docs/path | Links to non-existent document | [Fix applied] |
+Phase 5: Iterative Improvement
+bash# 5.1 Continuous Processing
+"Continue with next 10 documents, repeating Phase 1-4"
+
+# 5.2 Periodic Domain Review (Every 20 documents)
+"Comprehensive domain structure evaluation:
+1. Are domain boundaries still logical?
+2. Do any domains need splitting or merging?
+3. Are domain names accurately descriptive?
+4. Record any structural changes made"
+
+# 5.3 Progress Tracking
+"Update completion percentage and statistics regularly"
+🔄 Work Management
+Resuming Work
+markdown## Work Resumption Protocol
+"When resuming:
+1. Check SYSTEM_NAVIGATOR.md '✅ Analysis Complete Documents' section
+2. Find last processed document ID
+3. Continue from next unprocessed document in inventory
+4. Verify any domain structure changes since last session"
+Completion Criteria
+bash# Final Validation (When all documents processed)
+"Comprehensive final check:
+1. All documents from inventory included
+2. No orphaned documents (unassigned to domains)
+3. Domain balance (no domains too large/small)
+4. All validation issues resolved
+5. Cross-references functional
+6. Code paths verified"
+📊 Expected Outcomes
+markdown# Enhanced SYSTEM_NAVIGATOR.md Structure
+
+## 📊 Analysis Complete: 447 documents (100%)
+
+## 🗂️ Refined Domain Structure (N domains discovered)
+- D01: [Refined Name] (X documents) - [Evolved scope]
+- D02: [Refined Name] (Y documents) - [Evolved scope]
+- DXX: [New Domain] (Z documents) - [Newly discovered]
+...
+
+## 📝 Complete Document Index
+- All documents classified by actual content
+- Clear functional descriptions based on real analysis
+- Verified code-to-documentation relationships
+- Cross-references validated and functional
+
+## 🔍 System Insights Discovered
+- Actual business workflows identified
+- Real technology usage patterns documented
+- Areas needing improvement highlighted
+- Hidden domain boundaries revealed
+⚠️ Key Principles
+
+Content Over Naming: Judge by actual document content, not filenames
+Progressive Discovery: Allow domain structure to evolve organically
+Transparent Documentation: Record all decisions and changes
+Flexible Structure: Domains can be adjusted anytime based on evidence
+Quality Focus: Accuracy over speed, verification over assumption
+
+🚀 Immediate Next Steps
+Ready to start incremental analysis:
+
+Review current SYSTEM_NAVIGATOR.md state
+Identify next 10 unprocessed documents
+Begin deep content analysis
+Apply domain classification logic
+Update navigator with findings
+Continue iteratively until complete
+
+Execute this progressive analysis approach now to enhance and complete your system documentation.

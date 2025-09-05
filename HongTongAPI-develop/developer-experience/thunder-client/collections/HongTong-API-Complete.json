@@ -1,0 +1,502 @@
+{
+    "client": "Thunder Client",
+    "collectionName": "HongTong Construction Management API - Complete Collection",
+    "dateExported": "2024-08-30T00:00:00.000Z",
+    "version": "1.2",
+    "folders": [
+        {
+            "id": "auth-folder",
+            "name": "🔐 Authentication & Authorization",
+            "containerId": "",
+            "created": "2024-08-30T00:00:00.000Z",
+            "sortNum": 10000
+        },
+        {
+            "id": "tongplace-folder",
+            "name": "🏗️ Construction Site (TongPlace) Management",
+            "containerId": "",
+            "created": "2024-08-30T00:00:00.000Z",
+            "sortNum": 20000
+        },
+        {
+            "id": "contractor-folder",
+            "name": "👷 Contractor Management",
+            "containerId": "",
+            "created": "2024-08-30T00:00:00.000Z",
+            "sortNum": 30000
+        },
+        {
+            "id": "partner-folder",
+            "name": "🏢 Partner Company Management",
+            "containerId": "",
+            "created": "2024-08-30T00:00:00.000Z",
+            "sortNum": 40000
+        },
+        {
+            "id": "document-folder",
+            "name": "📋 Document Management & Approvals",
+            "containerId": "",
+            "created": "2024-08-30T00:00:00.000Z",
+            "sortNum": 50000
+        },
+        {
+            "id": "safety-folder",
+            "name": "⚠️ Safety & Emergency Response",
+            "containerId": "",
+            "created": "2024-08-30T00:00:00.000Z",
+            "sortNum": 60000
+        },
+        {
+            "id": "payment-folder",
+            "name": "💳 Payment & Subscription Management",
+            "containerId": "",
+            "created": "2024-08-30T00:00:00.000Z",
+            "sortNum": 70000
+        },
+        {
+            "id": "file-folder",
+            "name": "📁 File Management & Sharing",
+            "containerId": "",
+            "created": "2024-08-30T00:00:00.000Z",
+            "sortNum": 80000
+        },
+        {
+            "id": "analytics-folder",
+            "name": "📊 Analytics & Reporting",
+            "containerId": "",
+            "created": "2024-08-30T00:00:00.000Z",
+            "sortNum": 90000
+        },
+        {
+            "id": "admin-folder",
+            "name": "⚙️ System Administration",
+            "containerId": "",
+            "created": "2024-08-30T00:00:00.000Z",
+            "sortNum": 100000
+        }
+    ],
+    "requests": [
+        {
+            "id": "auth-user-signin",
+            "name": "POST User Sign In",
+            "url": "{{baseUrl}}/v1/users/sign-in",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2024-08-30T00:00:00.000Z",
+            "modified": "2024-08-30T00:00:00.000Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"mobilePhoneNumber\": \"{{testPhoneNumber}}\",\n  \"password\": \"testPassword123!\",\n  \"pushToken\": \"fcm_push_token_example\"\n}",
+                "form": []
+            },
+            "tests": [
+                {
+                    "type": "res-code",
+                    "value": "200"
+                },
+                {
+                    "type": "res-header",
+                    "value": "content-type:application/json"
+                },
+                {
+                    "type": "set-env-var",
+                    "value": "accessToken:json.accessToken"
+                },
+                {
+                    "type": "set-env-var",
+                    "value": "refreshToken:json.refreshToken"
+                }
+            ],
+            "containerId": "auth-folder",
+            "colId": "hongtong-api-complete",
+            "notes": "Authenticates a user with mobile phone number and password. Returns JWT access and refresh tokens for API authentication.\n\n**Korean Construction Industry Context:**\n- Mobile phone verification required\n- JWT token-based authentication\n- Push notification token for emergency alerts\n\n**Response:**\n- accessToken: JWT token for API authorization\n- refreshToken: Token for session renewal\n- userProfile: Basic user information"
+        },
+        {
+            "id": "auth-user-signup",
+            "name": "POST User Sign Up",
+            "url": "{{baseUrl}}/v1/users/sign-up",
+            "method": "POST",
+            "sortNum": 10100,
+            "created": "2024-08-30T00:00:00.000Z",
+            "modified": "2024-08-30T00:00:00.000Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"mobilePhoneNumber\": \"{{testPhoneNumber}}\",\n  \"password\": \"testPassword123!\",\n  \"name\": \"{{testUserName}}\",\n  \"authorizationCode\": \"123456\",\n  \"pushToken\": \"fcm_push_token_example\",\n  \"termsAgreement\": true,\n  \"privacyAgreement\": true,\n  \"marketingAgreement\": false\n}",
+                "form": []
+            },
+            "tests": [
+                {
+                    "type": "res-code",
+                    "value": "201"
+                }
+            ],
+            "containerId": "auth-folder",
+            "colId": "hongtong-api-complete",
+            "notes": "Creates a new user account with Korean mobile phone verification. Requires authorization code from SMS verification.\n\n**Prerequisites:**\n1. Request authorization code via /v1/auth-temporary-authorization-code/request-code/sign-up\n2. Verify code via /v1/auth-temporary-authorization-code/certificate/sign-up\n\n**Korean Requirements:**\n- Korean mobile phone format validation\n- Terms and privacy agreement acceptance\n- Optional marketing consent"
+        },
+        {
+            "id": "auth-request-code",
+            "name": "POST Request Authorization Code",
+            "url": "{{baseUrl}}/v1/auth-temporary-authorization-code/request-code/sign-up",
+            "method": "POST",
+            "sortNum": 10050,
+            "created": "2024-08-30T00:00:00.000Z",
+            "modified": "2024-08-30T00:00:00.000Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"mobilePhoneNumber\": \"{{testPhoneNumber}}\"\n}",
+                "form": []
+            },
+            "tests": [
+                {
+                    "type": "res-code",
+                    "value": "200"
+                }
+            ],
+            "containerId": "auth-folder",
+            "colId": "hongtong-api-complete",
+            "notes": "Requests SMS authorization code for user registration. Supports purposes: sign-up, reset-password.\n\n**Purpose Options:**\n- sign-up: For new user registration\n- reset-password: For password recovery\n\n**Korean SMS Integration:**\n- Uses Korean SMS gateway\n- 6-digit verification code\n- 5-minute expiration time"
+        },
+        {
+            "id": "tongplace-create",
+            "name": "POST Create TongPlace",
+            "url": "{{baseUrl}}/v1/create-tong-places-transaction/create",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2024-08-30T00:00:00.000Z",
+            "modified": "2024-08-30T00:00:00.000Z",
+            "headers": [
+                {
+                    "name": "Authorization",
+                    "value": "Bearer {{accessToken}}"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "multipart/form-data"
+                }
+            ],
+            "params": [],
+            "body": {
+                "type": "formdata",
+                "raw": "",
+                "form": [
+                    {
+                        "name": "name",
+                        "value": "서울 강남구 건설현장"
+                    },
+                    {
+                        "name": "address",
+                        "value": "{{testAddress}}"
+                    },
+                    {
+                        "name": "businessRegistrationNumber",
+                        "value": "{{testBusinessNumber}}"
+                    },
+                    {
+                        "name": "constructionType",
+                        "value": "아파트"
+                    },
+                    {
+                        "name": "startDate",
+                        "value": "2024-01-01"
+                    },
+                    {
+                        "name": "endDate",
+                        "value": "2024-12-31"
+                    },
+                    {
+                        "name": "description",
+                        "value": "고급 아파트 건설 프로젝트"
+                    }
+                ]
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{accessToken}}"
+            },
+            "tests": [
+                {
+                    "type": "res-code",
+                    "value": "201"
+                },
+                {
+                    "type": "set-env-var",
+                    "value": "tongPlaceUUID:json.data.tongPlaceUUID"
+                }
+            ],
+            "containerId": "tongplace-folder",
+            "colId": "hongtong-api-complete",
+            "notes": "Creates a new construction site (TongPlace) with complete setup including permissions, teams, and quotas.\n\n**Korean Construction Context:**\n- Korean business registration number validation\n- Korean address format\n- Construction type categories (아파트, 오피스텔, 단독주택, etc.)\n- Project timeline management\n\n**Automatic Setup:**\n- Default permission profiles\n- Initial team structure\n- Resource quotas\n- Safety configurations"
+        },
+        {
+            "id": "contractor-create",
+            "name": "POST Create Contractor",
+            "url": "{{baseUrl}}/v1/contractors",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2024-08-30T00:00:00.000Z",
+            "modified": "2024-08-30T00:00:00.000Z",
+            "headers": [
+                {
+                    "name": "Authorization",
+                    "value": "Bearer {{accessToken}}"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"name\": \"김건설\",\n  \"mobilePhoneNumber\": \"010-2345-6789\",\n  \"email\": \"kim.contractor@example.com\",\n  \"specialization\": \"철근공\",\n  \"experience\": \"5년\",\n  \"certifications\": [\"건설기능사\", \"안전관리자\"],\n  \"emergencyContact\": {\n    \"name\": \"김보호자\",\n    \"phone\": \"010-8765-4321\",\n    \"relationship\": \"배우자\"\n  }\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{accessToken}}"
+            },
+            "tests": [
+                {
+                    "type": "res-code",
+                    "value": "201"
+                },
+                {
+                    "type": "set-env-var",
+                    "value": "contractorUUID:json.data.contractorUUID"
+                }
+            ],
+            "containerId": "contractor-folder",
+            "colId": "hongtong-api-complete",
+            "notes": "Creates a new contractor profile with Korean construction industry details.\n\n**Korean Construction Specializations:**\n- 철근공 (Rebar Worker)\n- 형틀목공 (Formwork Carpenter)\n- 콘크리트공 (Concrete Worker)\n- 도장공 (Painter)\n- 전기공 (Electrician)\n- 배관공 (Plumber)\n\n**Required Information:**\n- Korean name and phone number\n- Construction specialization\n- Experience level\n- Safety certifications\n- Emergency contact information"
+        },
+        {
+            "id": "document-upload",
+            "name": "POST Upload Document",
+            "url": "{{baseUrl}}/v1/documents/contractors/{{contractorUUID}}/tong-places/{{tongPlaceUUID}}/risk-assessment",
+            "method": "POST",
+            "sortNum": 50000,
+            "created": "2024-08-30T00:00:00.000Z",
+            "modified": "2024-08-30T00:00:00.000Z",
+            "headers": [
+                {
+                    "name": "Authorization",
+                    "value": "Bearer {{accessToken}}"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "multipart/form-data"
+                }
+            ],
+            "params": [],
+            "body": {
+                "type": "formdata",
+                "raw": "",
+                "form": [
+                    {
+                        "name": "documentType",
+                        "value": "risk-assessment"
+                    },
+                    {
+                        "name": "title",
+                        "value": "위험성 평가서 - 철근공사"
+                    },
+                    {
+                        "name": "description",
+                        "value": "철근공사 작업에 대한 위험성 평가 문서"
+                    },
+                    {
+                        "name": "priority",
+                        "value": "high"
+                    }
+                ]
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{accessToken}}"
+            },
+            "tests": [
+                {
+                    "type": "res-code",
+                    "value": "201"
+                },
+                {
+                    "type": "set-env-var",
+                    "value": "documentId:json.data.documentId"
+                }
+            ],
+            "containerId": "document-folder",
+            "colId": "hongtong-api-complete",
+            "notes": "Uploads a construction document with classification and metadata.\n\n**Document Types:**\n- risk-assessment: 위험성 평가서\n- work-plan: 작업계획서\n- tbm: 팀브리핑 회의록\n- safety-education: 안전교육 자료\n- meeting-record: 회의록\n\n**Korean Construction Documents:**\n- Supports Korean file names\n- PDF, Excel, Word formats\n- Automatic OCR for Korean text\n- Compliance with Korean safety regulations"
+        },
+        {
+            "id": "safety-emergency",
+            "name": "POST Create Emergency Siren",
+            "url": "{{baseUrl}}/v1/emergency-sirens/{{tongPlaceUUID}}",
+            "method": "POST",
+            "sortNum": 60000,
+            "created": "2024-08-30T00:00:00.000Z",
+            "modified": "2024-08-30T00:00:00.000Z",
+            "headers": [
+                {
+                    "name": "Authorization",
+                    "value": "Bearer {{accessToken}}"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"emergencyType\": \"fire\",\n  \"severity\": \"high\",\n  \"location\": {\n    \"zone\": \"A동 3층\",\n    \"description\": \"용접작업 구역\"\n  },\n  \"message\": \"화재 발생! 즉시 대피하세요\",\n  \"evacuationRoutes\": [\"비상계단 A\", \"비상계단 B\"],\n  \"assemblyPoint\": \"정문 앞 광장\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{accessToken}}"
+            },
+            "tests": [
+                {
+                    "type": "res-code",
+                    "value": "201"
+                },
+                {
+                    "type": "set-env-var",
+                    "value": "sirenId:json.data.sirenId"
+                }
+            ],
+            "containerId": "safety-folder",
+            "colId": "hongtong-api-complete",
+            "notes": "Triggers emergency alert system with evacuation procedures.\n\n**Emergency Types:**\n- fire: 화재\n- gas-leak: 가스누출\n- structural-collapse: 구조물붕괴\n- electrical-hazard: 전기위험\n- fall-hazard: 추락위험\n\n**Korean Safety Features:**\n- Korean emergency messages\n- Evacuation route descriptions in Korean\n- Integration with Korean emergency services\n- Real-time location tracking"
+        },
+        {
+            "id": "payment-create",
+            "name": "POST Create Payment",
+            "url": "{{baseUrl}}/v1/payments",
+            "method": "POST",
+            "sortNum": 70000,
+            "created": "2024-08-30T00:00:00.000Z",
+            "modified": "2024-08-30T00:00:00.000Z",
+            "headers": [
+                {
+                    "name": "Authorization",
+                    "value": "Bearer {{accessToken}}"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"orderId\": \"ORDER_{{$randomUUID}}\",\n  \"amount\": 100000,\n  \"currency\": \"KRW\",\n  \"orderName\": \"홍통 프리미엄 구독 (월간)\",\n  \"customerName\": \"{{testUserName}}\",\n  \"customerEmail\": \"{{testEmail}}\",\n  \"customerMobilePhone\": \"{{testPhoneNumber}}\",\n  \"paymentMethod\": \"card\",\n  \"successUrl\": \"{{baseUrl}}/payment/success\",\n  \"failUrl\": \"{{baseUrl}}/payment/fail\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{accessToken}}"
+            },
+            "tests": [
+                {
+                    "type": "res-code",
+                    "value": "201"
+                },
+                {
+                    "type": "set-env-var",
+                    "value": "paymentId:json.data.paymentId"
+                }
+            ],
+            "containerId": "payment-folder",
+            "colId": "hongtong-api-complete",
+            "notes": "Creates payment request for subscription or service fees.\n\n**Korean Payment Gateway (Toss):**\n- Korean Won (KRW) currency\n- Korean credit/debit cards\n- Bank transfers and mobile payments\n- Korean payment UI and messages\n\n**Payment Methods:**\n- card: 신용/체크카드\n- bank-transfer: 계좌이체\n- mobile-payment: 모바일결제\n- virtual-account: 가상계좌"
+        },
+        {
+            "id": "analytics-dau",
+            "name": "GET DAU Analytics",
+            "url": "{{baseUrl}}/v1/admins/dau?startDate=2024-08-01&endDate=2024-08-30",
+            "method": "GET",
+            "sortNum": 90000,
+            "created": "2024-08-30T00:00:00.000Z",
+            "modified": "2024-08-30T00:00:00.000Z",
+            "headers": [
+                {
+                    "name": "Authorization",
+                    "value": "Bearer {{accessToken}}"
+                }
+            ],
+            "params": [
+                {
+                    "name": "startDate",
+                    "value": "2024-08-01",
+                    "isPath": false
+                },
+                {
+                    "name": "endDate",
+                    "value": "2024-08-30",
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{accessToken}}"
+            },
+            "tests": [
+                {
+                    "type": "res-code",
+                    "value": "200"
+                }
+            ],
+            "containerId": "analytics-folder",
+            "colId": "hongtong-api-complete",
+            "notes": "Retrieves Daily Active User analytics data.\n\n**Analytics Metrics:**\n- Daily active users by role (contractor, admin, partner)\n- Construction site activity levels\n- Peak usage hours\n- User engagement patterns\n\n**Korean Business Context:**\n- Korean working hours (9 AM - 6 PM)\n- Construction industry patterns\n- Seasonal construction activity\n- Regional usage distribution"
+        },
+        {
+            "id": "health-check",
+            "name": "GET System Health Check",
+            "url": "{{baseUrl}}/v1/health",
+            "method": "GET",
+            "sortNum": 100000,
+            "created": "2024-08-30T00:00:00.000Z",
+            "modified": "2024-08-30T00:00:00.000Z",
+            "headers": [],
+            "params": [],
+            "tests": [
+                {
+                    "type": "res-code",
+                    "value": "200"
+                },
+                {
+                    "type": "res-body",
+                    "value": "status"
+                }
+            ],
+            "containerId": "admin-folder",
+            "colId": "hongtong-api-complete",
+            "notes": "Checks system health and service availability.\n\n**Health Checks:**\n- API server status\n- Database connectivity (MySQL + MongoDB)\n- Redis cache status\n- AWS services (S3, SES)\n- External integrations (Toss, Firebase)\n\n**Monitoring:**\n- Response time metrics\n- Error rate monitoring\n- Resource utilization\n- Service dependencies"
+        }
+    ]
+}

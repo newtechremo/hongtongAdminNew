@@ -1,0 +1,7 @@
+export const TossCardStatusEnum = {
+  READY: 'READY',
+  REQUEST: 'REQUEST',
+  COMPLETED: 'COMPLETED',
+  CANCEL_REQUESTED: 'CANCEL_REQUESTED',
+  CANCELED: 'CANCELED',
+} as const;

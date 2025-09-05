@@ -1,0 +1,12 @@
+/**
+ * ADMIN 과 SALES_MANAGER 는 특별한 권한으로 그 외의 권한과는 다르다.
+ */
+export enum USER_TYPE {
+  ADMIN = 'ADMIN',
+  SALES_MANAGER = 'SALES_MANAGER',
+  OWNER = 'OWNER',
+  CO_OWNER = 'CO_OWNER',
+  MANAGER = 'MANAGER',
+  VIEWER = 'VIEWER',
+  COMMON_MEMBER = 'COMMON_MEMBER',
+}

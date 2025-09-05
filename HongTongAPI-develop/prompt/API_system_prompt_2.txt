@@ -1,0 +1,316 @@
+# HyeonJangTong API 상세 문서화 자동화 프로젝트
+
+## 🎯 목표
+455개 API 엔드포인트의 상세 기술 문서를 체계적으로 작성하여 시스템 완전 이해 가능한 문서 세트 구축
+
+## 📂 작업 컨텍스트
+- **총 API 수**: 455개 엔드포인트
+- **문서 위치**: `/docs/API/endpoints/`
+- **인벤토리**: `/docs/API/API_INVENTORY.md`
+- **진행 추적**: `/docs/API/API_DOCUMENTATION_PROGRESS.json`
+
+## 🔄 작업 프로세스 (반복 실행 가능)
+
+### Phase 0: 현재 상태 확인 [@nestjs-api-documenter]
+```bash
+1. 진행 상황 파일 확인:
+   파일: /docs/API/API_DOCUMENTATION_PROGRESS.json,  /docs/API/COMPREHENSIVE_AUDIT_FINAL_REPORT_2025-08-29.md
+   
+   만약 파일이 없으면 생성:
+   {
+     "totalAPIs": 455,
+     "documented": 0,
+     "inProgress": null,
+     "lastUpdated": "YYYY-MM-DD HH:mm",
+     "completedDomains": [],
+     "currentBatch": 1,
+     "issues": []
+   }
+
+2. API_INVENTORY.md 읽기:
+   - 전체 API 목록 확인
+   - 도메인별 우선순위 파악
+   - 이미 문서화된 항목 체크
+
+3. 기존 문서 구조 분석:
+   /docs/API/endpoints/ 디렉토리 스캔
+   - 기존 문서화 패턴 학습
+   - 디렉토리 구조 확인
+Phase 1: 프로젝트 구조 파악 [@nestjs-architecture-analyzer]
+bash1. INDEX 문서 분석:
+   - SYSTEM_NAVIGATOR_INDEX.md 읽기
+   - SYSTEM_NAVIGATOR_OVERVIEW.md 읽기
+   - 44개 도메인 구조 이해
+
+2. 코드 위치 매핑:
+   각 API에 대해:
+   - Controller 파일 위치: /src/handler/{domain}/*.controller.ts
+   - Service 파일 위치: /src/handler/{domain}/*.service.ts
+   - Entity 파일 위치: /src/handler/{domain}/entities/*.entity.ts
+   - DTO 파일 위치: /src/handler/{domain}/dto/*.dto.ts
+   - Schema 파일 위치: /src/handler/{domain}/schemas/*.schema.ts
+
+3. 데이터베이스 구조 확인:
+   - DATABASE_SCHEMA.md 읽기
+   - TypeORM 엔티티 관계 파악
+   - MongoDB 스키마 구조 이해
+Phase 2: API 배치 선택 및 문서화 [@nestjs-api-documenter]
+bash다음 우선순위로 배치 선택 (한 번에 10-15개):
+
+1. Critical Priority (먼저):
+   - Authentication APIs (login, sign-up, refresh-token)
+   - Core Dashboard APIs
+   - Payment APIs
+
+2. High Priority (다음):
+   - TongPlace Management
+   - Safety Education
+   - Emergency Systems
+   - Attendance Management
+
+3. 배치 작업:
+   현재 배치에서 문서화할 API 선택
+   진행 상황 파일 업데이트: currentBatch, inProgress
+Phase 3: 개별 API 상세 문서화 [@nestjs-api-documenter]
+markdown각 API에 대해 다음 템플릿으로 문서 작성:
+
+파일명: /docs/API/endpoints/{domain}/{METHOD}-{path-sanitized}.md
+
+# {HTTP Method} {Full Path}
+
+## 개요 (Overview)
+- **설명**: {비즈니스 목적 및 기능 설명}
+- **도메인**: {소속 도메인}
+- **우선순위**: Critical/High/Medium
+- **인증 필요**: Yes/No
+- **권한 레벨**: {필요한 권한}
+
+## 기술 명세 (Technical Specification)
+
+### 엔드포인트 정보
+- **Controller**: `{ControllerName}`
+- **Service**: `{ServiceName}`
+- **Method**: `{methodName}()`
+- **Route**: `{full route path}`
+- **Guards**: {사용되는 Guard 목록}
+
+### 요청 (Request)
+
+#### Headers
+```typescript
+{
+  "Authorization": "Bearer {JWT_TOKEN}",
+  "Content-Type": "application/json"
+}
+Path Parameters
+파라미터타입필수설명{param}{type}{required}{description}
+Query Parameters
+파라미터타입필수기본값설명{param}{type}{required}{default}{description}
+Body (DTO)
+typescript// {DTOName}
+{
+  field1: type; // 설명
+  field2?: type; // 선택적 필드
+}
+Validation Rules
+
+{각 필드의 검증 규칙}
+
+응답 (Response)
+Success Response (200/201)
+typescript{
+  // 성공 응답 구조
+}
+Error Responses
+상태 코드에러 타입설명400ValidationError입력 검증 실패401UnauthorizedException인증 실패403ForbiddenException권한 부족404NotFoundException리소스 없음500InternalServerError서버 오류
+비즈니스 로직 (Business Logic)
+처리 흐름
+
+{단계별 처리 과정}
+{검증 로직}
+{데이터 처리}
+{응답 생성}
+
+주요 비즈니스 규칙
+
+{중요한 비즈니스 규칙 1}
+{중요한 비즈니스 규칙 2}
+
+데이터베이스 작업 (Database Operations)
+MySQL Operations
+sql-- 주요 쿼리 패턴
+SELECT * FROM {table} WHERE ...
+영향받는 테이블
+
+{table_name}: {작업 유형 - SELECT/INSERT/UPDATE/DELETE}
+
+MongoDB Operations
+javascript// 주요 쿼리 패턴
+db.{collection}.find({...})
+영향받는 컬렉션
+
+{collection_name}: {작업 유형}
+
+트랜잭션 범위
+
+{트랜잭션 처리 방식}
+
+의존성 (Dependencies)
+내부 서비스
+
+{ServiceName}: {사용 목적}
+
+외부 서비스
+
+AWS S3: {파일 업로드/다운로드}
+Redis: {캐싱/세션}
+FCM: {푸시 알림}
+
+Queue/Event
+
+Queue: {QUEUE_NAME}
+Event: {EVENT_NAME}
+
+보안 고려사항 (Security Considerations)
+
+{인증/인가 체크}
+{데이터 암호화}
+{Rate Limiting}
+{입력 검증}
+
+성능 고려사항 (Performance Considerations)
+
+{캐싱 전략}
+{쿼리 최적화}
+{페이지네이션}
+{인덱싱}
+
+사용 예시 (Usage Examples)
+cURL
+bashcurl -X {METHOD} \
+  '{BASE_URL}{PATH}' \
+  -H 'Authorization: Bearer {TOKEN}' \
+  -H 'Content-Type: application/json' \
+  -d '{...}'
+JavaScript/TypeScript
+typescriptconst response = await fetch('{BASE_URL}{PATH}', {
+  method: '{METHOD}',
+  headers: {
+    'Authorization': `Bearer ${token}`,
+    'Content-Type': 'application/json'
+  },
+  body: JSON.stringify({...})
+});
+관련 문서
+
+{관련 API 1}
+{관련 API 2}
+Database Schema
+
+
+작성일: {date}
+검수 상태: ✅ Verified / ⚠️ Needs Review
+
+### Phase 4: 문서 검수 [@nestjs-architecture-analyzer + @nestjs-api-documenter]
+```bash
+각 작성된 문서에 대해:
+
+1. 코드 재확인:
+   - Controller 메소드 다시 읽기
+   - Service 로직 확인
+   - DTO/Entity 구조 검증
+
+2. 일관성 체크:
+   - HTTP 메소드 정확성
+   - 경로 파라미터 일치
+   - DTO 필드 완전성
+   - 응답 구조 정확성
+
+3. 문제 발견 시:
+   - issues 배열에 기록
+   - 해당 문서 수정
+   - 검수 상태 업데이트
+
+4. 검수 완료 표시:
+   문서 하단에 "✅ Verified" 표시
+Phase 5: 진행 상황 업데이트
+bash1. API_DOCUMENTATION_PROGRESS.json 업데이트:
+   {
+     "documented": {새로운 수},
+     "lastUpdated": "{현재 시각}",
+     "completedAPIs": [
+       {
+         "path": "/v1/users/sign-in",
+         "method": "POST",
+         "documentPath": "user-management/POST-users-sign-in.md",
+         "completedAt": "YYYY-MM-DD HH:mm"
+       }
+     ]
+   }
+
+2. API_INVENTORY.md 업데이트:
+   완료된 API 옆에 ✅ 표시 추가
+
+3. 진행률 계산:
+   - 완료: {documented}/455 ({percentage}%)
+   - 남은 작업: {455-documented}개
+Phase 6: 다음 배치 준비
+bash1. 현재 배치 완료 확인
+2. 다음 우선순위 API 선택
+3. currentBatch 증가
+4. Phase 2로 돌아가기 (반복)
+🎯 Agent 역할 분담
+@nestjs-architecture-analyzer
+
+시스템 구조 분석 (Phase 1)
+코드 관계 파악
+데이터베이스 스키마 이해
+의존성 매핑
+검수 시 구조적 일관성 확인
+
+@nestjs-api-documenter
+
+진행 상황 추적 (Phase 0)
+API 상세 문서 작성 (Phase 3)
+비즈니스 로직 분석
+요청/응답 스키마 문서화
+검수 및 수정
+
+⚠️ 주의사항
+
+컨텍스트 관리:
+
+API당 1개 문서 (과도하게 길지 않게)
+배치당 10-15개 API 처리
+
+
+코드 기반 작성:
+
+API 실행 불가 환경 고려
+코드 분석을 통한 기능 추론
+TypeScript 타입 정보 활용
+
+
+품질 보증:
+
+모든 문서 검수 필수
+불일치 발견 시 즉시 수정
+issues 배열에 문제 기록
+
+
+진행 추적:
+
+매 배치마다 진행 상황 저장
+중단 시 재개 가능하도록 상태 유지
+
+🚀 실행 명령
+"이 프롬프트를 실행하여 API 문서화를 시작/계속하세요.
+시스템이 자동으로 현재 상태를 확인하고 다음 배치를 처리합니다."
+예상 산출물
+
+455개 API 상세 문서
+완성도 높은 기술 문서
+시스템 이해 가능한 수준의 상세도
+검수 완료된 정확한 정보
+
+이 프롬프트는 반복 실행 시 자동으로 이전 작업을 이어서 진행합니다.

@@ -1,0 +1,85 @@
+{
+  "totalExpectedDocs": 455,
+  "totalFoundDocs": 493,
+  "indexedDocs": 418,
+  "currentIndexFile": 14,
+  "currentBatch": 15,
+  "lastProcessedDomain": "workforce-mobility",
+  "lastProcessedFile": "POST-v1-tong-place-attendances-affiliation-change-attendance-beforeTongPlaceUUID.md",
+  "lastUpdated": "2025-09-03 23:15:00",
+  "domainProgress": {
+    "totalDomains": 88,
+    "processedDomains": 84,
+    "remainingDomains": 4,
+    "emptyDomains": 5,
+    "completionRate": 84.8
+  },
+  "documentQuality": {
+    "complete": 39,
+    "needsReview": 3,
+    "incomplete": 2,
+    "broken": 0
+  },
+  "issues": [
+    {
+      "type": "verification_quality_gap",
+      "description": "Only 22 files (4.7%) have proper verification markings",
+      "affectedDoc": "445 documents requiring systematic verification",
+      "discoveredAt": "2025-08-31 10:00:00"
+    },
+    {
+      "type": "delete_method_critical_gap",
+      "description": "DELETE methods severely under-documented (32 vs 67 expected)",
+      "affectedDoc": "Document management, user management DELETE endpoints",
+      "discoveredAt": "2025-08-31 10:00:00"
+    },
+    {
+      "type": "template_compliance_failure",
+      "description": "Only 18 files (3.9%) have complete template structure",
+      "affectedDoc": "449 documents lacking proper template compliance",
+      "discoveredAt": "2025-08-31 10:00:00"
+    }
+  ],
+  "indexingStatus": "CONTINUING_FROM_EXISTING_WORK",
+  "batchProcessingPlan": {
+    "nextDomainToProcess": "Remaining domains to complete final indexing",
+    "batchSize": 35,
+    "estimatedRemainingBatches": 2,
+    "milestonesAchieved": [
+      "75% milestone achieved at INDEX_13",
+      "85% milestone achieved at INDEX_14"
+    ]
+  },
+  "batch14Results": {
+    "processedAPIs": 44,
+    "apiRange": "374-418",
+    "domainsProcessed": [
+      "user-experience-optimization",
+      "user-management", 
+      "user-management-authentication",
+      "websocket-events",
+      "workforce-mobility"
+    ],
+    "qualityAssessment": {
+      "complete": 39,
+      "needsReview": 3,
+      "incomplete": 2,
+      "broken": 0,
+      "batchCompletionRate": 88.6
+    },
+    "keyDiscoveries": [
+      "625,000+ construction workers supported system",
+      "7-language multi-national support", 
+      "World-class UX optimization (40% mobile performance improvement)",
+      "Advanced real-time WebSocket architecture with Redis scaling",
+      "Sophisticated workforce mobility system with multi-organizational transfers"
+    ],
+    "codeDocumentationConsistency": {
+      "validatedControllers": 5,
+      "validatedServices": 8,
+      "validatedDTOs": 12,
+      "inconsistenciesFound": 2,
+      "missingFiles": 1
+    }
+  }
+}

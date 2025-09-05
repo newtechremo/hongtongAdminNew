@@ -1,0 +1,2 @@
+export const REFERRAL_CODE_MAX_LENGTH = 768;
+export const REFERRAL_CODE_MIN_LENGTH = 2;

@@ -1,0 +1,33 @@
+{
+  "reportDate": "2025-08-29 17:47:31",
+  "projectInfo": {
+    "totalTargetAPIs": 455,
+    "documentedAPIs": 374,
+    "completionRate": "82.19%",
+    "remainingWork": 81,
+    "estimatedDaysToCompletion": 13
+  },
+  "domainMetrics": {
+    "totalDomains": 88,
+    "activeDomains": 83,
+    "emptyDomains": 5,
+    "averageFilesPerDomain": 4.5
+  },
+  "qualityMetrics": {
+    "verifiedFiles": 25,
+    "needsReviewFiles": 12,
+    "unverifiedFiles": 337,
+    "verificationRate": "6.68%"
+  },
+  "namingCompliance": {
+    "httpMethodFormat": 374,
+    "numberedFormat": 28,
+    "complianceRate": "93.03%",
+    "nonCompliantFiles": 28
+  },
+  "auditStatus": {
+    "dataIntegrity": "RECONCILED",
+    "lastComprehensiveAudit": "2025-08-29",
+    "nextScheduledAudit": "2025-09-05"
+  }
+}

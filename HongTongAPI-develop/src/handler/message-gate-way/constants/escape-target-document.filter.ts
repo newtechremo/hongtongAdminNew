@@ -1,0 +1,81 @@
+import { ProjectionType } from 'mongoose';
+import { EscapeTargetDocument } from '../../emergency-sirens/schemas/escape-target.schema';
+
+export const EscapeTargetDocumentPayloadDefaultFilter: ProjectionType<EscapeTargetDocument> =
+  {
+    _id: true,
+    contractorUUID: true,
+    partnerCompanyUUID: true,
+    tongPlaceUUID: true,
+    emergencySiren: true,
+    userUUID: true,
+    phone: true,
+    userName: true,
+    jobTitle: true,
+    affiliatedCompany: true,
+    role: true,
+    permissionProfileUUID: true,
+    permissionProfileType: true,
+    locationHistory: true,
+    attendanceAtLocal: true,
+    isEscape: true,
+    escapedAtLocal: true,
+    createdAt: true,
+    updatedAt: true,
+  };
+export const EscapeTargetDocumentListPayloadDefaultFilter: ProjectionType<EscapeTargetDocument> =
+  {
+    _id: true,
+    contractorUUID: true,
+    partnerCompanyUUID: true,
+    tongPlaceUUID: true,
+    emergencySiren: true,
+    phone: true,
+    userUUID: true,
+    userName: true,
+    jobTitle: true,
+    affiliatedCompany: true,
+    role: true,
+    isEscape: true,
+  };
+export const EscapeTargetDocumentPayloadIncludeLatestLocationFilter: ProjectionType<EscapeTargetDocument> =
+  {
+    _id: true,
+    contractorUUID: true,
+    partnerCompanyUUID: true,
+    tongPlaceUUID: true,
+    emergencySiren: true,
+    userUUID: true,
+    phone: true,
+    userName: true,
+    jobTitle: true,
+    affiliatedCompany: true,
+    role: true,
+    permissionProfileUUID: true,
+    permissionProfileType: true,
+    locationHistory: { $slice: -1 },
+    attendanceAtLocal: true,
+    isEscape: true,
+    escapedAtLocal: true,
+    createdAt: true,
+    updatedAt: true,
+  };
+export const EscapeTargetDocumentSirenGuardDefaultFilter: ProjectionType<EscapeTargetDocument> =
+  {
+    _id: true,
+    contractorUUID: true,
+    partnerCompanyUUID: true,
+    tongPlaceUUID: true,
+    emergencySiren: true,
+    userUUID: true,
+    phone: true,
+    userName: true,
+    jobTitle: true,
+    affiliatedCompany: true,
+    role: true,
+    permissionProfileUUID: true,
+    permissionProfileType: true,
+    attendanceAtLocal: true,
+    isEscape: true,
+    escapedAtLocal: true,
+  };

@@ -1,0 +1,295 @@
+# HongTong Construction Management API - Development Environment
+# Docker Compose Configuration for Local Development
+#
+# This setup provides a complete local development environment with:
+# - MySQL database with Korean character set support
+# - MongoDB for document storage
+# - Redis for caching and session management
+# - MinIO for S3-compatible file storage
+# - MailHog for email testing
+# - Adminer for database management
+#
+# Usage:
+#   docker-compose up -d              # Start all services
+#   docker-compose down               # Stop all services
+#   docker-compose logs <service>     # View logs
+#   docker-compose exec <service> sh # Enter service container
+
+version: '3.8'
+
+services:
+  # ===============================================
+  # MySQL Database (Primary)
+  # ===============================================
+  mysql:
+    image: mysql:8.0
+    container_name: hongtong_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: hongtong_root_2024
+      MYSQL_DATABASE: hongtong_dev
+      MYSQL_USER: hongtong_dev
+      MYSQL_PASSWORD: hongtong_dev_2024
+      # Korean character set support
+      MYSQL_CHARSET: utf8mb4
+      MYSQL_COLLATION: utf8mb4_unicode_ci
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./mysql/init:/docker-entrypoint-initdb.d
+      - ./mysql/conf.d:/etc/mysql/conf.d
+    command: >
+      --character-set-server=utf8mb4
+      --collation-server=utf8mb4_unicode_ci
+      --default-authentication-plugin=mysql_native_password
+      --sql-mode=STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO
+      --max-connections=1000
+      --innodb-buffer-pool-size=1G
+      --innodb-log-file-size=256M
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p$$MYSQL_ROOT_PASSWORD"]
+      timeout: 20s
+      retries: 10
+    networks:
+      - hongtong_network
+
+  # ===============================================
+  # MongoDB (Document Storage)
+  # ===============================================
+  mongodb:
+    image: mongo:6.0
+    container_name: hongtong_mongodb
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: hongtong_admin
+      MONGO_INITDB_ROOT_PASSWORD: hongtong_mongo_2024
+      MONGO_INITDB_DATABASE: hongtong_docs
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+      - mongodb_config:/data/configdb
+      - ./mongodb/init:/docker-entrypoint-initdb.d
+    command: --auth --bind_ip_all
+    healthcheck:
+      test: echo 'db.runCommand("ping").ok' | mongosh localhost:27017/test --quiet
+      interval: 30s
+      timeout: 10s
+      retries: 5
+    networks:
+      - hongtong_network
+
+  # ===============================================
+  # Redis (Caching & Session Management)
+  # ===============================================
+  redis:
+    image: redis:7-alpine
+    container_name: hongtong_redis
+    restart: unless-stopped
+    command: >
+      redis-server
+      --appendonly yes
+      --maxmemory 512mb
+      --maxmemory-policy allkeys-lru
+      --requirepass hongtong_redis_2024
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+      - ./redis/redis.conf:/usr/local/etc/redis/redis.conf
+    healthcheck:
+      test: ["CMD", "redis-cli", "--raw", "incr", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - hongtong_network
+
+  # ===============================================
+  # MinIO (S3-compatible Object Storage)
+  # ===============================================
+  minio:
+    image: minio/minio:latest
+    container_name: hongtong_minio
+    restart: unless-stopped
+    environment:
+      MINIO_ROOT_USER: hongtong_minio
+      MINIO_ROOT_PASSWORD: hongtong_minio_2024
+      MINIO_DOMAIN: localhost
+    ports:
+      - "9000:9000"  # API
+      - "9001:9001"  # Console
+    volumes:
+      - minio_data:/data
+    command: server /data --console-address ":9001"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+    networks:
+      - hongtong_network
+
+  # ===============================================
+  # MailHog (Email Testing)
+  # ===============================================
+  mailhog:
+    image: mailhog/mailhog:latest
+    container_name: hongtong_mailhog
+    restart: unless-stopped
+    ports:
+      - "1025:1025"  # SMTP
+      - "8025:8025"  # Web UI
+    environment:
+      MH_STORAGE: maildir
+      MH_MAILDIR_PATH: /maildir
+    volumes:
+      - mailhog_data:/maildir
+    networks:
+      - hongtong_network
+
+  # ===============================================
+  # Adminer (Database Management)
+  # ===============================================
+  adminer:
+    image: adminer:4-standalone
+    container_name: hongtong_adminer
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      ADMINER_DEFAULT_SERVER: mysql
+      ADMINER_DESIGN: lucas
+    depends_on:
+      - mysql
+      - mongodb
+    networks:
+      - hongtong_network
+
+  # ===============================================
+  # Elasticsearch (Search & Analytics) - Optional
+  # ===============================================
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.8.0
+    container_name: hongtong_elasticsearch
+    restart: unless-stopped
+    environment:
+      - node.name=hongtong-es-node
+      - cluster.name=hongtong-cluster
+      - discovery.type=single-node
+      - bootstrap.memory_lock=true
+      - "ES_JAVA_OPTS=-Xms512m -Xmx512m"
+      - xpack.security.enabled=false
+      - xpack.security.enrollment.enabled=false
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+    ports:
+      - "9200:9200"
+      - "9300:9300"
+    volumes:
+      - elasticsearch_data:/usr/share/elasticsearch/data
+    networks:
+      - hongtong_network
+    profiles:
+      - analytics  # Optional service
+
+  # ===============================================
+  # Kibana (Elasticsearch UI) - Optional
+  # ===============================================
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.8.0
+    container_name: hongtong_kibana
+    restart: unless-stopped
+    ports:
+      - "5601:5601"
+    environment:
+      ELASTICSEARCH_HOSTS: http://elasticsearch:9200
+      ELASTICSEARCH_USERNAME: ""
+      ELASTICSEARCH_PASSWORD: ""
+    depends_on:
+      - elasticsearch
+    networks:
+      - hongtong_network
+    profiles:
+      - analytics  # Optional service
+
+  # ===============================================
+  # PostgreSQL (Alternative/Additional Database) - Optional
+  # ===============================================
+  postgresql:
+    image: postgres:15-alpine
+    container_name: hongtong_postgresql
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: hongtong_analytics
+      POSTGRES_USER: hongtong_pg
+      POSTGRES_PASSWORD: hongtong_pg_2024
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgresql_data:/var/lib/postgresql/data
+      - ./postgresql/init:/docker-entrypoint-initdb.d
+    networks:
+      - hongtong_network
+    profiles:
+      - analytics  # Optional service
+
+  # ===============================================
+  # nginx (Reverse Proxy & Load Balancer) - Optional
+  # ===============================================
+  nginx:
+    image: nginx:alpine
+    container_name: hongtong_nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+      - ./nginx/conf.d:/etc/nginx/conf.d
+      - ./nginx/ssl:/etc/nginx/ssl
+      - ./nginx/logs:/var/log/nginx
+    depends_on:
+      - mysql
+      - mongodb
+      - redis
+      - minio
+    networks:
+      - hongtong_network
+    profiles:
+      - production  # Optional service for production-like setup
+
+# ===============================================
+# Docker Volumes
+# ===============================================
+volumes:
+  mysql_data:
+    driver: local
+  mongodb_data:
+    driver: local
+  mongodb_config:
+    driver: local
+  redis_data:
+    driver: local
+  minio_data:
+    driver: local
+  mailhog_data:
+    driver: local
+  elasticsearch_data:
+    driver: local
+  postgresql_data:
+    driver: local
+
+# ===============================================
+# Docker Networks
+# ===============================================
+networks:
+  hongtong_network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16

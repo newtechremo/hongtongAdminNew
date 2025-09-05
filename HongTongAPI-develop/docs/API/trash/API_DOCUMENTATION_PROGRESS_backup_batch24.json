@@ -1,0 +1,1996 @@
+{
+  "totalAPIs": 455,
+  "documented": 320,
+  "inProgress": null,
+  "lastUpdated": "2025-08-24 19:00",
+  "completedDomains": [
+    "user-management-critical",
+    "safety-incident-critical",
+    "attendance-management-basic",
+    "tongplace-management-basic",
+    "subscribe-plans-basic",
+    "contractor-management-core",
+    "partner-company-management-core",
+    "payment-processing-core",
+    "team-management-core",
+    "calendar-holiday-core",
+    "job-title-management-core",
+    "resource-management-basic",
+    "approval-workflow-core",
+    "employee-feedback-core",
+    "referral-codes-admin",
+    "announcements-core",
+    "file-management-core",
+    "system-status-core",
+    "permission-management-foundation",
+    "document-management-core",
+    "admin-oversight-basic",
+    "attendance-management-core",
+    "attendance-management-essential",
+    "attendance-management-advanced",
+    "quota-management-core",
+    "subscription-management",
+    "document-management-advanced",
+    "emergency-safety-critical",
+    "permission-management-advanced",
+    "safety-compliance-core",
+    "legal-compliance",
+    "business-workflow-management",
+    "authentication-advanced",
+    "business-operations-admin",
+    "profile-management-core",
+    "admin-analytics-reporting",
+    "document-management-specialized",
+    "user-management-advanced",
+    "tongplace-permission-advanced",
+    "admin-analytics-extended",
+    "emergency-safety-advanced",
+    "announcements-advanced",
+    "safety-compliance-advanced",
+    "document-management-workflow",
+    "integration-services-external",
+    "payment-integration-advanced",
+    "system-integration",
+    "advanced-business-logic-specialized",
+    "sales-management-advanced",
+    "document-management-compliance-workflows",
+    "construction-safety-compliance-advanced"
+  ],
+  "currentBatch": 23,
+  "completedAPIs": [
+    {
+      "method": "GET",
+      "path": "/admins/dau/period",
+      "documentPath": "admin-analytics/GET-admins-dau-period.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/admins/dau",
+      "documentPath": "admin-analytics/GET-admins-dau.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/admins/getallusers",
+      "documentPath": "admin-analytics/GET-admins-getallusers.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/admins/mau",
+      "documentPath": "admin-analytics/GET-admins-mau.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/admins/uniqueuser",
+      "documentPath": "admin-analytics/GET-admins-uniqueuser.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/admins/yau",
+      "documentPath": "admin-analytics/GET-admins-yau.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/search/authorized/person",
+      "documentPath": "approval-lines/GET-search-authorized-person.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/approval/lines/contractors/tongPlaceUUID/approvalLineUUID",
+      "documentPath": "approval-workflow/DELETE-approval-lines-contractors-tongPlaceUUID-approvalLineUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/approval/lines/partner/companies/tongPlaceUUID/approvalLineUUID",
+      "documentPath": "approval-workflow/DELETE-approval-lines-partner-companies-tongPlaceUUID-approvalLineUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/approval/lines/search/authorized/person",
+      "documentPath": "approval-workflow/GET-approval-lines-search-authorized-person.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/approval/lines/tong/places/tongPlaceUUID/partner/companies",
+      "documentPath": "approval-workflow/GET-approval-lines-tong-places-tongPlaceUUID-partner-companies.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/approval/lines/tongPlaceUUID/retrieve",
+      "documentPath": "approval-workflow/GET-approval-lines-tongPlaceUUID-retrieve.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/approval/lines/tongPlaceUUID",
+      "documentPath": "approval-workflow/GET-approval-lines-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/approval/lines/update/pin/state",
+      "documentPath": "approval-workflow/PATCH-approval-lines-update-pin-state.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/approval/lines/tongPlaceUUID/create",
+      "documentPath": "approval-workflow/POST-approval-lines-tongPlaceUUID-create.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/approval/lines/tongPlaceUUID",
+      "documentPath": "approval-workflow/POST-approval-lines-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/attendance/accidents/list/tongPlaceUUID",
+      "documentPath": "attendance-accidents/GET-attendance-accidents-list-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/tong/place/attendances/tongPlaceUUID/tongPlaceAttendanceUUID",
+      "documentPath": "attendance-management/DELETE-tong-place-attendances-tongPlaceUUID-tongPlaceAttendanceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/attendance/counts/resource/attendance/count/infos/tongPlaceUUID",
+      "documentPath": "attendance-management/GET-attendance-counts-resource-attendance-count-infos-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractor/attendance/counts/contractor/contractorUUID/each/tong/places/detail",
+      "documentPath": "attendance-management/GET-contractor-attendance-counts-contractor-contractorUUID-each-tong-places-detail.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractor/attendance/counts/tongPlaceUUID/contractorUUID",
+      "documentPath": "attendance-management/GET-contractor-attendance-counts-tongPlaceUUID-contractorUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractor/attendance/infos/tongPlaceUUID",
+      "documentPath": "attendance-management/GET-contractor-attendance-infos-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/partner/company/attendance/infos/tongPlaceUUID",
+      "documentPath": "attendance-management/GET-partner-company-attendance-infos-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/place/attendances/attendance/details/tongPlaceUUID",
+      "documentPath": "attendance-management/GET-tong-place-attendances-attendance-details-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/place/attendances/is/today/attendance",
+      "documentPath": "attendance-management/GET-tong-place-attendances-is-today-attendance.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/contractor/attendances/approve/attendance/purpose",
+      "documentPath": "attendance-management/PATCH-contractor-attendances-approve-attendance-purpose.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/partner/company/attendances/approve/attendance/purpose",
+      "documentPath": "attendance-management/PATCH-partner-company-attendances-approve-attendance-purpose.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/partner/company/attendances/change/role/role",
+      "documentPath": "attendance-management/PATCH-partner-company-attendances-change-role-role.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/tong/place/attendances/approve/attendance",
+      "documentPath": "attendance-management/PATCH-tong-place-attendances-approve-attendance.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/tong/place/attendances/leave/work",
+      "documentPath": "attendance-management/PATCH-tong-place-attendances-leave-work.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/tong/place/attendances/core/attendance/creation",
+      "documentPath": "attendance-management/POST-tong-place-attendances-core-attendance-creation.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/tong/place/attendances/qr/attendance",
+      "documentPath": "attendance-management/POST-tong-place-attendances-qr-attendance.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/tong/place/attendances",
+      "documentPath": "attendance-management/POST-tong-place-attendances.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/auth/temporary/authorization/code/certificate/purpose",
+      "documentPath": "authentication/PATCH-auth-temporary-authorization-code-certificate-purpose.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/temporary/authorization/code/request/code/purpose",
+      "documentPath": "authentication/POST-auth-temporary-authorization-code-request-code-purpose.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/admins/contractors/contractorUUID/business/register/number/image",
+      "documentPath": "business-operations-admin/PATCH-admins-contractors-contractorUUID-business-register-number-image.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/admins/construction/types/add/type/not/default/uuid",
+      "documentPath": "business-operations-admin/POST-admins-construction-types-add-type-not-default-uuid.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/tong/place/approve/back/office/tong/places",
+      "documentPath": "business-operations-admin/POST-tong-place-approve-back-office-tong-places.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/tong/place/approve/sales/managers/tong/places",
+      "documentPath": "business-operations-admin/POST-tong-place-approve-sales-managers-tong-places.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/back/office/access/tokens/cognito",
+      "documentPath": "business-workflow/GET-back-office-access-tokens-cognito.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/back/office/search/create/tong/places/transactions",
+      "documentPath": "business-workflow/GET-back-office-search-create-tong-places-transactions.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractor/search/create/tong/places/transactions",
+      "documentPath": "business-workflow/GET-contractor-search-create-tong-places-transactions.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/user/search/create/tong/places/transactions",
+      "documentPath": "business-workflow/GET-user-search-create-tong-places-transactions.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/back/office/approve/tong/places/allow/states",
+      "documentPath": "business-workflow/PATCH-back-office-approve-tong-places-allow-states.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/contractor/approve/tong/places/allow/states",
+      "documentPath": "business-workflow/PATCH-contractor-approve-tong-places-allow-states.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/national/holli/days/list/nationalCode",
+      "documentPath": "calendar-holiday/GET-national-holli-days-list-nationalCode.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/national/holli/days/meta/data",
+      "documentPath": "calendar-holiday/GET-national-holli-days-meta-data.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/national/holli/days/meta/data",
+      "documentPath": "calendar-holiday/PATCH-national-holli-days-meta-data.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/contractors/contractorUUID/tong/places/tongPlaceUUID/announcements/announcementId",
+      "documentPath": "communication/announcements/DELETE-contractors-contractorUUID-tong-places-tongPlaceUUID-announcements-announcementId.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractors/contractorUUID/announcements/announcementId/cursor",
+      "documentPath": "communication/announcements/GET-contractors-contractorUUID-announcements-announcementId-cursor.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractors/contractorUUID/announcements/announcementId/page",
+      "documentPath": "communication/announcements/GET-contractors-contractorUUID-announcements-announcementId-page.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractors/contractorUUID/search/cursor",
+      "documentPath": "communication/announcements/GET-contractors-contractorUUID-search-cursor.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractors/contractorUUID/search/page",
+      "documentPath": "communication/announcements/GET-contractors-contractorUUID-search-page.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/me/announcements",
+      "documentPath": "communication/announcements/GET-me-announcements.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/contractors/contractorUUID/tong/places/tongPlaceUUID/announcements/announcementId",
+      "documentPath": "communication/announcements/PATCH-contractors-contractorUUID-tong-places-tongPlaceUUID-announcements-announcementId.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractors/contractorUUID/partner/companies/partnerCompanyUUID/tong/places/tongPlaceUUID",
+      "documentPath": "communication/announcements/POST-contractors-contractorUUID-partner-companies-partnerCompanyUUID-tong-places-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractors/contractorUUID/tong/places/tongPlaceUUID",
+      "documentPath": "communication/announcements/POST-contractors-contractorUUID-tong-places-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/approve/attendance/users/userUUID/purpose",
+      "documentPath": "contractor-attendances/DELETE-approve-attendance-users-userUUID-purpose.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractors/infos",
+      "documentPath": "contractor-management/GET-contractors-infos.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractors/owner/and/co/owner/contractorUUID",
+      "documentPath": "contractor-management/GET-contractors-owner-and-co-owner-contractorUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractors/search/tong/place/contractorUUID",
+      "documentPath": "contractor-management/GET-contractors-search-tong-place-contractorUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/contractors/update/infos",
+      "documentPath": "contractor-management/PATCH-contractors-update-infos.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractors/logo/img/contractorUUID",
+      "documentPath": "contractor-management/POST-contractors-logo-img-contractorUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractor/permission/profiles",
+      "documentPath": "contractor-permission-profiles/GET-contractor-permission-profiles.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/access/tokens/cognito",
+      "documentPath": "contractors/GET-access-tokens-cognito.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/back/office/access/tokens/cognito",
+      "documentPath": "contractors/GET-back-office-access-tokens-cognito.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/all/private/files/access/tokens/cognito",
+      "documentPath": "document-management/GET-all-private-files-access-tokens-cognito.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/all/risk/assessment/documents/tongPlaceUUID",
+      "documentPath": "document-management/GET-all-risk-assessment-documents-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/organizations/tongPlaceUUID/aggregations/approve/data",
+      "documentPath": "document-management/GET-organizations-tongPlaceUUID-aggregations-approve-data.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/work/plan/documents/guide/data",
+      "documentPath": "document-management/GET-work-plan-documents-guide-data.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/all/private/files/access/tokens/cognito",
+      "documentPath": "documents/GET-all-private-files-access-tokens-cognito.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/all/private/files/access/tokens/cognito",
+      "documentPath": "documents/GET-documents-all-private-files-access-tokens-cognito.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/all/risk/assessment/documents/tongPlaceUUID/admin",
+      "documentPath": "documents/GET-documents-all-risk-assessment-documents-tongPlaceUUID-admin.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/all/risk/assessment/documents/tongPlaceUUID/detail/documentId/confirm/list",
+      "documentPath": "documents/GET-documents-all-risk-assessment-documents-tongPlaceUUID-detail-documentId-confirm-list.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/all/risk/assessment/documents/tongPlaceUUID/detail/documentId",
+      "documentPath": "documents/GET-documents-all-risk-assessment-documents-tongPlaceUUID-detail-documentId.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/all/risk/assessment/documents/tongPlaceUUID",
+      "documentPath": "documents/GET-documents-all-risk-assessment-documents-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/risk/assessment/meeting/record/documents/tongPlaceUUID",
+      "documentPath": "documents/GET-documents-risk-assessment-meeting-record-documents-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/risk/assessment/meeting/record/organizations/tongPlaceUUID/aggregations/approve/data",
+      "documentPath": "documents/GET-documents-risk-assessment-meeting-record-organizations-tongPlaceUUID-aggregations-approve-data.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/tbm/documents/tongPlaceUUID/detail/documentId",
+      "documentPath": "documents/GET-documents-tbm-documents-tongPlaceUUID-detail-documentId.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/tbm/documents/tongPlaceUUID",
+      "documentPath": "documents/GET-documents-tbm-documents-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/tbm/organizations/tongPlaceUUID/aggregations/approve/data",
+      "documentPath": "documents/GET-documents-tbm-organizations-tongPlaceUUID-aggregations-approve-data.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/work/plan/documents/vehicle/operation/tongPlaceUUID",
+      "documentPath": "documents/GET-documents-work-plan-documents-vehicle-operation-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/work/plan/organizations/tongPlaceUUID/aggregations/approve/data",
+      "documentPath": "documents/GET-documents-work-plan-organizations-tongPlaceUUID-aggregations-approve-data.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/documents/all/risk/assessment/documents/tongPlaceUUID/confirm/list/documentId",
+      "documentPath": "documents/PATCH-documents-all-risk-assessment-documents-tongPlaceUUID-confirm-list-documentId.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractors/contractorUUID/tbm/documents/documentId/a/cha/accidents",
+      "documentPath": "documents/POST-contractors-contractorUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/partner/companies/partnerCompanyUUID/tbm/documents/documentId/a/cha/accidents",
+      "documentPath": "documents/POST-partner-companies-partnerCompanyUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/tong/places/tongPlaceUUID/tbm/documents/documentId/a/cha/accidents",
+      "documentPath": "documents/POST-tong-places-tongPlaceUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractorUUID/risk/categories/major",
+      "documentPath": "documents-contractors/GET-contractorUUID-risk-categories-major.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractorUUID/risk/categories/risk/factor",
+      "documentPath": "documents-contractors/GET-contractorUUID-risk-categories-risk-factor.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/contractorUUID/risk/assessments/documentId/approval/state",
+      "documentPath": "documents-contractors/PATCH-contractorUUID-risk-assessments-documentId-approval-state.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractorUUID/create/first/risk/assessment",
+      "documentPath": "documents-contractors/POST-contractorUUID-create-first-risk-assessment.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractorUUID/occasional/risk/assessments/risk/frequency",
+      "documentPath": "documents-contractors/POST-contractorUUID-occasional-risk-assessments-risk-frequency.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractorUUID/occasional/risk/assessments/risk/level",
+      "documentPath": "documents-contractors/POST-contractorUUID-occasional-risk-assessments-risk-level.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractorUUID/regular/risk/assessments",
+      "documentPath": "documents-contractors/POST-contractorUUID-regular-risk-assessments.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractorUUID/risk/assessment/meeting/record/documents",
+      "documentPath": "documents-contractors/POST-contractorUUID-risk-assessment-meeting-record-documents.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractorUUID/risk/categories/major",
+      "documentPath": "documents-contractors/POST-contractorUUID-risk-categories-major.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractorUUID/tbm/assessments",
+      "documentPath": "documents-contractors/POST-contractorUUID-tbm-assessments.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractorUUID/work/plan/documents/vehicle/operation",
+      "documentPath": "documents-contractors/POST-contractorUUID-work-plan-documents-vehicle-operation.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/contractorUUID",
+      "documentPath": "documents-contractors/POST-contractorUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "01",
+      "path": "/create/major/risk/category",
+      "documentPath": "documents-partner-companies/01-create-major-risk-category.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "02",
+      "path": "/create/sub/risk/category",
+      "documentPath": "documents-partner-companies/02-create-sub-risk-category.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "03",
+      "path": "/create/first/risk/assessment",
+      "documentPath": "documents-partner-companies/03-create-first-risk-assessment.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "04",
+      "path": "/create/regular/risk/assessment",
+      "documentPath": "documents-partner-companies/04-create-regular-risk-assessment.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "05",
+      "path": "/create/occasional/risk/assessment/risk/level",
+      "documentPath": "documents-partner-companies/05-create-occasional-risk-assessment-risk-level.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "06",
+      "path": "/create/tbm/document",
+      "documentPath": "documents-partner-companies/06-create-tbm-document.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "07",
+      "path": "/create/vehicle/work/plan",
+      "documentPath": "documents-partner-companies/07-create-vehicle-work-plan.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "08",
+      "path": "/create/meeting/record",
+      "documentPath": "documents-partner-companies/08-create-meeting-record.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "01",
+      "path": "/create/first/risk/assessment",
+      "documentPath": "documents-tong-places/01-create-first-risk-assessment.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "02",
+      "path": "/create/regular/risk/assessment",
+      "documentPath": "documents-tong-places/02-create-regular-risk-assessment.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "03",
+      "path": "/create/occasional/risk/assessment/risk/level",
+      "documentPath": "documents-tong-places/03-create-occasional-risk-assessment-risk-level.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "04",
+      "path": "/create/occasional/risk/assessment/frequency",
+      "documentPath": "documents-tong-places/04-create-occasional-risk-assessment-frequency.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "05",
+      "path": "/create/tbm/assessment",
+      "documentPath": "documents-tong-places/05-create-tbm-assessment.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "06",
+      "path": "/add/tbm/images",
+      "documentPath": "documents-tong-places/06-add-tbm-images.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "07",
+      "path": "/remove/tbm/images",
+      "documentPath": "documents-tong-places/07-remove-tbm-images.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "08",
+      "path": "/update/tbm/document",
+      "documentPath": "documents-tong-places/08-update-tbm-document.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "09",
+      "path": "/create/major/risk/category",
+      "documentPath": "documents-tong-places/09-create-major-risk-category.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "10",
+      "path": "/delete/major/risk/category",
+      "documentPath": "documents-tong-places/10-delete-major-risk-category.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "11",
+      "path": "/create/sub/risk/category",
+      "documentPath": "documents-tong-places/11-create-sub-risk-category.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "12",
+      "path": "/delete/sub/risk/category",
+      "documentPath": "documents-tong-places/12-delete-sub-risk-category.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "13",
+      "path": "/search/major/risk/categories",
+      "documentPath": "documents-tong-places/13-search-major-risk-categories.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "14",
+      "path": "/search/risk/factor/categories",
+      "documentPath": "documents-tong-places/14-search-risk-factor-categories.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "15",
+      "path": "/toggle/document/approval/state",
+      "documentPath": "documents-tong-places/15-toggle-document-approval-state.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "CREATE",
+      "path": "/emergency/siren/settings",
+      "documentPath": "emergency-safety/create-emergency-siren-settings.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "CREATE",
+      "path": "/emergency/siren",
+      "documentPath": "emergency-safety/create-emergency-siren.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DEACTIVATE",
+      "path": "/emergency/siren",
+      "documentPath": "emergency-safety/deactivate-emergency-siren.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/emergency/siren/by/tongplace",
+      "documentPath": "emergency-safety/get-emergency-siren-by-tongplace.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/emergency/siren/detail/contractor",
+      "documentPath": "emergency-safety/get-emergency-siren-detail-contractor.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/emergency/siren/detail/partner/company",
+      "documentPath": "emergency-safety/get-emergency-siren-detail-partner-company.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/emergency/siren/for/first/check",
+      "documentPath": "emergency-safety/get-emergency-siren-for-first-check.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/emergency/siren/list/contractor",
+      "documentPath": "emergency-safety/get-emergency-siren-list-contractor.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/emergency/siren/state",
+      "documentPath": "emergency-safety/get-emergency-siren-state.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/escape/target/user/detail",
+      "documentPath": "emergency-safety/get-escape-target-user-detail.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/escape/target/users",
+      "documentPath": "emergency-safety/get-escape-target-users.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/escape/targets/by/organization",
+      "documentPath": "emergency-safety/get-escape-targets-by-organization.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "UPDATE",
+      "path": "/emergency/siren/settings",
+      "documentPath": "emergency-safety/update-emergency-siren-settings.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "UPDATE",
+      "path": "/escape/status",
+      "documentPath": "emergency-safety/update-escape-status.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "UPDATE",
+      "path": "/escape/target/locations",
+      "documentPath": "emergency-safety/update-escape-target-locations.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/contractors/contractorUUID/tong/places/tongPlaceUUID/siren/list",
+      "documentPath": "emergency-sirens/GET-contractors-contractorUUID-tong-places-tongPlaceUUID-siren-list.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/places/tongPlaceUUID/sirens/emergencySirenId",
+      "documentPath": "emergency-sirens/GET-tong-places-tongPlaceUUID-sirens-emergencySirenId.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/places/tongPlaceUUID/sirens/in/tong/place",
+      "documentPath": "emergency-sirens/GET-tong-places-tongPlaceUUID-sirens-in-tong-place.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/sirens/emergencySirenId/escape/targets/escape/state",
+      "documentPath": "emergency-sirens/PATCH-sirens-emergencySirenId-escape-targets-escape-state.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/sirens/emergencySirenId/escape/targets/locations",
+      "documentPath": "emergency-sirens/PATCH-sirens-emergencySirenId-escape-targets-locations.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/employee/feedback/tong/places/tongPlaceUUID/feed/back/employeeFeedBackUUID",
+      "documentPath": "employee-feedback/DELETE-employee-feedback-tong-places-tongPlaceUUID-feed-back-employeeFeedBackUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/employee/feedback/tong/places/tongPlaceUUID/feed/back/public/list/employeeFeedBackUUID",
+      "documentPath": "employee-feedback/GET-employee-feedback-tong-places-tongPlaceUUID-feed-back-public-list-employeeFeedBackUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/employee/feedback/tong/places/tongPlaceUUID/feed/back/public/list",
+      "documentPath": "employee-feedback/GET-employee-feedback-tong-places-tongPlaceUUID-feed-back-public-list.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/employee/feedback/tong/places/tongPlaceUUID/feed/back/employeeFeedBackUUID/is/public",
+      "documentPath": "employee-feedback/PATCH-employee-feedback-tong-places-tongPlaceUUID-feed-back-employeeFeedBackUUID-is-public.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/employee/feedback/tong/places/tongPlaceUUID/feed/back",
+      "documentPath": "employee-feedback/POST-employee-feedback-tong-places-tongPlaceUUID-feed-back.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/files/fileUUID/comprehensive",
+      "documentPath": "file-management/PATCH-files-fileUUID-comprehensive.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/files/fileUUID",
+      "documentPath": "file-management/PATCH-files-fileUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/job/titles",
+      "documentPath": "job-title-management/GET-job-titles.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/job/titles/creator",
+      "documentPath": "job-title-management/PATCH-job-titles-creator.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/consent/links",
+      "documentPath": "legal-compliance/GET-consent-links.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/consent/links",
+      "documentPath": "legal-compliance/POST-consent-links.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/partner/companies/infos",
+      "documentPath": "partner-company-management/GET-partner-companies-infos.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/partner/companies/search/tong/place/partnerCompanyUUID",
+      "documentPath": "partner-company-management/GET-partner-companies-search-tong-place-partnerCompanyUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/partner/companies/update/infos",
+      "documentPath": "partner-company-management/PATCH-partner-companies-update-infos.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/partner/companies",
+      "documentPath": "partner-company-management/POST-partner-companies.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/payments/request/billing/auth/responseStatus",
+      "documentPath": "payment-processing/GET-payments-request-billing-auth-responseStatus.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/payments/confirm",
+      "documentPath": "payment-processing/POST-payments-confirm.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/payments/test/orderId",
+      "documentPath": "payment-processing/POST-payments-test-orderId.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/test/request/billing/auth/responseStatus",
+      "documentPath": "payments/GET-test-request-billing-auth-responseStatus.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/contractor/permissions/manage/contractorUUID",
+      "documentPath": "permission-management/PATCH-contractor-permissions-manage-contractorUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/partner/company/permissions/manage/partnerCompanyUUID",
+      "documentPath": "permission-management/PATCH-partner-company-permissions-manage-partnerCompanyUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/profiles/remove/basic/safety/and/health/training/certificate/userUUID",
+      "documentPath": "profile-management/DELETE-profiles-remove-basic-safety-and-health-training-certificate-userUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/profiles/remove/profile/img",
+      "documentPath": "profile-management/DELETE-profiles-remove-profile-img.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/profiles/me",
+      "documentPath": "profile-management/GET-profiles-me.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/profiles/file/share/other/file/into/tong/place",
+      "documentPath": "profile-management/PATCH-profiles-file-share-other-file-into-tong-place.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/profiles",
+      "documentPath": "profile-management/PATCH-profiles.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/profiles/basic/safety/and/health/training/certificate",
+      "documentPath": "profile-management/POST-profiles-basic-safety-and-health-training-certificate.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/basic/safety/and/health/training/certificate",
+      "documentPath": "profiles/POST-basic-safety-and-health-training-certificate.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/quota/templates/id",
+      "documentPath": "quota-management/DELETE-quota-templates-id.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/quota/templates/id",
+      "documentPath": "quota-management/GET-quota-templates-id.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/quota/templates",
+      "documentPath": "quota-management/GET-quota-templates.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/quota/templates/id",
+      "documentPath": "quota-management/PATCH-quota-templates-id.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/quota/templates",
+      "documentPath": "quota-management/POST-quota-templates.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/admins/referral/codes/list",
+      "documentPath": "referral-codes/GET-admins-referral-codes-list.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/admins/referral/codes",
+      "documentPath": "referral-codes/POST-admins-referral-codes.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/subscribe/plans/available/list",
+      "documentPath": "resource-management/GET-subscribe-plans-available-list.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/safety/educations/contractors/contractorUUID/tong/places/tongPlaceUUID/documents/safetyEducationId",
+      "documentPath": "safety-compliance/DELETE-safety-educations-contractors-contractorUUID-tong-places-tongPlaceUUID-documents-safetyEducationId.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/safety/educations/list/tongPlaceUUID",
+      "documentPath": "safety-compliance/GET-safety-educations-list-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/safety/educations/over/month/monthCount/list/tongPlaceUUID",
+      "documentPath": "safety-compliance/GET-safety-educations-over-month-monthCount-list-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/safety/educations/tong/places/tongPlaceUUID/detail/documentId",
+      "documentPath": "safety-compliance/GET-safety-educations-tong-places-tongPlaceUUID-detail-documentId.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/safety/educations/tong/places/tongPlaceUUID/latest/one",
+      "documentPath": "safety-compliance/GET-safety-educations-tong-places-tongPlaceUUID-latest-one.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/safety/educations",
+      "documentPath": "safety-compliance/GET-safety-educations.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/safety/educations/document/safetyEducationId/contractors/contractorUUID/tong/places/tongPlaceUUID/confirm/list",
+      "documentPath": "safety-compliance/PATCH-safety-educations-document-safetyEducationId-contractors-contractorUUID-tong-places-tongPlaceUUID-confirm-list.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/safety/educations/contractors/contractorUUID/tong/places/tongPlaceUUID",
+      "documentPath": "safety-compliance/POST-safety-educations-contractors-contractorUUID-tong-places-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/safety/educations/document/safetyEducationId/tong/places/tongPlaceUUID/safety/education/images",
+      "documentPath": "safety-compliance/POST-safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-safety-education-images.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/safety/educations/partner/companies/partnerCompanyUUID/tong/places/tongPlaceUUID",
+      "documentPath": "safety-compliance/POST-safety-educations-partner-companies-partnerCompanyUUID-tong-places-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/emergency/sirens/solved",
+      "documentPath": "safety-incident/PATCH-emergency-sirens-solved.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/attendance/accidents",
+      "documentPath": "safety-incident/POST-attendance-accidents.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/emergency/sirens",
+      "documentPath": "safety-incident/POST-emergency-sirens.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/available/list",
+      "documentPath": "subscribe-plans/GET-available-list.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/subscribe/plans/available/list/comprehensive",
+      "documentPath": "subscription-management/GET-subscribe-plans-available-list-comprehensive.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/subscribe/plans/comprehensive",
+      "documentPath": "subscription-management/POST-subscribe-plans-comprehensive.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/status/remove",
+      "documentPath": "system-status/DELETE-status-remove.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/status/list",
+      "documentPath": "system-status/GET-status-list.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/status/update",
+      "documentPath": "system-status/PATCH-status-update.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/status/create",
+      "documentPath": "system-status/POST-status-create.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/teams/search/contractor/team",
+      "documentPath": "team-management/GET-teams-search-contractor-team.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/teams/search/partner/company/team",
+      "documentPath": "team-management/GET-teams-search-partner-company-team.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/teams/search/tong/place/team",
+      "documentPath": "team-management/GET-teams-search-tong-place-team.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/teams/contractor/team",
+      "documentPath": "team-management/POST-teams-contractor-team.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/teams/partner/company/team",
+      "documentPath": "team-management/POST-teams-partner-company-team.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/teams/tong/place/team",
+      "documentPath": "team-management/POST-teams-tong-place-team.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/tong/place/permissions/id",
+      "documentPath": "tong-place-permissions/DELETE-tong-place-permissions-id.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/place/permission/profiles/agreement/form",
+      "documentPath": "tong-place-permissions/GET-tong-place-permission-profiles-agreement-form.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/place/permission/profiles/back/office/search/workers",
+      "documentPath": "tong-place-permissions/GET-tong-place-permission-profiles-back-office-search-workers.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/place/permission/profiles/search/workers",
+      "documentPath": "tong-place-permissions/GET-tong-place-permission-profiles-search-workers.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/place/permissions/id",
+      "documentPath": "tong-place-permissions/GET-tong-place-permissions-id.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/place/permissions",
+      "documentPath": "tong-place-permissions/GET-tong-place-permissions.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/tong/place/permissions/manage/tongPlaceUUID",
+      "documentPath": "tong-place-permissions/PATCH-tong-place-permissions-manage-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/tong/place/permission/profiles/tong/place/file/tongPlacePermissionProfileUUID",
+      "documentPath": "tong-place-permissions/POST-tong-place-permission-profiles-tong-place-file-tongPlacePermissionProfileUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/tong/place/permissions",
+      "documentPath": "tong-place-permissions/POST-tong-place-permissions.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PUT",
+      "path": "/tong/place/permissions/id",
+      "documentPath": "tong-place-permissions/PUT-tong-place-permissions-id.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/existing/contractor",
+      "documentPath": "tong-places/GET-existing-contractor.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/list",
+      "documentPath": "tong-places/GET-list.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/back/office/admins/tong/places/allow/states",
+      "documentPath": "tong-places/PATCH-back-office-admins-tong-places-allow-states.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/business/number/duplicate/check",
+      "documentPath": "tong-places/PATCH-business-number-duplicate-check.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/tong/place/number/duplicate/check",
+      "documentPath": "tong-places/PATCH-tong-place-number-duplicate-check.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/create/tong/place/transaction",
+      "documentPath": "tong-places/POST-create-tong-place-transaction.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/create",
+      "documentPath": "tong-places/POST-create.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/register/initialization/contractors",
+      "documentPath": "tong-places/POST-register-initialization-contractors.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/register/initialization/tong/places",
+      "documentPath": "tong-places/POST-register-initialization-tong-places.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/places/find/one/tongPlaceUUID",
+      "documentPath": "tongplace-management/GET-tong-places-find-one-tongPlaceUUID.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "DELETE",
+      "path": "/users",
+      "documentPath": "user-management/DELETE-users.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/back/office/admins/sales/managers/salesManagerUUID/profiles/detail",
+      "documentPath": "user-management/GET-back-office-admins-sales-managers-salesManagerUUID-profiles-detail.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/back/office/admins/sales/managers/search",
+      "documentPath": "user-management/GET-back-office-admins-sales-managers-search.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/back/office/admins/users/search/permissions",
+      "documentPath": "user-management/GET-back-office-admins-users-search-permissions.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/back/office/admins/users/search",
+      "documentPath": "user-management/GET-back-office-admins-users-search.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/back/office/sales/managers/profiles/detail",
+      "documentPath": "user-management/GET-back-office-sales-managers-profiles-detail.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/back/office/sales/managers/reset/password/email",
+      "documentPath": "user-management/GET-back-office-sales-managers-reset-password-email.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/sales/manager/profile/detail",
+      "documentPath": "user-management/GET-sales-manager-profile-detail.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/users/permission",
+      "documentPath": "user-management/GET-users-permission.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "GET",
+      "path": "/users/profiles",
+      "documentPath": "user-management/GET-users-profiles.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/auth/temporary/authorization/code/certificate",
+      "documentPath": "user-management/PATCH-auth-temporary-authorization-code-certificate.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/back/office/admins/salesManagerUUID/sales/managers/profiles",
+      "documentPath": "user-management/PATCH-back-office-admins-salesManagerUUID-sales-managers-profiles.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/back/office/sales/managers/password",
+      "documentPath": "user-management/PATCH-back-office-sales-managers-password.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/back/office/sales/managers/profiles",
+      "documentPath": "user-management/PATCH-back-office-sales-managers-profiles.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/users/back/office/admins/users/permissions",
+      "documentPath": "user-management/PATCH-users-back-office-admins-users-permissions.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/users/recover",
+      "documentPath": "user-management/PATCH-users-recover.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/users/reset/password",
+      "documentPath": "user-management/PATCH-users-reset-password.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/users/set/password",
+      "documentPath": "user-management/PATCH-users-set-password.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/users/signature/initialize",
+      "documentPath": "user-management/PATCH-users-signature-initialize.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/users/terms/of/service/agreement",
+      "documentPath": "user-management/PATCH-users-terms-of-service-agreement.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/temporary/authorization/code/request/code",
+      "documentPath": "user-management/POST-auth-temporary-authorization-code-request-code.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/back/office/sales/managers/reset/password/email",
+      "documentPath": "user-management/POST-back-office-sales-managers-reset-password-email.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/users/back/office/admins/create/account",
+      "documentPath": "user-management/POST-users-back-office-admins-create-account.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/users/back/office/admins/sales/managers/create/account",
+      "documentPath": "user-management/POST-users-back-office-admins-sales-managers-create-account.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/users/back/office/admins/sign/in",
+      "documentPath": "user-management/POST-users-back-office-admins-sign-in.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/users/back/office/sales/managers/sign/in",
+      "documentPath": "user-management/POST-users-back-office-sales-managers-sign-in.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/users/create/account",
+      "documentPath": "user-management/POST-users-create-account.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/users/create/temporary/access/token",
+      "documentPath": "user-management/POST-users-create-temporary-access-token.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/users/profile/initialize",
+      "documentPath": "user-management/POST-users-profile-initialize.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/users/refresh/token",
+      "documentPath": "user-management/POST-users-refresh-token.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/users/sign/in",
+      "documentPath": "user-management/POST-users-sign-in.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "POST",
+      "path": "/users/sign/up/web",
+      "documentPath": "user-management/POST-users-sign-up-web.md",
+      "completedAt": "2025-08-24 17:52"
+    },
+    {
+      "method": "PATCH",
+      "path": "/files/fileUUID",
+      "documentPath": "file-management/PATCH-files-fileUUID.md",
+      "completedAt": "2025-08-24 18:15"
+    },
+    {
+      "method": "POST",
+      "path": "/profiles/basic/safety/and/health/training/certificate",
+      "documentPath": "profile-management/POST-profiles-basic-safety-and-health-training-certificate.md",
+      "completedAt": "2025-08-24 18:15"
+    },
+    {
+      "method": "PATCH",
+      "path": "/profiles/file/share/other/file/into/tong/place",
+      "documentPath": "profile-management/PATCH-profiles-file-share-other-file-into-tong-place.md",
+      "completedAt": "2025-08-24 18:15"
+    },
+    {
+      "method": "GET",
+      "path": "/tong/place/permission/profiles/search/workers/with/files",
+      "documentPath": "tong-place-permissions/GET-tong-place-permission-profiles-search-workers-with-files.md",
+      "completedAt": "2025-08-24 18:15"
+    },
+    {
+      "method": "POST",
+      "path": "/tong/place/permission/profiles/tong/place/file/tongPlacePermissionProfileUUID",
+      "documentPath": "tong-place-permissions/POST-tong-place-permission-profiles-tong-place-file-tongPlacePermissionProfileUUID.md",
+      "completedAt": "2025-08-24 18:15"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/organizations/tongPlaceUUID/aggregations/approve/data",
+      "documentPath": "documents/GET-documents-organizations-tongPlaceUUID-aggregations-approve-data.md",
+      "completedAt": "2025-08-24 18:15"
+    },
+    {
+      "method": "PATCH",
+      "path": "/documents/all/risk/assessment/documents/tongPlaceUUID/confirm/list/documentId",
+      "documentPath": "documents/PATCH-documents-all-risk-assessment-documents-tongPlaceUUID-confirm-list-documentId.md",
+      "completedAt": "2025-08-24 18:15"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/work/plan/documents/organizations/tongPlaceUUID/aggregations/approve/data",
+      "documentPath": "documents/GET-documents-work-plan-organizations-tongPlaceUUID-aggregations-approve-data.md",
+      "completedAt": "2025-08-24 18:15"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/risk/assessment/meeting/record/documents/organizations/tongPlaceUUID/aggregations/approve/data",
+      "documentPath": "documents/GET-documents-risk-assessment-meeting-record-organizations-tongPlaceUUID-aggregations-approve-data.md",
+      "completedAt": "2025-08-24 18:15"
+    },
+    {
+      "method": "GET",
+      "path": "/documents/tbm/documents/organizations/tongPlaceUUID/aggregations/approve/data",
+      "documentPath": "documents/GET-documents-tbm-organizations-tongPlaceUUID-aggregations-approve-data.md",
+      "completedAt": "2025-08-24 18:15"
+    },
+    {
+      "method": "GET",
+      "path": "/payments/request/billing/auth/responseStatus",
+      "documentPath": "payment-processing/GET-payments-request-billing-auth-responseStatus.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "GET",
+      "path": "/payments/test/request/billing/auth/responseStatus",
+      "documentPath": "payment-processing/GET-payments-test-request-billing-auth-responseStatus.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "POST",
+      "path": "/payments/test/orderId",
+      "documentPath": "payment-processing/POST-payments-test-orderId.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "POST",
+      "path": "/payments/test/card/docs",
+      "documentPath": "payment-processing/POST-payments-test-card-docs.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "POST",
+      "path": "/payments/test/payment/docs",
+      "documentPath": "payment-processing/POST-payments-test-payment-docs.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "POST",
+      "path": "/payments/test/promotion/card/docs",
+      "documentPath": "payment-processing/POST-payments-test-promotion-card-docs.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "POST",
+      "path": "/payments/test/billing/docs",
+      "documentPath": "payment-processing/POST-payments-test-billing-docs.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "POST",
+      "path": "/payments/test/cash/receipt/docs",
+      "documentPath": "payment-processing/POST-payments-test-cash-receipt-docs.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "GET",
+      "path": "/payments/id",
+      "documentPath": "payment-processing/GET-payments-id.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "PATCH",
+      "path": "/payments/id",
+      "documentPath": "payment-processing/PATCH-payments-id.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "DELETE",
+      "path": "/payments/id",
+      "documentPath": "payment-processing/DELETE-payments-id.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "POST",
+      "path": "/users/create/short/url",
+      "documentPath": "user-management/POST-users-create-short-url.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "POST",
+      "path": "/users/create/short/url/group",
+      "documentPath": "user-management/POST-users-create-short-url-group.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "POST",
+      "path": "/users/create/user/with/short/url",
+      "documentPath": "user-management/POST-users-create-user-with-short-url.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "PATCH",
+      "path": "/users/update/device/token",
+      "documentPath": "user-management/PATCH-users-update-device-token.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "POST",
+      "path": "/users/sign/out/connectPlatform",
+      "documentPath": "user-management/POST-users-sign-out-connectPlatform.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "documentPath": "system-integration/GET-health.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "GET",
+      "path": "/health/advanced",
+      "documentPath": "system-integration/GET-health-advanced.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "GET",
+      "path": "/queues/dashboard",
+      "documentPath": "system-integration/GET-queues-dashboard.md",
+      "completedAt": "2025-08-24 18:30"
+    },
+    {
+      "method": "GET",
+      "path": "/sales/managers/referral/codes/list",
+      "documentPath": "referral-codes/GET-sales-managers-referral-codes-list.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "PATCH",
+      "path": "/sales/managers/referral/codes",
+      "documentPath": "referral-codes/PATCH-sales-managers-referral-codes.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "POST",
+      "path": "/admins/construction/types/add/type/not/default/uuid",
+      "documentPath": "business-operations-admin/POST-admins-construction-types-add-type-not-default-uuid.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "PATCH",
+      "path": "/admins/contractors/contractorUUID/business/register/number/image",
+      "documentPath": "business-operations-admin/PATCH-admins-contractors-contractorUUID-business-register-number-image.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "POST",
+      "path": "/status/create",
+      "documentPath": "system-status/POST-status-create.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "GET",
+      "path": "/status/list",
+      "documentPath": "system-status/GET-status-list.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "PATCH",
+      "path": "/status/update",
+      "documentPath": "system-status/PATCH-status-update.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "DELETE",
+      "path": "/status/remove",
+      "documentPath": "system-status/DELETE-status-remove.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "POST",
+      "path": "/admins/referral/codes",
+      "documentPath": "referral-codes/POST-admins-referral-codes.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "GET",
+      "path": "/admins/referral/codes/list",
+      "documentPath": "referral-codes/GET-admins-referral-codes-list.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "POST",
+      "path": "/approve/back/office/tong/places",
+      "documentPath": "business-operations-admin/POST-tong-place-approve-back-office-tong-places.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "POST",
+      "path": "/approve/sales/managers/tong/places",
+      "documentPath": "business-operations-admin/POST-tong-place-approve-sales-managers-tong-places.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "GET",
+      "path": "/back/office/admins/users/search/permissions",
+      "documentPath": "user-management/GET-back-office-admins-users-search-permissions.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "PATCH",
+      "path": "/users/back/office/admins/users/permissions",
+      "documentPath": "user-management/PATCH-users-back-office-admins-users-permissions.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "POST",
+      "path": "/users/back/office/admins/sales/managers/create/account",
+      "documentPath": "user-management/POST-users-back-office-admins-sales-managers-create-account.md",
+      "completedAt": "2025-08-24 18:45"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/contractors/contractorUUID/regular/risk/assessments/documentId",
+      "documentPath": "documents-contractors/DELETE-contractors-contractorUUID-regular-risk-assessments-documentId.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/contractors/contractorUUID/occasional/risk/assessments/documentId",
+      "documentPath": "documents-contractors/DELETE-contractors-contractorUUID-occasional-risk-assessments-documentId.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/contractors/contractorUUID/tbm/assessments/documentId",
+      "documentPath": "documents-contractors/DELETE-contractors-contractorUUID-tbm-assessments-documentId.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/contractors/contractorUUID/work/plan/documents/documentId",
+      "documentPath": "documents-contractors/DELETE-contractors-contractorUUID-work-plan-documents-documentId.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/contractors/contractorUUID/risk/assessment/meeting/record/documents/documentId",
+      "documentPath": "documents-contractors/DELETE-contractors-contractorUUID-risk-assessment-meeting-record-documents-documentId.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "POST",
+      "path": "/documents/contractors/contractorUUID/risk/categories/major/majorCategoryUUID/sub",
+      "documentPath": "documents-contractors/POST-contractors-contractorUUID-risk-categories-major-majorCategoryUUID-sub.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/contractors/contractorUUID/risk/categories/major/majorCategoryUUID",
+      "documentPath": "documents-contractors/DELETE-contractors-contractorUUID-risk-categories-major-majorCategoryUUID.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/contractors/contractorUUID/risk/categories/major/majorCategoryUUID/sub/subCategoryUUID",
+      "documentPath": "documents-contractors/DELETE-contractors-contractorUUID-risk-categories-major-majorCategoryUUID-sub-subCategoryUUID.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "POST",
+      "path": "/documents/contractors/contractorUUID/tbm/documents/documentId/a/cha/accidents",
+      "documentPath": "documents-contractors/POST-contractors-contractorUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "POST",
+      "path": "/documents/contractors/contractorUUID/tbm/documents/documentId/notes",
+      "documentPath": "documents-contractors/POST-contractors-contractorUUID-tbm-documents-documentId-notes.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/contractors/contractorUUID/tbm/documents/documentId/notes/noteId",
+      "documentPath": "documents-contractors/DELETE-contractors-contractorUUID-tbm-documents-documentId-notes-noteId.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/partner/companies/partnerCompanyUUID/regular/risk/assessments/documentId",
+      "documentPath": "documents-partner-companies/DELETE-partner-companies-partnerCompanyUUID-regular-risk-assessments-documentId.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/partner/companies/partnerCompanyUUID/occasional/risk/assessments/documentId",
+      "documentPath": "documents-partner-companies/DELETE-partner-companies-partnerCompanyUUID-occasional-risk-assessments-documentId.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "POST",
+      "path": "/documents/tong/places/tongPlaceUUID/risk/assessments/riskAssessmentId/review/items",
+      "documentPath": "documents-tong-places/POST-tong-places-tongPlaceUUID-risk-assessments-riskAssessmentId-review-items.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/tong/places/tongPlaceUUID/risk/assessments/riskAssessmentId/review/items",
+      "documentPath": "documents-tong-places/DELETE-tong-places-tongPlaceUUID-risk-assessments-riskAssessmentId-review-items.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "POST",
+      "path": "/documents/tong/places/tongPlaceUUID/risk/assessments/riskAssessmentId/take/action/results",
+      "documentPath": "documents-tong-places/POST-tong-places-tongPlaceUUID-risk-assessments-riskAssessmentId-take-action-results.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/tong/places/tongPlaceUUID/risk/assessments/riskAssessmentId/take/action/results",
+      "documentPath": "documents-tong-places/DELETE-tong-places-tongPlaceUUID-risk-assessments-riskAssessmentId-take-action-results.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "DELETE",
+      "path": "/documents/tong/places/tongPlaceUUID/risk/assessments/riskAssessmentId",
+      "documentPath": "documents-tong-places/DELETE-tong-places-tongPlaceUUID-risk-assessments-riskAssessmentId.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "PATCH",
+      "path": "/documents/tong/places/tongPlaceUUID/risk/assessments/documentId/duration",
+      "documentPath": "documents-tong-places/PATCH-tong-places-tongPlaceUUID-risk-assessments-documentId-duration.md",
+      "completedAt": "2025-08-24 19:00"
+    },
+    {
+      "method": "PATCH",
+      "path": "/documents/tong/places/tongPlaceUUID/risk/assessments/documentId/construction/types",
+      "documentPath": "documents-tong-places/PATCH-tong-places-tongPlaceUUID-risk-assessments-documentId-construction-types.md",
+      "completedAt": "2025-08-24 19:00"
+    }
+  ],
+  "issues": [
+    {
+      "type": "count_discrepancy_resolved",
+      "description": "Fixed inflated progress count from 346 to actual 244 documented APIs",
+      "resolvedAt": "2025-08-24 17:52"
+    }
+  ],
+  "statistics": {
+    "actualCompletionRate": "56.3%",
+    "remainingAPIs": 199,
+    "filesScanned": 256,
+    "duplicatesRemoved": 9,
+    "phantomEntriesRemoved": 82
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "analysis_summary": {
+    "total_endpoints": 345,
+    "implemented_endpoints": 303,
+    "documented_patterns": 1419,
+    "undocumented_endpoints": 4
+  },
+  "categories": {
+    "system_integration": 0,
+    "file_management": 0,
+    "permission_management": 0,
+    "administrative": 0,
+    "analytics": 0,
+    "workflow": 0,
+    "other": 4
+  },
+  "batch_32_candidates": [
+    {
+      "method": "POST",
+      "path": "/v1/`:contractorUUID`",
+      "normalized_path": "`{param}`",
+      "raw_route": "`:contractorUUID`",
+      "controller_file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+      "controller_path": "",
+      "method_name": "createContractorFirstAssessmentDocument",
+      "line_number": 448,
+      "implementation_exists": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/`:partnerCompanyUUID`",
+      "normalized_path": "`{param}`",
+      "raw_route": "`:partnerCompanyUUID`",
+      "controller_file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+      "controller_path": "",
+      "method_name": "createPartnerCompanyFirstAssessmentDocument",
+      "line_number": 817,
+      "implementation_exists": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/`:tongPlaceUUID`",
+      "normalized_path": "`{param}`",
+      "raw_route": "`:tongPlaceUUID`",
+      "controller_file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+      "controller_path": "",
+      "method_name": "createTongPlaceFirstAssessmentDocument",
+      "line_number": 358,
+      "implementation_exists": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/v1/partnerCompany/:partnerCompanyUUID/name",
+      "normalized_path": "partnerCompany/{param}/name",
+      "raw_route": "partnerCompany/:partnerCompanyUUID/name",
+      "controller_file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-companies/partner-companies.controller.ts",
+      "controller_path": "",
+      "method_name": "updatePartnerCompanyName",
+      "line_number": 479,
+      "implementation_exists": true
+    }
+  ],
+  "all_undocumented": [
+    {
+      "method": "POST",
+      "path": "/v1/`:contractorUUID`",
+      "normalized_path": "`{param}`",
+      "raw_route": "`:contractorUUID`",
+      "controller_file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+      "controller_path": "",
+      "method_name": "createContractorFirstAssessmentDocument",
+      "line_number": 448,
+      "implementation_exists": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/`:partnerCompanyUUID`",
+      "normalized_path": "`{param}`",
+      "raw_route": "`:partnerCompanyUUID`",
+      "controller_file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+      "controller_path": "",
+      "method_name": "createPartnerCompanyFirstAssessmentDocument",
+      "line_number": 817,
+      "implementation_exists": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/`:tongPlaceUUID`",
+      "normalized_path": "`{param}`",
+      "raw_route": "`:tongPlaceUUID`",
+      "controller_file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+      "controller_path": "",
+      "method_name": "createTongPlaceFirstAssessmentDocument",
+      "line_number": 358,
+      "implementation_exists": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/v1/partnerCompany/:partnerCompanyUUID/name",
+      "normalized_path": "partnerCompany/{param}/name",
+      "raw_route": "partnerCompany/:partnerCompanyUUID/name",
+      "controller_file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-companies/partner-companies.controller.ts",
+      "controller_path": "",
+      "method_name": "updatePartnerCompanyName",
+      "line_number": 479,
+      "implementation_exists": true
+    }
+  ]
+}

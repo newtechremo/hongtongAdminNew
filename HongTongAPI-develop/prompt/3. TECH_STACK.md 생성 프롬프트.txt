@@ -1,0 +1,109 @@
+3. TECH_STACK.md 생성 프롬프트
+markdown## 🛠️ TECH_STACK.md 생성 작업
+
+### 목표
+프로젝트에 사용된 모든 기술 스택을 정확히 문서화하여 개발 환경 이해를 돕습니다.
+
+### 사전 준비
+1. `/SYSTEM_ARCHITECTURE.md` 읽기
+2. `package.json` 분석
+3. 설정 파일들 확인
+
+### 분석 작업
+
+1. **핵심 정보 추출**
+```bash
+# package.json에서 의존성 추출
+cat package.json | jq '.dependencies, .devDependencies'
+
+# TypeScript 설정 확인
+cat tsconfig.json
+
+# 데이터베이스 설정 확인
+find . -name "*.config.js" -o -name "*.config.ts" | xargs grep -l "database\|mysql\|mongodb"
+
+버전 정보 수집
+
+
+각 패키지의 정확한 버전
+Node.js 요구 버전
+데이터베이스 버전 (설정 파일에서)
+
+문서 구조
+markdown# 현장통 기술 스택
+
+## 1. 개요
+- 프로젝트 타입: [웹 애플리케이션/API 서버]
+- 주요 언어: TypeScript [버전]
+- 런타임: Node.js [버전]
+
+## 2. 핵심 프레임워크
+### 2.1 Backend Framework
+- **NestJS**: v[버전]
+  - 선택 이유: [SYSTEM_ARCHITECTURE.md 참조]
+  - 주요 모듈: 
+    - @nestjs/common
+    - @nestjs/platform-express
+    - [기타 사용 중인 NestJS 모듈]
+
+### 2.2 Database
+#### MySQL
+- 버전: [버전]
+- ORM: TypeORM v[버전]
+- 용도: 트랜잭션 데이터, 관계형 데이터
+
+#### MongoDB  
+- 버전: [버전]
+- ODM: Mongoose v[버전]
+- 용도: 로그, 비정형 데이터
+
+## 3. 주요 라이브러리
+### 3.1 인증/보안
+- passport: v[버전] - 인증 전략
+- bcrypt: v[버전] - 패스워드 해싱
+- [기타 보안 관련]
+
+### 3.2 유틸리티
+- class-validator: v[버전] - DTO 검증
+- class-transformer: v[버전] - 객체 변환
+- [기타 유틸리티]
+
+### 3.3 외부 연동
+- axios: v[버전] - HTTP 클라이언트
+- [기타 외부 API 연동]
+
+## 4. 개발 도구
+### 4.1 빌드/번들링
+- TypeScript: v[버전]
+- ts-node: v[버전]
+- [기타 빌드 도구]
+
+### 4.2 코드 품질
+- ESLint: v[버전]
+- Prettier: v[버전]
+- [테스트 프레임워크]
+
+## 5. 인프라/배포
+### 5.1 컨테이너
+- Docker: [Dockerfile 존재 여부]
+- docker-compose: [설정 파일 존재 여부]
+
+### 5.2 환경 변수
+- dotenv: v[버전]
+- 주요 환경 설정 항목 (값 제외)
+
+## 6. 버전 호환성 매트릭스
+| 기술 | 최소 버전 | 권장 버전 | 현재 버전 |
+|------|----------|----------|----------|
+| Node.js | | | |
+| MySQL | | | |
+| MongoDB | | | |
+
+## 7. 업데이트 주의사항
+- [주요 버전 업그레이드 시 고려사항]
+- [보안 패치 필요 항목]
+품질 기준
+
+정확성: 실제 사용 중인 버전 명시
+완전성: 모든 주요 의존성 포함
+실용성: 환경 구축에 필요한 정보 제공

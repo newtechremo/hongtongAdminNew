@@ -1,0 +1,48 @@
+## 📋 문서 검증 작업
+
+### 목표
+SYSTEM_NAVIGATOR.md 생성 전 문서 완성도 검증
+
+### 작업 순서
+
+#### 1. 기준 파일 읽기
+- /SYSTEM_ARCHITECTURE.md (전체 구조 파악)
+- /docs/docs_subtask.txt (예정 문서 목록)
+
+#### 2. 실제 파일 검사
+```bash
+# docs/ 폴더 전체 스캔
+find docs/ -name "*.md" -type f | sort > actual_files.txt
+3. docs_issue.md 생성
+markdown# docs_issue.md
+
+## 검증 일시
+[날짜/시간]
+
+## 요약
+- 예정 문서: [숫자]개
+- 실제 문서: [숫자]개
+- 누락: [숫자]개
+- 추가: [숫자]개
+
+## 누락 문서
+| 경로 | 예상 내용 |
+|------|-----------|
+| /docs/auth/session.md | 세션 관리 |
+
+## 예상외 추가 문서
+| 경로 | 간단 설명 |
+|------|-----------|
+| /docs/temp/draft.md | 임시 초안 |
+
+## 빈 파일 (0 bytes)
+- [파일 경로 목록]
+
+## 다음 단계
+✅ 문제 없음 → SYSTEM_NAVIGATOR.md 생성 가능
+❌ 문제 있음 → 위 이슈 해결 필요
+완료 기준
+
+모든 불일치 사항 기록
+빈 파일 확인
+명확한 다음 단계 제시

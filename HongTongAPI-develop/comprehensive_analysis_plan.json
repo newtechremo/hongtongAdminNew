@@ -1,0 +1,161 @@
+{
+  "project_metadata": {
+    "name": "HyeonJangTong Construction Site Management API",
+    "total_files": 447,
+    "total_domains": 44,
+    "handler_modules": 67,
+    "analysis_scope": "complete",
+    "complexity_level": "enterprise",
+    "technology_stack": {
+      "framework": "NestJS v9.2.1",
+      "language": "TypeScript 4.9.4",
+      "database": ["MySQL (TypeORM 0.3.11)", "MongoDB (Mongoose 8.2.1)"],
+      "cache": "Redis (ioredis 5.3.2)",
+      "aws_services": ["S3", "SES", "Cognito"],
+      "payment": "Toss Payments",
+      "queue": "BullMQ 5.1.8",
+      "websockets": "Socket.IO with Redis adapter",
+      "testing": "Jest 29.3.1"
+    }
+  },
+  "analysis_categories": {
+    "critical_source_files": [
+      "src/main.ts",
+      "src/handler/app.module.ts",
+      "src/database/database.config.ts",
+      "src/redis/redis.provider.ts",
+      "package.json",
+      "CLAUDE.md"
+    ],
+    "domain_documentation": [
+      "SYSTEM_NAVIGATOR_OVERVIEW.md",
+      "SYSTEM_NAVIGATOR_INDEX.md",
+      "PRD.md"
+    ],
+    "infrastructure_configs": [
+      ".platform/**/*",
+      ".ebextensions/**/*",
+      ".github/workflows/**/*",
+      "src/database/**/*",
+      "src/redis/**/*",
+      "src/mongo-database/**/*"
+    ],
+    "business_logic_files": [
+      "src/handler/**/*.service.ts",
+      "src/handler/**/*.controller.ts",
+      "src/handler/**/*.module.ts"
+    ],
+    "integration_files": [
+      "src/aws/**/*",
+      "src/toss-client/**/*",
+      "src/message-gate-way/**/*"
+    ],
+    "test_files": [
+      "src/**/*.spec.ts",
+      "test/**/*"
+    ],
+    "migration_files": [
+      "src/handler/**/migrations/**/*",
+      "src/database/database-migration-*.datasource.ts"
+    ]
+  },
+  "analysis_phases": {
+    "phase_1_foundation": {
+      "files": [
+        "PRD.md",
+        "CLAUDE.md", 
+        "SYSTEM_NAVIGATOR_OVERVIEW.md",
+        "package.json",
+        "src/main.ts",
+        "src/handler/app.module.ts",
+        "src/handler/config.module.ts",
+        "src/database/database.config.ts",
+        "src/database/database.module.ts",
+        "src/mongo-database/mongodb.module.ts",
+        "src/redis/redis.module.ts",
+        "src/base/hongTongBaseEntity.ts",
+        "src/base/hongTongBaseInterface.ts",
+        "src/constants/**/*"
+      ],
+      "priority": "P0",
+      "description": "Core system foundation, configuration, and entry points"
+    },
+    "phase_2_infrastructure": {
+      "files": [
+        "src/guard/**/*",
+        "src/aws/**/*",
+        "src/exceptions/**/*", 
+        "src/decorators/**/*",
+        "src/enums/**/*",
+        "src/utils/**/*",
+        "src/logger/**/*",
+        "src/middleware/**/*"
+      ],
+      "priority": "P1", 
+      "description": "Security, AWS integration, utilities, and infrastructure components"
+    },
+    "phase_3_core_business": {
+      "files": [
+        "src/handler/permissions/**/*",
+        "src/handler/users/**/*",
+        "src/handler/profiles/**/*",
+        "src/handler/admin-profiles/**/*",
+        "src/handler/admins/**/*",
+        "src/handler/auth-temporary-authorization-code/**/*"
+      ],
+      "priority": "P1",
+      "description": "Core user management, authentication, and permission systems"
+    },
+    "phase_4_business_domains": {
+      "files": [
+        "src/handler/tong-places/**/*",
+        "src/handler/contractors/**/*", 
+        "src/handler/partner-companies/**/*",
+        "src/handler/attendances/**/*",
+        "src/handler/documents/**/*",
+        "src/handler/approval-lines/**/*",
+        "src/handler/approval-items/**/*"
+      ],
+      "priority": "P2",
+      "description": "Primary business domain implementations"
+    },
+    "phase_5_integrations": {
+      "files": [
+        "src/handler/payments/**/*",
+        "src/handler/subscribe-plans/**/*",
+        "src/handler/emergency-sirens/**/*",
+        "src/handler/message-gate-way/**/*",
+        "src/handler/safety-educations/**/*",
+        "src/handler/announcements/**/*",
+        "src/toss-client/**/*"
+      ],
+      "priority": "P2", 
+      "description": "External integrations and specialized business features"
+    },
+    "phase_6_operations": {
+      "files": [
+        "src/handler/scehdule-queue/**/*",
+        "src/handler/quota-templates/**/*",
+        "src/handler/organization-quota/**/*",
+        "src/handler/atomic-quota/**/*",
+        "src/handler/file-share-*/**/*",
+        "src/handler/status/**/*"
+      ],
+      "priority": "P3",
+      "description": "Operational features, background jobs, and system monitoring"
+    }
+  },
+  "batch_strategy": {
+    "max_batch_size": 20,
+    "batch_composition": "mixed_complexity",
+    "dependency_aware": true,
+    "cross_reference_tracking": true
+  },
+  "documentation_requirements": {
+    "evidence_based": true,
+    "code_examples_required": true,
+    "cross_validation": true,
+    "ai_reconstruction_ready": true,
+    "minimum_patterns_to_identify": 25
+  }
+}

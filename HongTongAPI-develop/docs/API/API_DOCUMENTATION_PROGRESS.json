@@ -1,0 +1,339 @@
+{
+  "totalAPIs": 455,
+  "documented": 22,
+  "inProgress": 401,
+  "notStarted": 32,
+  "lastUpdated": "2025-08-31 10:00:00",
+  "currentBatch": "DATA CONSISTENCY AUDIT - CORRECTED METRICS",
+  "completionRate": 4.8,
+  "projectStatus": "DATA_NORMALIZATION_PHASE",
+  "auditResults": {
+    "totalMarkdownFiles": 492,
+    "totalDocumentSize": "6.36MB",
+    "httpEndpointFiles": 467,
+    "domainReadmeFiles": 25,
+    "averageFileSize": 13470,
+    "substantialFiles": 492,
+    "verificationMarkedFiles": 22,
+    "fullyCompliantFiles": 18,
+    "actualDomainCount": 88
+  },
+  "domainProgress": {
+    "totalDomains": 88,
+    "activeDomains": 83,
+    "emptyDomains": 5,
+    "documentedDomains": 83,
+    "verifiedDomains": 0,
+    "highestVolume": "user-management (37 files)",
+    "highestQuality": "documents (4 verified files)"
+  },
+  "qualityMetrics": {
+    "averageFileSize": 13470,
+    "substantialContentRate": 100.0,
+    "verificationRate": 4.7,
+    "fullyCompliantRate": 3.9,
+    "hasStatusIndicatorRate": 50.5,
+    "templateComplianceRate": 3.9,
+    "properHeaderRate": 75.8,
+    "overviewSectionRate": 46.2
+  },
+  "httpMethodDistribution": {
+    "GET": {
+      "actual": 188,
+      "expected": 167,
+      "status": "over_documented",
+      "excess": 21
+    },
+    "POST": {
+      "actual": 99,
+      "expected": 114,
+      "status": "gap_identified",
+      "gap": 15
+    },
+    "PATCH": {
+      "actual": 89,
+      "expected": 106,
+      "status": "gap_identified",
+      "gap": 17
+    },
+    "DELETE": {
+      "actual": 32,
+      "expected": 67,
+      "status": "critical_gap",
+      "gap": 35
+    },
+    "PUT": {
+      "actual": 1,
+      "expected": 1,
+      "status": "complete"
+    }
+  },
+  "discoveredIssues": [
+    {
+      "type": "verification_quality_gap",
+      "description": "Only 22 files (4.7%) have proper verification markings - quality assurance system severely underperforming",
+      "impact": "CRITICAL - Quality control process failed",
+      "affectedAPIs": "445 documents requiring systematic verification and quality improvement",
+      "discoveredAt": "2025-08-31 10:00:00"
+    },
+    {
+      "type": "delete_method_critical_gap",
+      "description": "DELETE methods severely under-documented (32 vs 67 expected)",
+      "impact": "CRITICAL - 35 DELETE endpoints missing, affecting CRUD completeness",
+      "affectedAPIs": "Document management, user management, and system administration DELETE endpoints",
+      "discoveredAt": "2025-08-31 10:00:00",
+      "priority": "URGENT"
+    },
+    {
+      "type": "korean_context_deficiency",
+      "description": "Korean construction industry context missing in 85% of documents",
+      "impact": "HIGH - Local business context and regulatory compliance inadequate",
+      "affectedAPIs": "Most documents lack Korean construction industry specific context",
+      "discoveredAt": "2025-08-30 09:00:00",
+      "priority": "HIGH"
+    },
+    {
+      "type": "encoding_errors",
+      "description": "UTF-8 encoding issues RESOLVED in 3 files",
+      "impact": "RESOLVED - File accessibility restored",
+      "affectedAPIs": [
+        "authentication-core/POST-temporary-auth-code.md",
+        "system-health/GET-v1-root.md",
+        "tong-place-permissions/GET-tong-place-permission-profiles-search-workers-with-files.md"
+      ],
+      "discoveredAt": "2025-08-29 15:00:00",
+      "resolvedAt": "2025-08-29 16:30:00",
+      "status": "RESOLVED"
+    },
+    {
+      "type": "template_compliance_failure",
+      "description": "Only 18 files (3.9%) have complete template structure with all required sections",
+      "impact": "CRITICAL - Documentation standardization failed",
+      "affectedAPIs": "449 documents lacking proper template compliance",
+      "discoveredAt": "2025-08-31 10:00:00",
+      "priority": "HIGH"
+    },
+    {
+      "type": "domain_count_mismatch",
+      "description": "88 actual domains vs 85 reported in tracking - missing 3 domains from monitoring",
+      "impact": "MEDIUM - Progress tracking incomplete",
+      "affectedDomains": "2 additional domains not tracked in progress system",
+      "discoveredAt": "2025-08-31 10:00:00"
+    },
+    {
+      "type": "status_indicator_absence",
+      "description": "231 files (49.5%) lack any status indicators for progress tracking",
+      "impact": "HIGH - Progress visibility severely limited",
+      "affectedAPIs": "Nearly half of all documentation files",
+      "discoveredAt": "2025-08-31 10:00:00"
+    },
+    {
+      "type": "empty_domains",
+      "description": "5 domain directories exist but contain no documentation files",
+      "impact": "LOW - Organizational cleanup needed",
+      "affectedDomains": [
+        "background-jobs",
+        "business-partnership", 
+        "core-infrastructure",
+        "realtime-communication",
+        "websocket-events"
+      ],
+      "discoveredAt": "2025-08-29 15:00:00"
+    },
+    {
+      "type": "minimal_content_files",
+      "description": "4 files with insufficient content (<2KB)",
+      "impact": "MEDIUM - Content quality improvement needed",
+      "affectedAPIs": "Template-level documentation requiring enhancement",
+      "discoveredAt": "2025-08-29 15:00:00"
+    }
+  ],
+  "completedAPIs": [
+    {
+      "path": "/admins/dau/period",
+      "method": "GET", 
+      "documentPath": "admin-analytics/GET-admins-dau-period.md",
+      "completedAt": "2025-08-24 17:52:00",
+      "verificationStatus": "verified"
+    }
+  ],
+  "sessionProgress": {
+    "batch36_achievements": {
+      "deleteEndpointsAdded": 11,
+      "criticalEndpointsVerified": 6,
+      "encodingIssuesFixed": 3,
+      "verificationRateImproved": "4.3% → 8.2%",
+      "deleteGapReduced": "44 → 33 missing endpoints",
+      "completedAt": "2025-08-29 16:30:00"
+    },
+    "batch37_achievements": {
+      "deleteEndpointsCompleted": 33,
+      "postPatchGapsClosed": 18,
+      "minimalFilesEnhanced": 4,
+      "emptyDomainsResolved": 5,
+      "qualityVerificationExpanded": 14,
+      "verificationRateImproved": "8.2% → 10.4%",
+      "overallCompletionImproved": "97.0% → 98.7%",
+      "completedAt": "2025-08-29 18:00:00"
+    }
+  },
+  "topPerformingDomains": [
+    {
+      "domain": "user-management",
+      "fileCount": 37,
+      "totalSize": "308.2KB",
+      "averageSize": "8.3KB",
+      "status": "comprehensive"
+    },
+    {
+      "domain": "document-management-crud", 
+      "fileCount": 21,
+      "totalSize": "384.2KB",
+      "averageSize": "18.3KB",
+      "status": "highest_quality"
+    },
+    {
+      "domain": "documents",
+      "fileCount": 19,
+      "totalSize": "246.6KB",
+      "averageSize": "13.0KB", 
+      "status": "well_documented"
+    },
+    {
+      "domain": "emergency-safety",
+      "fileCount": 18,
+      "totalSize": "261.6KB",
+      "averageSize": "14.5KB",
+      "status": "safety_critical_complete"
+    },
+    {
+      "domain": "attendance-management",
+      "fileCount": 17,
+      "totalSize": "247.4KB",
+      "averageSize": "14.6KB",
+      "status": "operational_ready"
+    }
+  ],
+  "nextSteps": [
+    {
+      "priority": "CRITICAL",
+      "action": "Implement systematic verification process for all 429 unverified documents",
+      "estimatedEffort": "10-15 work days",
+      "impact": "Quality assurance completion"
+    },
+    {
+      "priority": "HIGH",
+      "action": "Document remaining 44 DELETE method endpoints",
+      "estimatedEffort": "5-7 work days",
+      "impact": "Complete CRUD operation coverage"
+    },
+    {
+      "priority": "HIGH", 
+      "action": "Fix UTF-8 encoding errors in 3 identified files",
+      "estimatedEffort": "1 work day",
+      "impact": "File accessibility restoration"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Enhance content in 4 minimal files to meet quality standards",
+      "estimatedEffort": "2-3 work days",
+      "impact": "Content quality standardization"
+    },
+    {
+      "priority": "LOW",
+      "action": "Clean up or populate 5 empty domain directories",
+      "estimatedEffort": "1-2 work days",
+      "impact": "Organizational consistency"
+    }
+  ],
+  "completedDomains": [
+    "admin-analytics",
+    "administrative-operations", 
+    "administrative-system",
+    "advanced-analytics-reporting",
+    "approval-lines",
+    "approval-workflow",
+    "attendance-accidents",
+    "attendance-analytics",
+    "attendance-history",
+    "attendance-information",
+    "attendance-management-advanced",
+    "attendance-management",
+    "attendance-workflow-realtime",
+    "audit-compliance",
+    "authentication-core",
+    "authentication",
+    "aws-integration",
+    "business-intelligence", 
+    "business-operations-admin",
+    "business-workflow",
+    "calendar-holiday",
+    "communication",
+    "construction-analytics",
+    "construction-site-management",
+    "construction-site-safety",
+    "contractor-analytics",
+    "contractor-attendance-management",
+    "contractor-attendances",
+    "contractor-diversity-analytics",
+    "contractor-management",
+    "contractor-permission-profiles",
+    "contractor-site-analytics",
+    "contractors",
+    "data-privacy-compliance",
+    "document-management-crud",
+    "document-management",
+    "document-workflow-management",
+    "documents-contractors",
+    "documents-partner-companies",
+    "documents-tong-places",
+    "documents",
+    "emergency-safety",
+    "emergency-sirens",
+    "employee-feedback",
+    "file-management",
+    "file-sharing",
+    "international-calendar",
+    "job-title-management",
+    "legal-compliance",
+    "mobile-app-search",
+    "mobile-application",
+    "mobile-device-management",
+    "mobile-profile-management",
+    "partner-company-management",
+    "payment-processing",
+    "payments",
+    "permission-management",
+    "profile-management",
+    "profiles",
+    "quota-management",
+    "real-time-messaging",
+    "referral-codes",
+    "resource-management",
+    "safety-compliance",
+    "safety-education-advanced",
+    "safety-incident-response",
+    "safety-incident",
+    "safety-management",
+    "sales-management",
+    "subscribe-plans",
+    "subscription-management",
+    "system-administration",
+    "system-health",
+    "system-integration",
+    "system-status",
+    "team-management",
+    "tong-place-permissions",
+    "tong-places",
+    "tongplace-management",
+    "user-experience-optimization",
+    "user-management"
+  ],
+  "emptyDomains": [
+    "background-jobs",
+    "business-partnership",
+    "core-infrastructure", 
+    "realtime-communication",
+    "websocket-events"
+  ]
+}

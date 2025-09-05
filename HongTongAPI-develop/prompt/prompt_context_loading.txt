@@ -1,0 +1,34 @@
+# System Context Loading Phase
+
+## 📚 Load Required System Documentation
+
+Please load and understand the following system architecture documents:
+
+1. **Load ./0. SYSTEM_ARCHITECTURE.md**
+   - Understand the overall system structure and priorities
+   - Note the P0-P3 priority classifications
+
+2. **Load ./1. SYSTEM_MAP.md**
+   - Understand domain boundaries and relationships
+   - Identify which domains exist in the system
+
+3. **Load ./2. PATTERNS.md**
+   - Review established architectural patterns
+   - Note the conventions used throughout the codebase
+
+4. **Load ./3. TECH_STACK.md**
+   - Understand technology choices and constraints
+   - Note the frameworks and libraries in use
+
+5. **Load ./4. TERMS.md**
+   - Review domain-specific terminology
+   - Ensure consistent vocabulary usage
+
+After loading all documents, confirm your understanding by briefly summarizing:
+- Key system priorities from ./0. SYSTEM_ARCHITECTURE.md
+- Main domains from ./1. SYSTEM_MAP.md
+- Core patterns from ./2. PATTERNS.md
+- Technology stack overview
+- Number of terms loaded from ./4. TERMS.md
+
+---

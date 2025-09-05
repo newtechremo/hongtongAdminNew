@@ -1,0 +1,146 @@
+# System Architecture Document Validation and Restructuring Task
+
+## Objective
+Validate existing system_architecture documents for accuracy, completeness, and proper structure. Restructure oversized files into logical, manageable sections.
+
+## Phase 1: Document Inventory and Analysis
+
+### 1.1 Load All Architecture Documents
+```yaml
+document_inventory:
+ - filename: system_architecture.md
+   line_count: [count]
+   file_size: [KB]
+   sections: []
+ - filename: system_architecture_0.md
+   line_count: [count]
+   file_size: [KB]
+   sections: []
+ # Continue for all system_architecture_*.md files
+1.2 Content Analysis Protocol
+For EACH document:
+
+Map all sections and subsections
+Count lines per section
+Identify duplicate content across files
+Note missing required sections per original spec
+
+Phase 2: Validation Against Source
+2.1 Cross-Reference Verification
+For each technical claim in architecture docs:
+
+Locate referenced source file
+Verify accuracy of:
+
+Code patterns described
+Version numbers
+Integration details
+API endpoints
+
+
+Log discrepancies in architecture_validation_issues.md
+
+2.2 Required Validations
+
+ Technology stack versions match package.json
+ Domain count matches SYSTEM_NAVIGATOR_OVERVIEW.md
+ File counts align with SYSTEM_NAVIGATOR_INDEX.md
+ Code examples compile/are syntactically correct
+ External service integrations accurately described
+
+Phase 3: Content Restructuring
+3.1 Target Structure
+system_architecture_0_overview.md (max 800 lines)
+- Executive Summary
+- Technology Stack
+- Architectural Principles
+- System Context
+
+system_architecture_1_domains.md (max 1200 lines)
+- Domain Catalog
+- Domain Interactions
+- Core Domain Deep Dives
+
+system_architecture_2_technical.md (max 1000 lines)
+- API Patterns
+- Database Architecture
+- Security Implementation
+
+system_architecture_3_integration.md (max 800 lines)
+- External Services
+- Integration Patterns
+- Event Architecture
+
+system_architecture_4_operations.md (max 800 lines)
+- Deployment
+- Monitoring
+- Scaling Strategies
+3.2 Restructuring Rules
+
+Remove ALL duplicate content
+Move related content to same file
+Maintain logical flow between documents
+Add navigation headers to each file
+Update cross-references
+
+Phase 4: Quality Improvements
+4.1 Content Enhancement
+For each section:
+
+Add missing code examples
+Include specific file references
+Clarify vague descriptions
+Add "Why" explanations where missing
+
+4.2 Consistency Checks
+
+Terminology alignment across all docs
+Naming convention consistency
+Format standardization
+
+Phase 5: Final Assembly
+5.1 Create Master Index
+Generate system_architecture_index.md:
+markdown# System Architecture Documentation Index
+
+## Document Series Overview
+Total Parts: 5
+Total Lines: [sum]
+Last Updated: [date]
+
+## Quick Navigation
+1. [Overview & Principles](./system_architecture_0_overview.md)
+2. [Domain Architecture](./system_architecture_1_domains.md)
+3. [Technical Implementation](./system_architecture_2_technical.md)
+4. [Integration Architecture](./system_architecture_3_integration.md)
+5. [Operational Architecture](./system_architecture_4_operations.md)
+
+## Key Insights Summary
+[Brief summary of major findings]
+5.2 Validation Report
+Create architecture_restructure_report.md:
+
+Issues fixed
+Content reorganized
+Improvements made
+Remaining gaps
+
+Execution Checklist
+
+ Read all existing system_architecture*.md files
+ Create content inventory with line counts
+ Identify and remove duplicates
+ Validate against source code (minimum 20 files)
+ Restructure into 5 logical documents
+ Verify each document under 1200 lines
+ Add navigation and cross-references
+ Create master index
+ Generate validation report
+
+Success Criteria
+
+No duplicate content across files
+All files under 1200 lines
+100% of technical claims verified
+Clear navigation between documents
+All required sections present

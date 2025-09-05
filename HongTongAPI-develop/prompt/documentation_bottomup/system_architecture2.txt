@@ -1,0 +1,275 @@
+# System Architecture Deep Analysis Task Instructions
+
+## Overview
+Perform comprehensive system architecture analysis by reading ALL documentation and critical source code to create AI-reconstruction-ready documentation.
+
+## Mandatory Prerequisites
+1. **ALWAYS** read PRD.md first - contains documentation philosophy and AI requirements
+2. Load existing progress from `documentation_progress.md` if exists
+3. Verify `system_architecture_analysis_checklist.yaml` completeness
+
+## Task Execution Framework
+
+### Phase 1: Document Inventory and Prioritization
+
+#### 1.1 Create Comprehensive Checklist
+Generate or update `system_architecture_analysis_checklist.yaml`:
+```yaml
+analysis_checklist:
+  metadata:
+    total_items: [count]
+    completed: 0
+    last_updated: [timestamp]
+  
+  navigation_docs:
+    - path: SYSTEM_NAVIGATOR_INDEX.md
+      status: pending
+      priority: P0-critical
+      insights: []
+  
+  domain_docs:
+    - domain_id: [ID]
+      path: docs/domains/DOMAIN_[ID]_*.md
+      status: pending
+      priority: P1-high
+      category: [Infrastructure|Core|Business|Operations|Support]
+      insights: []
+  
+  indexed_documents:
+    # Extract ALL entries from SYSTEM_NAVIGATOR_INDEX.md
+    - id: [001-447]
+      path: [actual doc path]
+      source: [source code path]
+      domain: [domain ID]
+      priority: [P0-P3 based on domain category]
+      status: pending
+      insights: []
+  
+  critical_source_files:
+    # Minimum required source files
+    - path: src/main.ts
+      reason: Application bootstrap and configuration
+      status: pending
+      insights: []
+    - path: package.json
+      reason: Dependencies and technology stack
+      status: pending
+      insights: []
+    # Add more based on domain analysis
+1.2 Prioritization Rules
+
+P0: Navigation docs + Core infrastructure (main.ts, configs, database setup)
+P1: Core/Infrastructure domain docs + their indexed files
+P2: Primary business domain docs + critical business logic files
+P3: Support domains and utility files
+
+Phase 2: Sequential Deep Analysis
+2.1 Document Processing Protocol
+For EACH item in checklist:
+
+READ the complete document/file
+EXTRACT architectural insights:
+
+Design patterns used
+Business logic and rules
+Integration points
+Data flow patterns
+Security considerations
+
+
+RECORD insights in checklist:
+yamlinsights:
+  - type: pattern
+    detail: "Uses Repository pattern for data access"
+  - type: integration
+    detail: "Connects to Payment service via REST API"
+
+UPDATE status to "completed"
+LOG progress in documentation_progress.md
+
+#### 2.1.1 Continuation Check
+Before processing any document:
+1. Check if `system_architecture_analysis_checklist.yaml` exists
+2. If exists, count pending vs completed items:
+   - If ALL completed: Exit with completion message
+   - If pending items exist: Continue from first pending item
+3. Load existing `system_architecture_*.md` files to append new content
+
+2.2 Minimum Analysis Requirements
+
+ALL navigation documents (100%)
+ALL domain documents (100%)
+ALL indexing documents (100%)
+
+All entity/schema definitions
+All service interfaces
+All controller/handler files
+Critical business logic files
+
+
+
+2.3 Cross-Verification
+For each analyzed document:
+
+If documentation exists, verify against actual source
+Log any discrepancies in documentation_issues.md
+Note missing documentation for important files
+
+Phase 3: Architecture Synthesis
+3.1 Required Architecture Sections
+Create system_architecture_[n].md with MANDATORY sections:
+Part 0: Foundation (system_architecture_0.md)
+
+Executive Summary (with business context)
+Technology Stack Analysis (with version numbers)
+Architectural Principles and Patterns
+System Boundaries and Context
+
+Part 1: Domain Architecture (system_architecture_1.md)
+
+Domain Interaction Diagram (text-based)
+Core Domain Deep Dive (minimum 5 domains)
+Domain Dependencies Matrix
+Data Flow Between Domains
+
+Part 2: Technical Architecture (system_architecture_2.md)
+
+API Design Patterns (with examples from code)
+Database Architecture (dual DB strategy explanation)
+Security Architecture (authentication/authorization flow)
+Integration Architecture (external services)
+
+Part 3: Operational Architecture (system_architecture_3.md)
+
+Deployment Architecture
+Scalability Patterns
+Monitoring and Logging Strategy
+Background Job Processing
+
+#### 3.1.1 File Size Management
+- Monitor file size during writing
+- If current file exceeds 1500 lines:
+  1. Complete current section
+  2. Create new file: `system_architecture_[n+1].md`
+  3. Add navigation header linking previous/next files
+  4. Continue writing in new file
+
+3.2 Document Splitting Rules
+
+Split when section exceeds 1500 lines
+Each part must have navigation header:
+markdown> **Document Series**: Part [n] of [total]
+> **Previous**: [link] | **Next**: [link]
+> **Overview**: [link to part 0]
+
+
+Phase 4: Quality Assurance
+4.1 Completeness Metrics
+Track in documentation_progress.md:
+markdown## Coverage Metrics
+- Navigation Docs: [n]/[total] (100% required)
+- Domain Docs: [n]/[total] (100% required)
+- Indexed Files Analyzed: [n]/[total] (minimum 25%)
+- Source Files Verified: [n]/[total]
+- Architecture Sections: [n]/[required]
+4.2 Architecture Validation
+Each architecture section must include:
+
+What: Clear description of the component/pattern
+Why: Rationale for the design decision
+How: Implementation approach with code references
+Example: Actual code snippet or usage pattern
+
+Phase 5: Progress Tracking
+5.1 Progress Documentation
+Update documentation_progress.md after each:
+
+Domain completion
+Major file analysis (10+ files)
+Architecture section completion
+
+5.2 Issue Tracking
+Log in documentation_issues.md:
+
+Documentation mismatches
+Missing critical documentation
+Architectural inconsistencies
+Technical debt observations
+
+5.3 Resumption Protocol
+When re-running with existing files:
+1. **Validate Progress**:
+   ```yaml
+   # Check YAML for pending items
+   pending_count = count(status: "pending")
+   if pending_count == 0:
+     print("All analysis complete. No further action needed.")
+     exit()
+
+2. Continue Analysis:
+
+- Start from first pending item in checklist
+- Append new insights to existing architecture files
+- Maintain document series continuity
+
+3. Merge Strategy:
+
+- Don't recreate completed sections
+- Add new findings under relevant existing sections
+- Update cross-references if new parts created
+# Check YAML for pending items
+pending_count = count(status: "pending")
+if pending_count == 0:
+  print("All analysis complete. No further action needed.")
+  exit()
+
+Execution Requirements
+Mandatory Analysis Minimums
+
+
+Read and analyze at least:
+
+100% of navigation and domain documents
+50+ indexed documentation files (distributed across domains)
+20+ source code files (critical paths)
+
+
+Extract and document at least:
+
+10+ architectural patterns
+5+ complete business workflows
+20+ domain interactions
+Security architecture details
+
+
+Produce comprehensive architecture with:
+
+Clear domain boundaries and interactions
+Concrete implementation examples
+Rationale for all major decisions
+AI-friendly structure and explanations
+
+Incremental Execution Support
+- Task MUST be resumable from any interruption point
+- Each run checks for existing progress before starting
+- New insights append to existing documentation
+- File splitting happens automatically at 1500 lines
+- Progress tracking enables multi-session completion
+
+
+Recovery and Continuation
+When restarting:
+
+Load system_architecture_analysis_checklist.yaml
+Check last completed item
+Resume from next pending item
+Merge insights into final architecture
+
+Success Validation
+
+ All required documents analyzed (per minimums)
+ Architecture covers all mandatory sections
+ Code examples included for key patterns
+ Domain interactions clearly mapped
+ AI can understand system purpose and structure
+ 95%+ code reconstruction accuracy achievable

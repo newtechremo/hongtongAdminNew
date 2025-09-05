@@ -1,0 +1,98 @@
+{
+    "client": "Thunder Client",
+    "environmentName": "HongTong Development",
+    "dateExported": "2024-08-30T00:00:00.000Z",
+    "version": "1.2",
+    "variables": [
+        {
+            "name": "baseUrl",
+            "value": "http://localhost:3000",
+            "description": "API base URL for local development"
+        },
+        {
+            "name": "apiVersion",
+            "value": "v1",
+            "description": "API version"
+        },
+        {
+            "name": "accessToken",
+            "value": "",
+            "description": "JWT access token (auto-populated)"
+        },
+        {
+            "name": "refreshToken",
+            "value": "",
+            "description": "JWT refresh token (auto-populated)"
+        },
+        {
+            "name": "testPhoneNumber",
+            "value": "010-1234-5678",
+            "description": "Korean mobile phone number for testing"
+        },
+        {
+            "name": "testBusinessNumber",
+            "value": "123-45-67890",
+            "description": "Korean business registration number for testing"
+        },
+        {
+            "name": "testAddress",
+            "value": "서울특별시 강남구 테헤란로 123",
+            "description": "Korean address for testing"
+        },
+        {
+            "name": "contractorUUID",
+            "value": "550e8400-e29b-41d4-a716-446655440001",
+            "description": "Test contractor UUID"
+        },
+        {
+            "name": "tongPlaceUUID",
+            "value": "550e8400-e29b-41d4-a716-446655440002",
+            "description": "Test construction site UUID"
+        },
+        {
+            "name": "partnerCompanyUUID",
+            "value": "550e8400-e29b-41d4-a716-446655440003",
+            "description": "Test partner company UUID"
+        },
+        {
+            "name": "fileUUID",
+            "value": "550e8400-e29b-41d4-a716-446655440004",
+            "description": "Test file UUID"
+        },
+        {
+            "name": "documentId",
+            "value": "DOC_123456789",
+            "description": "Test document ID"
+        },
+        {
+            "name": "paymentId",
+            "value": "PAY_123456789",
+            "description": "Test payment ID"
+        },
+        {
+            "name": "sirenId",
+            "value": "SIREN_123456789",
+            "description": "Test emergency siren ID"
+        },
+        {
+            "name": "educationId",
+            "value": "EDU_123456789",
+            "description": "Test safety education ID"
+        },
+        {
+            "name": "testUserName",
+            "value": "개발테스트사용자",
+            "description": "Korean test user name"
+        },
+        {
+            "name": "testCompanyName",
+            "value": "(주)테스트건설",
+            "description": "Korean test company name"
+        },
+        {
+            "name": "testEmail",
+            "value": "dev-test@hongtong.kr",
+            "description": "Test email address"
+        }
+    ]
+}

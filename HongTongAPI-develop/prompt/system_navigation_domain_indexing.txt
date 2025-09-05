@@ -1,0 +1,180 @@
+Domain File Index Synchronization: Complete Navigation Integration
+You are tasked with ensuring ALL domain documents contain comprehensive file indexing that matches the SYSTEM_NAVIGATOR.md format. Your goal is to systematically check each domain document and add missing file index information.
+Task Overview
+Objective: Ensure every domain document includes detailed file indexing synchronized with SYSTEM_NAVIGATOR.md
+Process: Sequential domain-by-domain verification and enhancement until all domains are complete
+Phase 1: Navigation Analysis & Domain Discovery
+Step 1: Scan SYSTEM_NAVIGATOR.md
+bash# 1.1 Identify all domain references
+"Read SYSTEM_NAVIGATOR.md and identify:
+1. All domain entries in the Domain Overview table
+2. Domain document paths (docs/domains/...)
+3. All file index entries with domain assignments
+4. Cross-reference relationships between domains"
+
+# 1.2 Create domain processing list
+"Generate a complete list of domains to process:
+- Domain ID (D01, D02, etc.)
+- Domain name
+- Expected domain document path
+- Number of files assigned to this domain in navigator
+- File ID ranges for this domain"
+Step 2: Domain Document Verification Loop
+bash# 2.1 Select next domain for processing
+"Process domains sequentially from the discovered list"
+
+# 2.2 Domain document existence check
+"For current domain:
+1. Check if domain document exists at expected path
+2. If missing: Report error and skip to next domain
+3. If exists: Proceed to content analysis"
+Phase 2: Individual Domain Processing
+Step 3: Domain Document Content Analysis
+bash# 3.1 Read existing domain document
+"Open and thoroughly read the current domain document:
+1. Identify all existing sections
+2. Look for 'Detailed File Index' or similar file listing sections
+3. Check if file indexing information is present and complete
+4. Note the format and structure of any existing file references"
+
+# 3.2 File index completeness assessment
+"Determine indexing status:
+- COMPLETE: Domain file contains comprehensive file index matching navigator
+- PARTIAL: Some file information present but incomplete
+- MISSING: No detailed file index section exists
+- INCORRECT: File index exists but doesn't match navigator assignments"
+Step 4: Navigator File Extraction
+bash# 4.1 Extract domain-specific files from navigator
+"From SYSTEM_NAVIGATOR.md file index:
+1. Find ALL entries where Domain column matches current domain ID
+2. Extract complete information for each file:
+   - ID number
+   - Full path
+   - Description
+   - Source code path
+   - Related file IDs
+   - Any additional metadata
+3. Maintain exact navigator formatting and information"
+
+# 4.2 Cross-reference validation
+"Verify extracted files:
+1. Ensure no files are missed for this domain
+2. Check for any files incorrectly assigned to this domain
+3. Validate cross-references point to correct file IDs"
+Phase 3: Domain Document Enhancement
+Step 5: File Index Integration
+bash# 5.1 Determine insertion strategy
+"Based on domain document analysis:
+- If MISSING: Create new 'Detailed File Index' section
+- If PARTIAL: Enhance existing section with missing files
+- If INCORRECT: Replace with correct information from navigator
+- If COMPLETE: Verify accuracy and skip to next domain"
+
+# 5.2 Format standardization
+"Use EXACT navigator table format:
+| ID | Path | Description | Domain | Source | Related |
+|----|------|-------------|---------|---------|---------|
+[Copy exact format and column structure from navigator]"
+Step 6: Domain Document Update
+bash# 6.1 Section placement
+"Add/update file index in appropriate location:
+1. Preferred location: After 'Component Systems Analysis' section
+2. Section title: '## Detailed File Index (Domain-Specific)'
+3. Include explanatory text about index purpose and navigator synchronization"
+
+# 6.2 Content integration
+"Insert comprehensive file index:
+1. Copy ALL files assigned to this domain from navigator
+2. Maintain exact ID numbers and formatting
+3. Preserve all cross-reference information
+4. Add any domain-specific context or categorization if helpful
+5. Include file count summary"
+Step 7: Quality Verification
+bash# 7.1 Completeness check
+"Verify updated domain document:
+1. All navigator files for this domain are included
+2. File information matches navigator exactly
+3. Cross-references are preserved
+4. Table formatting is correct and readable
+5. No duplicate or missing entries"
+
+# 7.2 Integration validation
+"Ensure domain document coherence:
+1. File index integrates well with existing content
+2. Section flow and organization maintained
+3. No formatting conflicts or inconsistencies
+4. Document remains professionally structured"
+Phase 4: Progress Tracking & Continuation
+Step 8: Progress Documentation
+bash# 8.1 Update processing status
+"Record completion for current domain:
+1. Mark domain as PROCESSED in working list
+2. Note any issues encountered or corrections made
+3. Update file count verification
+4. Document any discrepancies found"
+
+# 8.2 Continuation decision
+"Determine next action:
+- If more domains remain: Move to next domain and repeat Phase 2-4
+- If all domains complete: Proceed to final validation
+- If critical errors found: Document and report issues"
+Step 9: Process Completion
+bash# 9.1 Final comprehensive validation
+"When all domains processed:
+1. Verify every domain document now contains detailed file index
+2. Cross-check total file counts match between navigator and domain files
+3. Validate no domains were missed or skipped
+4. Ensure formatting consistency across all domain documents"
+
+# 9.2 Completion report
+"Generate final status report:
+- Total domains processed
+- Domains that required file index additions
+- Domains that had existing complete indexes
+- Any unresolved issues or discrepancies
+- Confirmation of successful synchronization"
+Execution Template for Each Domain
+markdown## Domain Processing: [DOMAIN_ID]
+
+### Status Check
+- [ ] Domain document exists at: [path]
+- [ ] Current file index status: [MISSING/PARTIAL/COMPLETE/INCORRECT]
+- [ ] Files assigned in navigator: [count]
+
+### Navigator Extraction
+- [ ] All domain files identified in navigator
+- [ ] File information extracted with complete metadata
+- [ ] Cross-references validated
+
+### Domain Update
+- [ ] File index section added/updated
+- [ ] Navigator format maintained exactly
+- [ ] All assigned files included
+- [ ] Quality verification completed
+
+### Result
+- [ ] Domain now has comprehensive file index
+- [ ] Ready to proceed to next domain
+Critical Requirements
+
+EXACT FORMAT MATCHING: Domain file indexes must use identical table format as navigator
+COMPLETE COVERAGE: Every file assigned to domain in navigator must appear in domain document
+SEQUENTIAL PROCESSING: Process domains one by one until all are complete
+NO SKIPPING: Every domain referenced in navigator must be processed
+VERIFICATION: Each update must be verified before moving to next domain
+
+Success Criteria
+
+All domain documents contain detailed file indexes
+File indexes match navigator assignments exactly
+Formatting is consistent with navigator style
+No files are missing or duplicated
+Cross-references are preserved
+Process completes with all domains synchronized
+
+Error Handling
+If domain document missing: Report and continue to next domain
+If navigator assignment unclear: Document issue and use best judgment
+If format conflicts: Prioritize navigator format consistency
+If file count mismatch: Investigate and resolve before proceeding
+Execute this systematic synchronization process now, ensuring every domain document receives comprehensive file indexing that perfectly matches the SYSTEM_NAVIGATOR.md structure.

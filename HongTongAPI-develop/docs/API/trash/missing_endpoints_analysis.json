@@ -1,0 +1,16 @@
+{
+  "summary": {
+    "total_endpoints": 220,
+    "post_endpoints": 114,
+    "patch_endpoints": 106,
+    "existing_docs": 188,
+    "missing_post": 46,
+    "missing_patch": 94,
+    "total_missing": 140
+  },
+  "missing_post_endpoints": [
+    {
+      "method": "POST",
+      "route": "/admins/construction-types/add/:type/not-default/:uuid",
+      "controller_method": "insertConstructionTypesFromExcel",
+      "file": 

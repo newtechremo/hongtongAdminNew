@@ -1,0 +1,2565 @@
+{
+  "summary": {
+    "total_endpoints": 350,
+    "documented_endpoints": 373,
+    "undocumented_endpoints": 318,
+    "completion_percentage": 106.6
+  },
+  "undocumented_by_priority": {
+    "HIGH": 213,
+    "MEDIUM": 100,
+    "LOW": 5
+  },
+  "endpoints_by_priority": {
+    "HIGH": [
+      {
+        "controller": "ContractorsController",
+        "method": "GET",
+        "path": "/:contractorUUID/participants",
+        "function": "searchParticipatedUsers",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "GET",
+        "path": "/:contractorUUID/risk-categories/major",
+        "function": "searchContractorMajorRiskCategories",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "GET",
+        "path": "/:contractorUUID/risk-categories/risk-factor",
+        "function": "searchContractorRiskFactorCategories",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "GET",
+        "path": "/:partnerCompanyUUID/tong-places/:tongPlaceUUID/risk-categories/major",
+        "function": "searchPartnerCompanyMajorRiskCategories",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "GET",
+        "path": "/:partnerCompanyUUID/tong-places/:tongPlaceUUID/risk-categories/risk-factor',",
+        "function": "searchPartnerCompanyRiskFactorCategories",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AttendanceAccidentsController",
+        "method": "GET",
+        "path": "/:tongPlaceAttendanceUUID",
+        "function": "findOneAttendanceAccidentWithAttendanceUUID",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorAttendanceCountsController",
+        "method": "GET",
+        "path": "/:tongPlaceUUID/:contractorUUID",
+        "function": "getContractorAttendanceCountsWithRange",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendance-counts/contractor-attendance-counts.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/`/all-risk-assessment-documents/:tongPlaceUUID/admin`",
+        "function": "GetAllAssessmentDocumentByAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "PATCH",
+        "path": "/`/all-risk-assessment-documents/:tongPlaceUUID/confirm-list/:documentId`,",
+        "function": "ConfirmAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/`/all-risk-assessment-documents/:tongPlaceUUID/detail/:documentId/confirm-list`,",
+        "function": "FindEndedAssessmentConfirmAndUnConfirmListWithRangeParams",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/`/all-risk-assessment-documents/:tongPlaceUUID/detail/:documentId`",
+        "function": "FindOneDetailAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/`/all-risk-assessment-documents/:tongPlaceUUID`",
+        "function": "GetAllAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "POST",
+        "path": "/`/contractors/:contractorUUID/tong-places/:tongPlaceUUID`",
+        "function": "createContractorSafetyEducationDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "PATCH",
+        "path": "/`/document/:safetyEducationId/contractors/:contractorUUID/tong-places/:tongPlaceUUID/confirm-list`,",
+        "function": "ConfirmSafetyEducation",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "DELETE",
+        "path": "/`/document/:safetyEducationId/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/attachments`,",
+        "function": "deleteSafetyEducationAttachmentsByPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "POST",
+        "path": "/`/document/:safetyEducationId/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/attachments`,",
+        "function": "addSafetyEducationAttachmentsByPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "PATCH",
+        "path": "/`/document/:safetyEducationId/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/confirm-list`,",
+        "function": "ConfirmPartnerCompanySafetyEducation",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "DELETE",
+        "path": "/`/document/:safetyEducationId/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/safety-education-images`,",
+        "function": "deleteSafetyEducationImagesByPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "POST",
+        "path": "/`/document/:safetyEducationId/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/safety-education-images`,",
+        "function": "addSafetyEducationImagesByPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "DELETE",
+        "path": "/`/document/:safetyEducationId/tong-places/:tongPlaceUUID/attachments`",
+        "function": "deleteSafetyEducationAttachments",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "POST",
+        "path": "/`/document/:safetyEducationId/tong-places/:tongPlaceUUID/attachments`",
+        "function": "addSafetyEducationAttachments",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "DELETE",
+        "path": "/`/document/:safetyEducationId/tong-places/:tongPlaceUUID/notes/:noteId`,",
+        "function": "deleteNote",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "POST",
+        "path": "/`/document/:safetyEducationId/tong-places/:tongPlaceUUID/notes`",
+        "function": "addNote",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "DELETE",
+        "path": "/`/document/:safetyEducationId/tong-places/:tongPlaceUUID/safety-education-images`,",
+        "function": "deleteSafetyEducationImages",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "POST",
+        "path": "/`/document/:safetyEducationId/tong-places/:tongPlaceUUID/safety-education-images`,",
+        "function": "addSafetyEducationImages",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "POST",
+        "path": "/`/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID`",
+        "function": "createPartnerCompanySafetyEducationDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/`/risk-assessment-meeting-record-documents/:tongPlaceUUID`",
+        "function": "GetAllRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/`/tbm-documents/:tongPlaceUUID/detail/:documentId`",
+        "function": "FindOneDetailTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/`/tbm-documents/:tongPlaceUUID`",
+        "function": "GetAllTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmployeeFeedbackController",
+        "method": "DELETE",
+        "path": "/`/tong-places/:tongPlaceUUID/feed-back/:employeeFeedBackUUID`",
+        "function": "removeEmployeeFeedBackByContractorManagers",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmployeeFeedbackController",
+        "method": "GET",
+        "path": "/`/tong-places/:tongPlaceUUID/feed-back/all/list/:employeeFeedBackUUID`",
+        "function": "findOneDetailForContractorManager",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmployeeFeedbackController",
+        "method": "GET",
+        "path": "/`/tong-places/:tongPlaceUUID/feed-back/all/list`",
+        "function": "findAllEmployeeFeedBackWithMine",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmployeeFeedbackController",
+        "method": "GET",
+        "path": "/`/tong-places/:tongPlaceUUID/feed-back/public/list/:employeeFeedBackUUID`,",
+        "function": "findOnePublicDetail",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmployeeFeedbackController",
+        "method": "GET",
+        "path": "/`/tong-places/:tongPlaceUUID/feed-back/public/list`",
+        "function": "findPublicEmployeeFeedBackWithMine",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/`/work-plan-documents/guide-data`",
+        "function": "GetWorkPlanGuideData",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/`/work-plan-documents/vehicle-operation/:tongPlaceUUID`",
+        "function": "GetAllWorkPlanDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/occasional-risk-assessments/:documentId/construction-types`,",
+        "function": "modifyContractorOccasionalRiskAssessmentDocumentConstructionTypes",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/occasional-risk-assessments/risk-frequency`",
+        "function": "createContractorOccasionalRiskFrequencyAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/occasional-risk-assessments/risk-level`",
+        "function": "createContractorOccasionalRiskLevelAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/regular-risk-assessments`",
+        "function": "createContractorRegularRiskAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/attachments`,",
+        "function": "removeContractorAttachmentFromRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/attachments`,",
+        "function": "addContractorAttachmentToRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/files`,",
+        "function": "removeContractorImageFromRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/files`,",
+        "function": "addContractorImageToRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/notes`,",
+        "function": "removeContractorNoteFromRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/notes`,",
+        "function": "addContractorNoteToRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId`,",
+        "function": "updateContractorRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/risk-assessment-meeting-record-documents`",
+        "function": "createContractorRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/risk-assessments/:documentId/construction-types`",
+        "function": "modifyContractorRiskAssessmentDocumentConstructionTypes",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/risk-assessments/:documentId/duration`",
+        "function": "modifyContractorRiskAssessmentDocumentDuration",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/additional-accidents`,",
+        "function": "modifyContractorAdditionalAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/additional-accidents`,",
+        "function": "addContractorAdditionalAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/additional-risk-factors`,",
+        "function": "deleteContractorAdditionalRiskFactor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/optional-information/a-cha-accidents`,",
+        "function": "deleteContractorAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/optional-information/a-cha-accidents`,",
+        "function": "addContractorAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/optional-information/circuit-acceptable-points`,",
+        "function": "deleteContractorCircuitAcceptablePoint",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/optional-information/circuit-acceptable-points`,",
+        "function": "addContractorCircuitAcceptablePoint",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/review-items`",
+        "function": "deleteContractorReviewItem",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/review-items`",
+        "function": "addContractorReviewItem",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/take-action-results`,",
+        "function": "deleteContractorTakeActionResult",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/take-action-results`,",
+        "function": "modifyContractorTakeActionResult",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId/take-action-results`,",
+        "function": "addContractorTakeActionResult",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-assessments/:riskAssessmentId`",
+        "function": "softRemoveContractorDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-categories/major/:majorCategoryUUID/sub/:subCategoryUUID`,",
+        "function": "deleteContractorSubRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/risk-categories/major/:majorCategoryUUID/sub`",
+        "function": "createContractorSubRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/risk-categories/major/:majorCategoryUUID`",
+        "function": "deleteContractorMajorRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/risk-categories/major`",
+        "function": "createContractorMajorRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/tbm-assessments/:documentId/tbm-images`",
+        "function": "removeContractorImageFromTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/tbm-assessments/:documentId/tbm-images`",
+        "function": "addContractorImageToTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/tbm-assessments/:documentId`",
+        "function": "updateContractorTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/tbm-assessments`",
+        "function": "createContractorTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/tbm-documents/:documentId/a-cha-accidents/:aChaAccidentId`,",
+        "function": "deleteContractorTBMAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/tbm-documents/:documentId/a-cha-accidents`",
+        "function": "addContractorTBMAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "DELETE",
+        "path": "/`:contractorUUID/tbm-documents/:documentId/notes/:noteId`",
+        "function": "deleteContractorTBMNote",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/tbm-documents/:documentId/notes`",
+        "function": "addContractorTBMNote",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/work-plan-documents/vehicle-operation/:workPlanDocumentId/work-plan-actors`,",
+        "function": "updateWorkPlanActorSettled",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/`:contractorUUID/work-plan-documents/vehicle-operation/:workPlanDocumentId`,",
+        "function": "updateContractorWorkPlanForVehicleOperationDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID/work-plan-documents/vehicle-operation`",
+        "function": "createContractorWorkPlanForVehicleOperationDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "POST",
+        "path": "/`:contractorUUID`",
+        "function": "createContractorFirstAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/occasional-risk-assessments/:documentId/construction-types`,",
+        "function": "modifyPartnerCompanyOccasionalRiskAssessmentDocumentConstructionTypes",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/attachments`,",
+        "function": "removePartnerCompanyAttachmentFromRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/attachments`,",
+        "function": "addPartnerCompanyAttachmentToRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/files`,",
+        "function": "removePartnerCompanyImageFromRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/files`,",
+        "function": "addPartnerCompanyImageToRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/notes`,",
+        "function": "removePartnerCompanyNoteFromRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId/notes`,",
+        "function": "addPartnerCompanyNoteToRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/risk-assessment-meeting-record-documents/:riskAssessmentRecordMeetingDocumentId`,",
+        "function": "updatePartnerCompanyRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/risk-assessment-meeting-record-documents`",
+        "function": "createPartnerCompanyRiskAssessmentMeetingRecordDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:documentId/construction-types`",
+        "function": "modifyPartnerCompanyRiskAssessmentDocumentConstructionTypes",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:documentId/duration`",
+        "function": "modifyPartnerCompanyRiskAssessmentDocumentDuration",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/tbm-assessments/:documentId/tbm-images`",
+        "function": "removePartnerCompanyImageFromTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/tbm-assessments/:documentId/tbm-images`",
+        "function": "addPartnerCompanyImageToTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/tbm-assessments/:documentId`",
+        "function": "updatePartnerCompanyTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/tbm-documents/:documentId/a-cha-accidents/:aChaAccidentId`,",
+        "function": "deletePartnerCompanyTBMAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/tbm-documents/:documentId/a-cha-accidents`",
+        "function": "addPartnerCompanyTBMAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/tbm-documents/:documentId/notes/:noteId`",
+        "function": "deletePartnerCompanyTBMNote",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/tbm-documents/:documentId/notes`",
+        "function": "addPartnerCompanyTBMNote",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/tong-places/:tongPlaceUUID/risk-categories/major/:majorCategoryUUID/sub/:subCategoryUUID`,",
+        "function": "deletePartnerCompanySubRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/tong-places/:tongPlaceUUID/risk-categories/major/:majorCategoryUUID`,",
+        "function": "deletePartnerCompanyMajorRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/work-plan-documents/vehicle-operation/:workPlanDocumentId/work-plan-actors`,",
+        "function": "updateWorkPlanActorSettled",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/work-plan-documents/vehicle-operation/:workPlanDocumentId`,",
+        "function": "updatePartnerCompanyWorkPlanForVehicleOperationDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/work-plan-documents/vehicle-operation`",
+        "function": "createPartnerCompanyWorkPlanForVehicleOperationDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "PATCH",
+        "path": "/`:tongPlaceUUID/risk-assessments/:documentId/duration`",
+        "function": "modifyPartnerCompanyRiskAssessmentDocumentDuration",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/tbm-assessments/:documentId/tbm-images`",
+        "function": "removeTongPlaceImageFromTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "PATCH",
+        "path": "/`:tongPlaceUUID/tbm-assessments/:documentId/tbm-images`",
+        "function": "addTongPlaceImageToTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "PATCH",
+        "path": "/`:tongPlaceUUID/tbm-assessments/:documentId`",
+        "function": "updateTongPlaceTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/tbm-documents/:documentId/a-cha-accidents/:aChaAccidentId`,",
+        "function": "deleteTongPlaceTBMAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/tbm-documents/:documentId/a-cha-accidents`",
+        "function": "addTongPlaceTBMAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/tbm-documents/:documentId/notes/:noteId`",
+        "function": "deleteTongPlaceTBMNote",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/tbm-documents/:documentId/notes`",
+        "function": "addTongPlaceTBMNote",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorAttendanceCountsController",
+        "method": "GET",
+        "path": "/all-tong-places/contractor/:contractorUUID",
+        "function": "getOnlyContractorAttendanceCountsWithRange",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendance-counts/contractor-attendance-counts.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorAttendancesController",
+        "method": "PATCH",
+        "path": "/approve-attendance/:purpose",
+        "function": "rejectOneContractorAttendanceWhatApproveWaitingAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendances/contractor-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "PartnerCompanyAttendancesController",
+        "method": "PATCH",
+        "path": "/approve-attendance/:purpose",
+        "function": "changePartnerCompanyRole",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendances/partner-company-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceAttendancesController",
+        "method": "PATCH",
+        "path": "/approve-attendance/:purpose",
+        "function": "getIsTodayAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorAttendancesController",
+        "method": "GET",
+        "path": "/attendance-details/:tongPlaceUUID",
+        "function": "searchContractorAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendances/contractor-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "PartnerCompanyAttendancesController",
+        "method": "GET",
+        "path": "/attendance-details/:tongPlaceUUID",
+        "function": "searchPartnerCompanyAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendances/partner-company-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceAttendancesController",
+        "method": "GET",
+        "path": "/attendance-details/:tongPlaceUUID",
+        "function": "searchTongPlaceAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "UsersController",
+        "method": "PATCH",
+        "path": "/back-office/admins/users/permissions",
+        "function": "updateUserPermissionAndPermissionProfilesByAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceApproveController",
+        "method": "POST",
+        "path": "/back-office/tong-places",
+        "function": "signApproveDataByAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "CreateTongPlacesTransactionController",
+        "method": "PATCH",
+        "path": "/back-office/tong-places/allow-states",
+        "function": "changeBackOfficeTongPlaceAllowState",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/create-tong-places-transaction/create-tong-places-transaction.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "POST",
+        "path": "/business-register-number-img/:contractorUUID",
+        "function": "requestChangeBusinessRegisterNumberImageToContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TeamsController",
+        "method": "POST",
+        "path": "/contractor-team",
+        "function": "updateTongPlaceTeamInfo",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorAttendanceCountsController",
+        "method": "GET",
+        "path": "/contractor/:contractorUUID/age-ratio",
+        "function": "getAgeRatio",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendance-counts/contractor-attendance-counts.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorAttendanceCountsController",
+        "method": "GET",
+        "path": "/contractor/:contractorUUID/each-tong-places-detail",
+        "function": "AllTongPlacesDetailWithContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendance-counts/contractor-attendance-counts.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorAttendanceCountsController",
+        "method": "GET",
+        "path": "/contractor/:contractorUUID/each-tong-places-detail/back-office",
+        "function": "AllTongPlacesDetailWithContractorForBackOffice",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendance-counts/contractor-attendance-counts.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorAttendanceCountsController",
+        "method": "GET",
+        "path": "/contractor/:contractorUUID/gender-ratio",
+        "function": "getGenderRatio",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendance-counts/contractor-attendance-counts.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "CreateTongPlacesTransactionController",
+        "method": "GET",
+        "path": "/contractor/find-count",
+        "function": "findContractorRequestedCreateTongPlaceTransaction",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/create-tong-places-transaction/create-tong-places-transaction.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "GET",
+        "path": "/contractors/:contractorUUID/announcements/:announcementId/comments/:commentId/replies/cursor',",
+        "function": "findAnnouncementReplyCommentsByCursor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "GET",
+        "path": "/contractors/:contractorUUID/announcements/:announcementId/comments/:commentId/replies/page',",
+        "function": "findAnnouncementReplyCommentsByPageNation",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "GET",
+        "path": "/contractors/:contractorUUID/announcements/:announcementId/cursor",
+        "function": "findOneAnnouncementWitCommentsByCursor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "GET",
+        "path": "/contractors/:contractorUUID/announcements/:announcementId/page",
+        "function": "findOneAnnouncementWitCommentsByPageNation",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "PATCH",
+        "path": "/contractors/:contractorUUID/business-register-number-image",
+        "function": "replaceContractorBusinessRegisterNumberImg",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "POST",
+        "path": "/contractors/:contractorUUID/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID',",
+        "function": "createFromPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "GET",
+        "path": "/contractors/:contractorUUID/search/cursor",
+        "function": "searchAnnouncementsByCursor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "GET",
+        "path": "/contractors/:contractorUUID/search/page",
+        "function": "searchAnnouncementsByPageNation",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "POST",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "function": "create",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "POST",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "function": "createEmergencySiren",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "POST",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/announcements/:announcement/comments',",
+        "function": "addCommentToAnnouncement",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "POST",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/announcements/:announcement/comments/:rootComment',",
+        "function": "addReplyCommentToAnnouncement",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "DELETE",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/announcements/:announcementId',",
+        "function": "softDeleteAnnouncement",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "PATCH",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/announcements/:announcementId',",
+        "function": "updateAnnouncement",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "DELETE",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/announcements/:announcementId/comments/:commentId',",
+        "function": "softDeleteAnnouncementComment",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "PATCH",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/announcements/:announcementId/comments/:commentId',",
+        "function": "updateAnnouncementComment",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "DELETE",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/announcements/:announcementId/comments/:commentId/reply-comments/:replyCommentId',",
+        "function": "softDeleteAnnouncementReplyComment",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "DELETE",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/announcements/:announcementId/files',",
+        "function": "removeFileToAnnouncement",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "POST",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/announcements/:announcementId/files',",
+        "function": "addFileToAnnouncement",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "DELETE",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/documents/:safetyEducationId',",
+        "function": "removeSafetyEducationDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/siren-list",
+        "function": "findContractorEmergencySirenListWithAggregatedEscapeTargetCount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/sirens/:emergencySirenId',",
+        "function": "findOneEmergencySirenDetailForContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "PATCH",
+        "path": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID/sirens/:emergencySirenId',",
+        "function": "deactivateEmergencySiren",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ApprovalLinesController",
+        "method": "DELETE",
+        "path": "/contractors/:tongPlaceUUID/:approvalLineUUID",
+        "function": "deleteApprovalLineByContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsContractorsController",
+        "method": "PATCH",
+        "path": "/document/:documentId/contractors/:contractorUUID/approval-lines/approval-items/:approvalItemId',",
+        "function": "toggleApproveStateInDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/document/:documentId/partner-companies/:partnerCompanyUUID/approval-lines/approval-items/:approvalItemId',",
+        "function": "toggleApproveStateInDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "PATCH",
+        "path": "/document/:documentId/tong-places/:tongPlaceUUID/approval-lines/approval-items/:approvalItemId',",
+        "function": "toggleApproveStateInDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "PATCH",
+        "path": "/document/:documentId/tong-places/:tongPlaceUUID/approval-lines/approval-items/:approvalItemId',",
+        "function": "toggleApproveStateInDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "PATCH",
+        "path": "/document/:safetyEducationId/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/all-properties',",
+        "function": "modifyEducationAllPropertiesByPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "PATCH",
+        "path": "/document/:safetyEducationId/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/education-date',",
+        "function": "modifyEducationDayByPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "PATCH",
+        "path": "/document/:safetyEducationId/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/education-times',",
+        "function": "modifyEducationTimesByPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "PATCH",
+        "path": "/document/:safetyEducationId/tong-places/:tongPlaceUUID/all-properties',",
+        "function": "modifyEducationAllProperties",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "PATCH",
+        "path": "/document/:safetyEducationId/tong-places/:tongPlaceUUID/education-date',",
+        "function": "modifyEducationDay",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "PATCH",
+        "path": "/document/:safetyEducationId/tong-places/:tongPlaceUUID/education-times',",
+        "function": "modifyEducationTimes",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceAttendancesController",
+        "method": "GET",
+        "path": "/find-one-tong-place-with-contractor/:tongPlaceUUID",
+        "function": "findOneTongPlaceWithContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlacePermissionProfilesController",
+        "method": "GET",
+        "path": "/get-user-permission-profile",
+        "function": "findOneTongPlacePermissionProfileWithFiles",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permission-profiles/tong-place-permission-profiles.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "GET",
+        "path": "/getallusers",
+        "function": "getAllUsers",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "DELETE",
+        "path": "/logo-img/:contractorUUID",
+        "function": "removeLogoImageToContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "POST",
+        "path": "/logo-img/:contractorUUID",
+        "function": "uploadLogoImageToContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorPermissionsController",
+        "method": "PATCH",
+        "path": "/manage/:contractorUUID",
+        "function": "manageContractorPermission",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-permissions/contractor-permissions.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "GET",
+        "path": "/owner-and-co-owner/:contractorUUID",
+        "function": "findContractorOwnerAndCoOwnerAndManager",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "GET",
+        "path": "/owner-and-co-owner/:contractorUUID/search",
+        "function": "findContractorOwnerAndCoOwnerAndManagerSearch",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "GET",
+        "path": "/owner-and-co-owner/:contractorUUID/users/:userUUID",
+        "function": "findOneContractorOwnerAndCoOwnerAndManager",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "GET",
+        "path": "/owner-and-co-owner/participants/:userUUID/tong-places/:contractorUUID",
+        "function": "findOwnerParticipatedTongPlacePermissionList",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "DELETE",
+        "path": "/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/documents/:safetyEducationId',",
+        "function": "removeSafetyEducationDocumentByPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "GET",
+        "path": "/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/latest/one',",
+        "function": "findLatestOneSafetyEducationByEducationCategoryForPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/siren-list',",
+        "function": "findPartnerCompanyEmergencySirenListWithAggregatedEscapeTargetCount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID/sirens/:emergencySirenId',",
+        "function": "findOneEmergencySirenDetailForPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceAttendancesController",
+        "method": "POST",
+        "path": "/qr-attendance",
+        "function": "createTongPlaceAttendanceWithQR",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "PaymentsController",
+        "method": "GET",
+        "path": "/request-billing-auth/:responseStatus",
+        "function": "requestBillingKey",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AttendanceCountsController",
+        "method": "GET",
+        "path": "/resource-attendance-count-infos/:tongPlaceUUID",
+        "function": "attendanceCountInfos",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-counts/attendance-counts.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AttendanceCountsController",
+        "method": "GET",
+        "path": "/resource-attendance-count-sum-infos/:tongPlaceUUID",
+        "function": "attendanceCountSumInfos",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-counts/attendance-counts.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/risk-assessment-meeting-record-documents/organizations/:tongPlaceUUID/aggregations/approve-data',",
+        "function": "getOrganizationRiskAssessmentMeetingRecordDocumentAggregationList",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceApproveController",
+        "method": "POST",
+        "path": "/sales-managers/tong-places",
+        "function": "signApproveDataBySalesManager",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceAttendancesController",
+        "method": "GET",
+        "path": "/search-contractor",
+        "function": "getContractorWithTongPlaceUUID",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceAttendancesController",
+        "method": "GET",
+        "path": "/search-contractor-job-title",
+        "function": "getContractorJobTitle",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceAttendancesController",
+        "method": "GET",
+        "path": "/search-partner-company",
+        "function": "getPartnerCompanyWithTongPlaceUUIDWithContractorUUID",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceAttendancesController",
+        "method": "GET",
+        "path": "/search-tong-place-job-title",
+        "function": "getTongPlaceJobTitle",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "GET",
+        "path": "/search-tong-place/:contractorUUID",
+        "function": "searchContractorTongPlace",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/settings/contractor/:contractorUUID/tong-places/:tongPlaceUUID",
+        "function": "findOneContractorEmergencySirenSetting",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "POST",
+        "path": "/settings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "function": "createSettingByContractorRole",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/settings/partner-companies/:partnerCompanyUUID/tong-places/:tongPlaceUUID',",
+        "function": "findOnePartnerCompanyEmergencySirenSetting",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "POST",
+        "path": "/settings/tong-places/:tongPlaceUUID",
+        "function": "createSettingByTongPlaceRole",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "PATCH",
+        "path": "/sirens/:emergencySirenId/escape-targets/escape-state",
+        "function": "updateEscapeStateToEscapeTargetUser",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "PATCH",
+        "path": "/sirens/:emergencySirenId/escape-targets/locations",
+        "function": "addLocationsToEscapeTargetUser",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/tbm-documents/organizations/:tongPlaceUUID/aggregations/approve-data",
+        "function": "getOrganizationTBMDocumentAggregationList",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "PaymentsController",
+        "method": "GET",
+        "path": "/test/request-billing-auth/:responseStatus",
+        "function": "requestTestBillingKey",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/detail/:documentId",
+        "function": "getOneSafetyEducationForDetail",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmployeeFeedbackController",
+        "method": "POST",
+        "path": "/tong-places/:tongPlaceUUID/feed-back",
+        "function": "create",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmployeeFeedbackController",
+        "method": "PATCH",
+        "path": "/tong-places/:tongPlaceUUID/feed-back/:employeeFeedBackUUID/is-public',",
+        "function": "togglePublicState",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmployeeFeedbackController",
+        "method": "PATCH",
+        "path": "/tong-places/:tongPlaceUUID/feed-back/after/:employeeFeedBackUUID/infos',",
+        "function": "updateAfterEmployeeFeedBackInformation",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmployeeFeedbackController",
+        "method": "PATCH",
+        "path": "/tong-places/:tongPlaceUUID/feed-back/before/:employeeFeedBackUUID/infos',",
+        "function": "updateBeforeEmployeeFeedBackInformation",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/first-check",
+        "function": "getOneEmergencySirenForEnterSirenPage",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/latest/one",
+        "function": "findLatestOneSafetyEducationByEducationCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ApprovalLinesController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/partner-companies",
+        "function": "searchPartnerCompanies",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/sirens-in-tong-place",
+        "function": "getOneEmergencySirenForStateCheck",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/sirens/:emergencySirenId",
+        "function": "getEmergencySirenForStateCheck",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/sirens/:emergencySirenId/detail-for-app",
+        "function": "findOneEmergencySirenDetailForTongPlace",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/sirens/:emergencySirenId/detail-for-app/not-attendances',",
+        "function": "findOneEmergencySirenDetailForTongPlaceIncludeNotAttendancesCompanies",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/sirens/:emergencySirenId/escape-target-users',",
+        "function": "getEscapeTargetUsers",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/sirens/:emergencySirenId/escape-target-users/detail',",
+        "function": "getOneEscapeTargetUserDetail",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "GET",
+        "path": "/tong-places/:tongPlaceUUID/sirens/:emergencySirenId/escape-target-users/organizations',",
+        "function": "getEscapeTargetUsersSpecificOrg",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "PATCH",
+        "path": "/tong-places/allow-states",
+        "function": "changeExistingContractorTongPlaceAllowState",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "GET",
+        "path": "/uniqueuser",
+        "function": "getUniqueActiveUserInPeriod",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "TongPlaceAttendancesController",
+        "method": "POST",
+        "path": "/with-latest-attendance-history",
+        "function": "createTongPlaceAttendanceWithLatestAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "priority": "HIGH"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/work-plan-documents/organizations/:tongPlaceUUID/aggregations/approve-data',",
+        "function": "getOrganizationWorkPlanDocumentAggregationList",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "HIGH"
+      }
+    ],
+    "MEDIUM": [
+      {
+        "controller": "JobTitlesController",
+        "method": "PATCH",
+        "path": "/:creator",
+        "function": "createJobTitle",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/job-titles/job-titles.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "FilesController",
+        "method": "PATCH",
+        "path": "/:fileUUID",
+        "function": "updateFile",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/files/files.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "TongPlacePermissionProfilesController",
+        "method": "PATCH",
+        "path": "/:tongPlacePermissionProfileUUID",
+        "function": "synchronizationAllProfile",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permission-profiles/tong-place-permission-profiles.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "ApprovalLinesController",
+        "method": "GET",
+        "path": "/:tongPlaceUUID",
+        "function": "findTongPlaceApprovalLine",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "ContractorAttendanceInfosController",
+        "method": "GET",
+        "path": "/:tongPlaceUUID",
+        "function": "getContractorAttendanceInfos",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendance-infos/contractor-attendance-infos.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "PartnerCompanyAttendanceInfosController",
+        "method": "GET",
+        "path": "/:tongPlaceUUID",
+        "function": "getPartnerCompanyAttendanceInfos",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendance-infos/partner-company-attendance-infos.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "TongPlaceAttendanceCountsController",
+        "method": "GET",
+        "path": "/:tongPlaceUUID",
+        "function": "getTongPlaceAttendanceCountsWithRange",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendance-counts/tong-place-attendance-counts.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "TongPlaceAttendanceInfosController",
+        "method": "GET",
+        "path": "/:tongPlaceUUID",
+        "function": "getTongPlaceAttendanceInfos",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendance-infos/tong-place-attendance-infos.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "ApprovalLinesController",
+        "method": "POST",
+        "path": "/:tongPlaceUUID",
+        "function": "createApprovalLine",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "ApprovalLinesController",
+        "method": "DELETE",
+        "path": "/:tongPlaceUUID/:approvalLineUUID",
+        "function": "deleteApprovalLine",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "PartnerCompanyAttendanceCountsController",
+        "method": "GET",
+        "path": "/:tongPlaceUUID/:partnerCompanyUUID",
+        "function": "getPartnerCompanyAttendanceCountsWithRange",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendance-counts/partner-company-attendance-counts.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "GET",
+        "path": "/:tongPlaceUUID/risk-categories/major",
+        "function": "searchTongPlaceMajorRiskCategories",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "GET",
+        "path": "/:tongPlaceUUID/risk-categories/risk-factor",
+        "function": "searchTongPlaceRiskFactorCategories",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/occasional-risk-assessments/risk-frequency`",
+        "function": "createPartnerCompanyOccasionalRiskFrequencyAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/occasional-risk-assessments/risk-level`",
+        "function": "createPartnerCompanyOccasionalRiskLevelAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/regular-risk-assessments`",
+        "function": "createPartnerCompanyRegularRiskAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/additional-accidents`,",
+        "function": "modifyPartnerCompanyAdditionalAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/additional-accidents`,",
+        "function": "addPartnerCompanyAdditionalAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/additional-risk-factors`,",
+        "function": "deletePartnerCompanyAdditionalRiskFactor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/optional-information/a-cha-accidents`,",
+        "function": "deletePartnerCompanyAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/optional-information/a-cha-accidents`,",
+        "function": "addPartnerCompanyAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/optional-information/circuit-acceptable-points`,",
+        "function": "deletePartnerCompanyCircuitAcceptablePoint",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/optional-information/circuit-acceptable-points`,",
+        "function": "addPartnerCompanyCircuitAcceptablePoint",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/review-items`",
+        "function": "deletePartnerCompanyReviewItem",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/review-items`",
+        "function": "addPartnerCompanyReviewItem",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/take-action-results`,",
+        "function": "deletePartnerCompanyTakeActionResult",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "PATCH",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/take-action-results`,",
+        "function": "modifyContractorTakeActionResult",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId/take-action-results`,",
+        "function": "addPartnerCompanyTakeActionResult",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "DELETE",
+        "path": "/`:partnerCompanyUUID/risk-assessments/:riskAssessmentId`",
+        "function": "softRemovePartnerCompanyDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/risk-categories/major/:majorCategoryUUID/sub`",
+        "function": "createPartnerCompanySubRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/risk-categories/major`",
+        "function": "createPartnerCompanyMajorRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID/tbm-assessments`",
+        "function": "createPartnerCompanyTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsPartnerCompaniesController",
+        "method": "POST",
+        "path": "/`:partnerCompanyUUID`",
+        "function": "createPartnerCompanyFirstAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-partner-companies.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/occasional-risk-assessments/risk-frequency`",
+        "function": "createTongPlaceOccasionalRiskFrequencyAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/occasional-risk-assessments/risk-level`",
+        "function": "createTongPlaceOccasionalRiskLevelAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/regular-risk-assessments`",
+        "function": "createTongPlaceRegularRiskAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "PATCH",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/additional-accidents`,",
+        "function": "modifyTongPlaceAdditionalAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/additional-accidents`,",
+        "function": "addTongPlaceAdditionalAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/additional-risk-factors`,",
+        "function": "deleteTongPlaceAdditionalRiskFactor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/optional-information/a-cha-accidents`,",
+        "function": "deleteTongPlaceAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/optional-information/a-cha-accidents`,",
+        "function": "addTongPlaceAChaAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/optional-information/circuit-acceptable-points`,",
+        "function": "deleteTongPlaceCircuitAcceptablePoint",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/optional-information/circuit-acceptable-points`,",
+        "function": "addTongPlaceCircuitAcceptablePoint",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/review-items`",
+        "function": "deleteTongPlaceReviewItem",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/review-items`",
+        "function": "addTongPlaceReviewItem",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/take-action-results`",
+        "function": "addTongPlaceTakeActionResult",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/take-action-results`,",
+        "function": "deleteTongPlaceTakeActionResult",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "PATCH",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId/take-action-results`,",
+        "function": "modifyContractorTakeActionResult",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/risk-assessments/:riskAssessmentId`",
+        "function": "softRemoveTongPlaceDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/risk-categories/major/:majorCategoryUUID/sub/:subCategoryUUID`,",
+        "function": "deleteTongPlaceSubRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/risk-categories/major/:majorCategoryUUID/sub`",
+        "function": "createTongPlaceSubRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "DELETE",
+        "path": "/`:tongPlaceUUID/risk-categories/major/:majorCategoryUUID`",
+        "function": "deleteTongPlaceMajorRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/risk-categories/major`",
+        "function": "createTongPlaceMajorRiskCategory",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID/tbm-assessments`",
+        "function": "createTongPlaceTBMDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsTongPlacesController",
+        "method": "POST",
+        "path": "/`:tongPlaceUUID`",
+        "function": "createTongPlaceFirstAssessmentDocument",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents-tong-places.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsReferralCodesController",
+        "method": "PATCH",
+        "path": "/activate/:referralCodeUUID",
+        "function": "activateReferralCode",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/referral-codes/admins-referral-codes.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "UsersController",
+        "method": "POST",
+        "path": "/back-office/sales-managers/sign-in",
+        "function": "signInRemoSalesManagerAccount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "GET",
+        "path": "/back-office/search/list",
+        "function": "searchContractorListForBackOfficeAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "TongPlacePermissionProfilesController",
+        "method": "GET",
+        "path": "/back-office/search/workers",
+        "function": "searchWorkerTongPlacePermissionProfileByAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permission-profiles/tong-place-permission-profiles.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AuthTemporaryAuthorizationCodeController",
+        "method": "PATCH",
+        "path": "/certificate/:purpose",
+        "function": "certificate",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/auth-temporary-authorization-code/auth-temporary-authorization-code.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "POST",
+        "path": "/construction-types/add/:type/not-default/:uuid",
+        "function": "insertConstructionTypesFromExcel",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "UsersController",
+        "method": "POST",
+        "path": "/create-account",
+        "function": "createAccount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "UsersController",
+        "method": "POST",
+        "path": "/create-temporary-access-token",
+        "function": "createTemporaryAccessToken",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "GET",
+        "path": "/dau",
+        "function": "getDAU",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "GET",
+        "path": "/dau/month",
+        "function": "getDAUInMonth",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "GET",
+        "path": "/dau/period",
+        "function": "getDAUPeriod",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsReferralCodesController",
+        "method": "DELETE",
+        "path": "/discard/:referralCodeUUID",
+        "function": "removeReferralCode",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/referral-codes/admins-referral-codes.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsReferralCodesController",
+        "method": "PATCH",
+        "path": "/discard/:referralCodeUUID",
+        "function": "discardReferralCode",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/referral-codes/admins-referral-codes.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AttendanceAccidentsController",
+        "method": "GET",
+        "path": "/get-list/:tongPlaceUUID",
+        "function": "findResourceAttendanceAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "GET",
+        "path": "/infos",
+        "function": "findContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "TongPlaceAttendancesController",
+        "method": "PATCH",
+        "path": "/leave-work",
+        "function": "updateLeaveWorkTime",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "NationalHolidaysController",
+        "method": "GET",
+        "path": "/list/:nationalCode",
+        "function": "getNationalHolliDays",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/national-holidays/national-holidays.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "GET",
+        "path": "/list/:tongPlaceUUID",
+        "function": "getAllSafetyEducation",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "PartnerCompanyPermissionsController",
+        "method": "PATCH",
+        "path": "/manage/:partnerCompanyUUID",
+        "function": "managePartnerCompanyPermission",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-permissions/partner-company-permissions.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "TongPlacePermissionsController",
+        "method": "PATCH",
+        "path": "/manage/:tongPlaceUUID",
+        "function": "manageTongPlacePermission",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permissions/tong-place-permissions.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "GET",
+        "path": "/mau",
+        "function": "getMAU",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "GET",
+        "path": "/mau/period",
+        "function": "getMAUPeriod",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "GET",
+        "path": "/me/cursor",
+        "function": "getProvidedMyAnnouncementsByCursor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AnnouncementsController",
+        "method": "GET",
+        "path": "/me/page",
+        "function": "getProvidedMyAnnouncementsByPageNation",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "NationalHolidaysController",
+        "method": "GET",
+        "path": "/meta-data",
+        "function": "getMetaData",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/national-holidays/national-holidays.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "NationalHolidaysController",
+        "method": "PATCH",
+        "path": "/meta-data",
+        "function": "upsertMetaData",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/national-holidays/national-holidays.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AttendanceAccidentsController",
+        "method": "PATCH",
+        "path": "/modify/:resource/:resourceUUID",
+        "function": "modifyAttendanceAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "StatusController",
+        "method": "GET",
+        "path": "/normal-announcements",
+        "function": "findNormalAnnouncements",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/status/status.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "DocumentsController",
+        "method": "GET",
+        "path": "/organizations/:tongPlaceUUID/aggregations/approve-data",
+        "function": "getOrganizationDocumentAggregationList",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/documents/documents.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "SafetyEducationsController",
+        "method": "GET",
+        "path": "/over-month/:monthCount/list/:tongPlaceUUID",
+        "function": "getOverMonthSafetyEducationLatestConfirm",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/safety-educations/safety-educations.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "ApprovalLinesController",
+        "method": "DELETE",
+        "path": "/partner-companies/:tongPlaceUUID/:approvalLineUUID",
+        "function": "deleteApprovalLineByPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "UsersController",
+        "method": "POST",
+        "path": "/profile-initialize",
+        "function": "profileInitialize",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AuthTemporaryAuthorizationCodeController",
+        "method": "POST",
+        "path": "/request-code/:purpose",
+        "function": "create",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/auth-temporary-authorization-code/auth-temporary-authorization-code.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AttendanceAccidentsController",
+        "method": "GET",
+        "path": "/responder-permission-profile/:resource/:resourceUUID",
+        "function": "findResponderPermissionProfile",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "TongPlacePermissionProfilesController",
+        "method": "GET",
+        "path": "/search/workers",
+        "function": "searchWorkerTongPlacePermissionProfile",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permission-profiles/tong-place-permission-profiles.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "TongPlacePermissionProfilesController",
+        "method": "GET",
+        "path": "/search/workers-with-files",
+        "function": "searchWorkerTongPlacePermissionProfileWithFile",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permission-profiles/tong-place-permission-profiles.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "UsersController",
+        "method": "PATCH",
+        "path": "/set-password",
+        "function": "setPassword",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "EmergencySirensController",
+        "method": "PATCH",
+        "path": "/settings/:tongPlaceUUID",
+        "function": "updateSettings",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "UsersController",
+        "method": "PATCH",
+        "path": "/signature-initialize",
+        "function": "signOut",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "UsersController",
+        "method": "PATCH",
+        "path": "/terms-of-service-agreement",
+        "function": "termsOfServiceAgreement",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "ContractorsController",
+        "method": "PATCH",
+        "path": "/update-infos",
+        "function": "updateContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AttendanceAccidentsController",
+        "method": "PATCH",
+        "path": "/update-measure/:resource/:resourceUUID",
+        "function": "updateAttendanceAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "ApprovalLinesController",
+        "method": "PATCH",
+        "path": "/update-pin-state",
+        "function": "updatePinStateApprovalLine",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "GET",
+        "path": "/yau",
+        "function": "getYAU",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "MEDIUM"
+      },
+      {
+        "controller": "AdminsController",
+        "method": "GET",
+        "path": "/yau/period",
+        "function": "getYAUPeriod",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "priority": "MEDIUM"
+      }
+    ],
+    "LOW": [
+      {
+        "controller": "UsersController",
+        "method": "PATCH",
+        "path": "/back-office/admins/:salesManagerUUID/sales-managers/profiles",
+        "function": "updateSalesManagerProfileByAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "LOW"
+      },
+      {
+        "controller": "UsersController",
+        "method": "POST",
+        "path": "/back-office/admins/create-account",
+        "function": "createRemoAdminAccount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "LOW"
+      },
+      {
+        "controller": "UsersController",
+        "method": "GET",
+        "path": "/back-office/admins/sales-managers/:salesManagerUUID/profiles/detail",
+        "function": "getSalesManagerProfileByAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "LOW"
+      },
+      {
+        "controller": "UsersController",
+        "method": "POST",
+        "path": "/back-office/admins/sales-managers/create-account",
+        "function": "createRemoSalesManagerAccount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "LOW"
+      },
+      {
+        "controller": "UsersController",
+        "method": "POST",
+        "path": "/back-office/admins/sign-in",
+        "function": "signInRemoAdminAccount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "priority": "LOW"
+      }
+    ]
+  }
+}

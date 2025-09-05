@@ -1,0 +1,303 @@
+Complete SYSTEM_NAVIGATOR.md Restructuring: Extract All Domains with File Index Integration
+You are restructuring a SYSTEM_NAVIGATOR.md file to separate domain details from navigation index. Your task is to process ALL domains at once, creating individual domain documents while preserving the complete file index for navigation and ensuring domain files include detailed file indexing.
+Task Overview
+Objective: Transform detailed domain descriptions into separate domain documents while keeping the navigator as an efficient index, with comprehensive file tracking in both systems
+Scope: Process ALL domains found in the current SYSTEM_NAVIGATOR.md (the exact number and naming will vary by project)
+Pre-Analysis Phase
+Step 0: Existing Domain File Check
+Before starting, check if domain files already exist:
+
+Scan for existing domain files in docs/domains/ directory
+Review existing domain documents for accuracy and completeness
+Identify inconsistencies between existing domain files and navigator
+Flag outdated or incorrect information in existing domain documents
+
+yamlexisting_domain_audit:
+  existing_files: [list_of_found_domain_files]
+  accuracy_issues: [list_of_problems_found]
+  missing_elements: [elements_not_properly_documented]
+  navigator_mismatches: [inconsistencies_between_systems]
+Analysis Phase
+Step 1: Domain Discovery
+First, scan the current SYSTEM_NAVIGATOR.md and identify:
+
+All domain entries (look for patterns like "D01:", "D02:", "###", or similar domain markers)
+Domain naming conventions used in this project
+Total number of domains to process
+Current detailed content structure (bullet points, descriptions, component lists)
+File index entries associated with each domain
+
+Create an inventory:
+yamldomain_inventory:
+  total_domains: [number_found]
+  naming_pattern: "[pattern_used]" # e.g., "D01:", "Domain 1:", etc.
+  domains_list:
+    - id: "[identifier]"
+      name: "[domain_name]"
+      current_detail_level: "[high/medium/low]"
+      components_count: [number]
+      associated_file_indices: [list_of_file_IDs_in_navigator]
+      existing_domain_file: "[path_if_exists]"
+Extraction and Creation Phase
+Step 2: Enhanced Domain Document Generation
+For EACH domain identified, create or update a comprehensive domain document:
+File Naming Pattern: docs/domains/DOMAIN_[IDENTIFIER]_[NORMALIZED_NAME].md
+
+Normalize names to UPPER_CASE with underscores
+Remove special characters and spaces
+Example: "User Management" → "USER_MANAGEMENT"
+
+Enhanced Universal Domain Document Template:
+markdown# [DOMAIN_ID]: [Domain Name] - Detailed Specifications
+
+## Domain Overview
+- **ID**: [Domain identifier from original]
+- **Name**: [Full domain name]
+- **Responsibility**: [Comprehensive description of what this domain handles]
+- **Component Count**: [Number] systems/modules/files
+- **Category**: [Inferred category: Core/Business/Operations/Support/Infrastructure]
+- **Integration Points**: [Related domains and external systems]
+- **Last Updated**: [Current timestamp]
+
+## Component Systems Analysis
+
+[For each component/system mentioned in original detailed description:]
+
+### [Component Name]
+**Purpose**: [Detailed business purpose and context]
+**Technical Scope**: [What it technically accomplishes]
+**Key Features**:
+- [Feature 1 with expanded explanation]
+- [Feature 2 with business context]
+- [Feature 3 with technical implementation notes]
+- [Additional capabilities and integrations]
+
+**Business Logic**:
+- [Workflow descriptions]
+- [Business rules and validations]
+- [User interaction patterns]
+
+**Technical Implementation**:
+- [Database usage patterns]
+- [API design considerations]
+- [Performance characteristics]
+
+[Repeat for ALL components found in original]
+
+## Detailed File Index (Domain-Specific)
+
+### Core Documentation Files
+| ID | Path | Purpose | Type | Implementation | Dependencies | Status |
+|----|------|---------|------|----------------|--------------|--------|
+| [ID] | [Full_path_from_navigator] | [Detailed purpose] | [Doc Type] | [src/code/path] | [Related_IDs] | [Active/Deprecated] |
+
+### Supporting Documentation
+| ID | Path | Purpose | Type | Implementation | Dependencies | Status |
+|----|------|---------|------|----------------|--------------|--------|
+| [ID] | [Full_path_from_navigator] | [Detailed purpose] | [Doc Type] | [src/code/path] | [Related_IDs] | [Active/Deprecated] |
+
+### Cross-Domain Integration Files
+| ID | Path | Purpose | Connected Domains | Integration Type | Dependencies |
+|----|------|---------|-------------------|------------------|--------------|
+| [ID] | [Full_path_from_navigator] | [Integration purpose] | [D01,D05] | [API/Event/Data] | [Related_IDs] |
+
+### File Analysis Summary
+**Total Files in Domain**: [Number]
+**Documentation Coverage**: [Percentage of files with docs]
+**Code Verification**: [Percentage of verified code paths]
+**Cross-References**: [Number of cross-domain connections]
+
+## Architecture Deep Dive
+**Data Management**: [Database strategies, data flow patterns]
+**API Design**: [Endpoint patterns, integration approaches]
+**Security Considerations**: [Authentication, authorization, data protection]
+**Performance Characteristics**: [Scalability, caching, optimization]
+
+## Business Context
+**Core Workflows**: [Step-by-step business processes]
+**Stakeholder Impact**: [Who uses this domain and how]
+**Business Rules**: [Validation logic, constraints, policies]
+**Compliance Requirements**: [Regulatory or policy adherence]
+
+## Technical Dependencies
+**Internal Dependencies**: [Other domains this depends on]
+**External Dependencies**: [Third-party services, APIs]
+**Infrastructure Requirements**: [Special infrastructure needs]
+
+## Development Guidelines
+**Extension Points**: [How developers can extend functionality]
+**Common Patterns**: [Reusable architectural patterns]
+**Testing Strategy**: [Recommended testing approaches]
+**Maintenance Considerations**: [Operational concerns]
+
+## Domain Evolution History
+**Document Creation**: [Initial creation date and scope]
+**Major Updates**: [Significant changes with dates and reasons]
+**File Additions**: [New files added to domain with dates]
+**Scope Changes**: [Domain boundary modifications]
+
+## Validation Status
+**Last Verified**: [Date of last comprehensive check]
+**Known Issues**: [List of identified problems]
+**Verification Notes**: [Notes from validation process]
+Step 3: Enhanced Navigator Optimization
+Transform the detailed domain sections into a clean table format while maintaining file index integrity:
+New Domain Overview Section:
+markdown## Domain Overview
+
+| ID | Domain Name | Files | Scope | Category | Detailed Documentation |
+|----|-------------|-------|-------|----------|------------------------|
+[Generate row for each domain with format:]
+| [ID] | [Name] | [File_Count] | [Brief_Scope] | [Category] | [docs/domains/DOMAIN_[ID]_[NAME].md](docs/domains/DOMAIN_[ID]_[NAME].md) |
+
+## Quick Domain Reference
+**Core Domains**: [List core business domains with file counts]
+**Support Domains**: [List infrastructure/support domains with file counts]
+**Integration Domains**: [List domains that primarily handle integrations with file counts]
+
+## Navigation Notes
+- Each domain has detailed specifications in individual documents
+- Domain files include comprehensive file indexes for their scope
+- File index below provides direct access to all project files
+- Cross-references maintained for dependency tracking
+- Domain file indexes synchronized with main navigator
+Step 4: Preserve and Enhance Navigation Elements
+CRITICAL - Keep These Sections Enhanced:
+
+Complete file index (all file entries with IDs, paths, descriptions)
+Cross-reference numbers and relationships
+File path mappings
+Related file indicators
+Domain assignment for each file (add if missing)
+Any existing table structures for file navigation
+
+Enhanced File Index Format:
+markdown## Complete File Index
+
+| ID | Path | Description | Domain | Source | Related | Status |
+|----|------|-------------|---------|---------|---------|--------|
+| [ID] | [Path] | [Description] | [Domain_ID] | [Source_path] | [Related_IDs] | [Verified/Needs_Check] |
+Quality Assurance Phase
+Step 5: Comprehensive Content Verification
+Information Preservation Checklist:
+
+ All domain detailed descriptions extracted and expanded
+ All component lists converted to detailed specifications
+ All technical details preserved and enhanced
+ All business context maintained and elaborated
+ All file relationships preserved in navigator
+ All file index entries copied to appropriate domain files
+ Cross-references validated between navigator and domain files
+ No information lost during transfer
+
+Enhancement Verification:
+
+ Each domain document significantly more detailed than original
+ Business context added where missing
+ Technical implementation details expanded
+ Architecture considerations added
+ Development guidelines provided
+ Domain-specific file index comprehensive and accurate
+ File dependencies tracked in both systems
+
+Navigation Integrity:
+
+ File index completely preserved in navigator
+ Cross-references functional in both navigator and domain files
+ Domain links properly formatted
+ Table structure clean and scannable
+ File counts consistent between navigator and domain files
+
+Existing Domain File Corrections:
+
+ Existing domain files reviewed for accuracy
+ Outdated information updated
+ Missing file indexes added
+ Inconsistencies with navigator resolved
+ File verification status updated
+
+Step 6: Cross-System Validation
+Synchronization Checks:
+
+ All files in navigator appear in exactly one domain file
+ Domain file counts match navigator assignments
+ Cross-references work bidirectionally
+ File dependency mappings consistent
+ No orphaned files in either system
+
+Navigator Corrections:
+
+ Domain descriptions updated if inaccuracies found
+ File assignments corrected if misclassified
+ Missing cross-references added
+ Broken links fixed
+ Inconsistent naming resolved
+
+Execution Instructions
+Process ALL domains in current SYSTEM_NAVIGATOR.md:
+
+Pre-scan existing domain files and identify issues
+Scan and inventory all domains present in navigator
+Extract detailed content from each domain section
+Create or update comprehensive domain documents using enhanced template
+Include detailed file indexes in each domain document
+Replace detailed sections with table entries in navigator
+Preserve and enhance all file index information
+Cross-validate between navigator and domain files
+Correct any identified issues in existing documents
+Verify completeness using the enhanced checklists
+
+Output Requirements
+
+Updated SYSTEM_NAVIGATOR.md with:
+
+Clean domain overview table
+Preserved and enhanced complete file index
+Maintained and verified cross-references
+Significantly reduced token count
+Corrected any identified navigation issues
+
+
+Complete set of domain documents (created or updated):
+
+One comprehensive document for each domain found
+Detailed file indexes in each domain document
+Enhanced content beyond original descriptions
+Cross-references to related domains and files
+
+
+Comprehensive verification report confirming:
+
+Number of domains processed (created/updated)
+Information preservation confirmation
+Token reduction achieved
+Navigation functionality maintained
+File index synchronization completed
+Issues found and resolved in existing documents
+Cross-system validation results
+
+
+
+Success Criteria
+
+Navigator token count reduced by 40-60%
+All domain information preserved and significantly enhanced
+File navigation functionality maintained and improved
+Individual domain documents comprehensive with detailed file indexes
+Zero information loss during restructuring
+Existing domain file issues identified and corrected
+Perfect synchronization between navigator and domain files
+All files properly classified and cross-referenced
+Navigation system issues resolved
+
+Error Handling
+If Issues Found During Process:
+
+Document all problems in verification report
+Correct navigation inconsistencies
+Update outdated domain information
+Fix broken cross-references
+Resolve file classification conflicts
+Report any unresolvable issues with recommendations
+
+Execute this complete restructuring now for ALL domains found in the current SYSTEM_NAVIGATOR.md, ensuring comprehensive file tracking and issue resolution.

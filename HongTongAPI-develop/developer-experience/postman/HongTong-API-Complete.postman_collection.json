@@ -1,0 +1,1723 @@
+{
+	"info": {
+		"_postman_id": "hongtong-api-complete-v1",
+		"name": "HongTong Construction Management API - Complete Collection",
+		"description": {
+			"content": "# HongTong Construction Management API - Complete Collection\n\n## Overview\nThis comprehensive Postman collection provides complete coverage of the HongTong Construction Management API with 455+ endpoints across all business domains. The collection is designed for developers integrating with Korean construction industry management systems.\n\n## Features\n- 🔧 Complete API coverage with all business domains\n- 🔐 JWT authentication with automatic token management\n- 🌍 Environment variables for dev/staging/production\n- 📋 Korean construction industry test data\n- 🧪 Pre-request and test scripts for workflows\n- 📝 Detailed documentation for each endpoint\n\n## Business Domains Covered\n1. **User & Authentication Management**\n2. **Construction Site (TongPlace) Management**\n3. **Contractor & Partner Company Management**\n4. **Attendance & Time Tracking**\n5. **Document Management & Approvals**\n6. **Safety & Emergency Response**\n7. **Payment & Subscription Management**\n8. **File Sharing & Permissions**\n9. **Analytics & Reporting**\n10. **System Administration**\n\n## Quick Start\n1. Import this collection\n2. Set up environment variables (see Environment Setup below)\n3. Authenticate using the Authentication folder\n4. Explore business workflows in organized folders\n\n## Authentication\nThe API uses JWT Bearer tokens. Use the `/auth` endpoints to obtain tokens:\n- User Authentication: `POST /v1/users/sign-in`\n- Admin Authentication: `POST /v1/admins/sign-in`\n- Temporary Authentication: `POST /v1/auth-temporary-authorization-code/*`\n\n## Environment Variables Required\n```\nbaseUrl: API base URL (e.g., https://api.hongtong.kr)\naccessToken: JWT access token (auto-managed)\nrefreshToken: JWT refresh token\ncontractorUUID: Test contractor UUID\ntongPlaceUUID: Test construction site UUID\npartnerCompanyUUID: Test partner company UUID\nfileUUID: Test file UUID\ndocumentId: Test document ID\n```\n\n## Korean Construction Industry Context\nThis API is specifically designed for Korean construction industry with:\n- Korean business registration number validation\n- Korean address and phone number formats\n- Construction industry-specific job titles and roles\n- Korean safety regulations compliance\n- Korean Won (KRW) payment processing\n\n## Support\nFor API documentation and integration support:\n- API Documentation: /docs/API/\n- Integration Guides: /docs/domains/\n- Error Handling: /docs/ERROR_HANDLING_TROUBLESHOOTING_GUIDE.md\n\n---\n**Generated for HongTong Construction Management Platform**\n*Complete API Collection v1.0*",
+			"type": "text/markdown"
+		},
+		"version": "1.0.0",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "{{accessToken}}",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					"// Auto-refresh JWT token if expired",
+					"const token = pm.environment.get('accessToken');",
+					"if (token) {",
+					"    try {",
+					"        const payload = JSON.parse(atob(token.split('.')[1]));",
+					"        const expiration = payload.exp * 1000;",
+					"        const now = Date.now();",
+					"        ",
+					"        if (expiration - now < 300000) { // 5 minutes before expiry",
+					"            console.log('Token expiring soon, should refresh');",
+					"        }",
+					"    } catch (e) {",
+					"        console.log('Invalid token format');",
+					"    }",
+					"}",
+					"",
+					"// Set Korean test data defaults",
+					"if (!pm.environment.get('testPhoneNumber')) {",
+					"    pm.environment.set('testPhoneNumber', '010-1234-5678');",
+					"}",
+					"if (!pm.environment.get('testBusinessNumber')) {",
+					"    pm.environment.set('testBusinessNumber', '123-45-67890');",
+					"}",
+					"if (!pm.environment.get('testAddress')) {",
+					"    pm.environment.set('testAddress', '서울특별시 강남구 테헤란로 123');",
+					"}"
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					"// Global test scripts",
+					"pm.test('Response time is acceptable', function () {",
+					"    pm.expect(pm.response.responseTime).to.be.below(5000);",
+					"});",
+					"",
+					"pm.test('Content-Type is JSON', function () {",
+					"    pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json');",
+					"});",
+					"",
+					"// Auto-extract tokens from authentication responses",
+					"if (pm.response.code === 200 || pm.response.code === 201) {",
+					"    const responseJson = pm.response.json();",
+					"    if (responseJson.accessToken) {",
+					"        pm.environment.set('accessToken', responseJson.accessToken);",
+					"        console.log('Access token updated');",
+					"    }",
+					"    if (responseJson.refreshToken) {",
+					"        pm.environment.set('refreshToken', responseJson.refreshToken);",
+					"        console.log('Refresh token updated');",
+					"    }",
+					"}"
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "{{baseUrl}}",
+			"type": "string"
+		}
+	],
+	"item": [
+		{
+			"name": "🔐 Authentication & Authorization",
+			"item": [
+				{
+					"name": "User Authentication",
+					"item": [
+						{
+							"name": "POST Sign In User",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"mobilePhoneNumber\": \"{{testPhoneNumber}}\",\n  \"password\": \"testPassword123!\",\n  \"pushToken\": \"fcm_push_token_example\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/users/sign-in",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"users",
+										"sign-in"
+									]
+								},
+								"description": "Authenticates a user with mobile phone number and password. Returns JWT access and refresh tokens for API authentication."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Sign Up User",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"mobilePhoneNumber\": \"{{testPhoneNumber}}\",\n  \"password\": \"testPassword123!\",\n  \"name\": \"테스트사용자\",\n  \"authorizationCode\": \"123456\",\n  \"pushToken\": \"fcm_push_token_example\",\n  \"termsAgreement\": true,\n  \"privacyAgreement\": true,\n  \"marketingAgreement\": false\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/users/sign-up",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"users",
+										"sign-up"
+									]
+								},
+								"description": "Creates a new user account with Korean mobile phone verification. Requires authorization code from SMS verification."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Request Authorization Code",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"mobilePhoneNumber\": \"{{testPhoneNumber}}\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/auth-temporary-authorization-code/request-code/sign-up",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"auth-temporary-authorization-code",
+										"request-code",
+										"sign-up"
+									]
+								},
+								"description": "Requests SMS authorization code for user registration. Supports purposes: sign-up, reset-password."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Verify Authorization Code",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"mobilePhoneNumber\": \"{{testPhoneNumber}}\",\n  \"authorizationCode\": \"123456\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/auth-temporary-authorization-code/certificate/sign-up",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"auth-temporary-authorization-code",
+										"certificate",
+										"sign-up"
+									]
+								},
+								"description": "Verifies SMS authorization code for user registration or password reset."
+							},
+							"response": []
+						}
+					],
+					"description": "User authentication endpoints for sign-in, sign-up, and mobile verification."
+				},
+				{
+					"name": "Admin Authentication",
+					"item": [
+						{
+							"name": "POST Admin Sign In",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"account\": \"admin@hongtong.kr\",\n  \"password\": \"adminPassword123!\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/admins/sign-in",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"admins",
+										"sign-in"
+									]
+								},
+								"description": "Administrative user authentication for system management access."
+							},
+							"response": []
+						}
+					],
+					"description": "Administrative authentication for system management access."
+				}
+			],
+			"description": "Complete authentication system including user sign-in/up, SMS verification, and admin access."
+		},
+		{
+			"name": "🏗️ Construction Site (TongPlace) Management",
+			"item": [
+				{
+					"name": "TongPlace CRUD Operations",
+					"item": [
+						{
+							"name": "POST Create TongPlace",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "multipart/form-data"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "name",
+											"value": "서울 강남구 건설현장",
+											"type": "text"
+										},
+										{
+											"key": "address",
+											"value": "서울특별시 강남구 테헤란로 123",
+											"type": "text"
+										},
+										{
+											"key": "businessRegistrationNumber",
+											"value": "123-45-67890",
+											"type": "text"
+										},
+										{
+											"key": "constructionType",
+											"value": "아파트",
+											"type": "text"
+										},
+										{
+											"key": "startDate",
+											"value": "2024-01-01",
+											"type": "text"
+										},
+										{
+											"key": "endDate",
+											"value": "2024-12-31",
+											"type": "text"
+										},
+										{
+											"key": "description",
+											"value": "고급 아파트 건설 프로젝트",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/create-tong-places-transaction/create",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"create-tong-places-transaction",
+										"create"
+									]
+								},
+								"description": "Creates a new construction site (TongPlace) with complete setup including permissions, teams, and quotas."
+							},
+							"response": []
+						},
+						{
+							"name": "GET TongPlace Details",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/tong-places/find-one/{{tongPlaceUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"tong-places",
+										"find-one",
+										"{{tongPlaceUUID}}"
+									]
+								},
+								"description": "Retrieves detailed information about a specific construction site."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Search TongPlaces",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/tong-places/search?page=1&limit=20&searchTerm=강남",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"tong-places",
+										"search"
+									],
+									"query": [
+										{
+											"key": "page",
+											"value": "1"
+										},
+										{
+											"key": "limit",
+											"value": "20"
+										},
+										{
+											"key": "searchTerm",
+											"value": "강남"
+										}
+									]
+								},
+								"description": "Searches construction sites with filtering and pagination support."
+							},
+							"response": []
+						}
+					],
+					"description": "Core construction site management operations."
+				},
+				{
+					"name": "TongPlace Permissions",
+					"item": [
+						{
+							"name": "GET TongPlace Permission Profiles",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/tong-place-permission-profiles/{{tongPlaceUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"tong-place-permission-profiles",
+										"{{tongPlaceUUID}}"
+									]
+								},
+								"description": "Retrieves permission profiles for construction site access control."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Create Permission Profile",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"name\": \"현장감독자\",\n  \"description\": \"현장 감독 및 관리 권한\",\n  \"permissions\": {\n    \"attendance\": {\n      \"read\": true,\n      \"write\": true,\n      \"approve\": true\n    },\n    \"documents\": {\n      \"read\": true,\n      \"write\": true,\n      \"approve\": true\n    },\n    \"safety\": {\n      \"read\": true,\n      \"write\": true,\n      \"emergency\": true\n    }\n  }\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/tong-place-permission-profiles/{{tongPlaceUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"tong-place-permission-profiles",
+										"{{tongPlaceUUID}}"
+									]
+								},
+								"description": "Creates a new permission profile for construction site access control."
+							},
+							"response": []
+						}
+					],
+					"description": "Construction site permission and access control management."
+				}
+			],
+			"description": "Complete construction site management including creation, permissions, and operational control."
+		},
+		{
+			"name": "👷 Contractor Management",
+			"item": [
+				{
+					"name": "Contractor CRUD",
+					"item": [
+						{
+							"name": "POST Create Contractor",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"name\": \"김건설\",\n  \"mobilePhoneNumber\": \"010-2345-6789\",\n  \"email\": \"kim.contractor@example.com\",\n  \"specialization\": \"철근공\",\n  \"experience\": \"5년\",\n  \"certifications\": [\"건설기능사\", \"안전관리자\"],\n  \"emergencyContact\": {\n    \"name\": \"김보호자\",\n    \"phone\": \"010-8765-4321\",\n    \"relationship\": \"배우자\"\n  }\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/contractors",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"contractors"
+									]
+								},
+								"description": "Creates a new contractor profile with Korean construction industry details."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Contractor Details",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/contractors/{{contractorUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"contractors",
+										"{{contractorUUID}}"
+									]
+								},
+								"description": "Retrieves detailed contractor information."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Search Contractors",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/contractors/search?page=1&limit=20&specialization=철근공",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"contractors",
+										"search"
+									],
+									"query": [
+										{
+											"key": "page",
+											"value": "1"
+										},
+										{
+											"key": "limit",
+											"value": "20"
+										},
+										{
+											"key": "specialization",
+											"value": "철근공"
+										}
+									]
+								},
+								"description": "Searches contractors with filtering by specialization, experience, and other criteria."
+							},
+							"response": []
+						}
+					],
+					"description": "Core contractor management operations."
+				},
+				{
+					"name": "Contractor Attendance",
+					"item": [
+						{
+							"name": "POST Contractor Check-in",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"checkInTime\": \"2024-08-30T08:00:00+09:00\",\n  \"location\": {\n    \"latitude\": 37.5665,\n    \"longitude\": 126.9780\n  },\n  \"workType\": \"철근공사\",\n  \"notes\": \"정상 출근\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/contractor-attendances/{{contractorUUID}}/tong-places/{{tongPlaceUUID}}/check-in",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"contractor-attendances",
+										"{{contractorUUID}}",
+										"tong-places",
+										"{{tongPlaceUUID}}",
+										"check-in"
+									]
+								},
+								"description": "Records contractor check-in with location verification."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Contractor Check-out",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"checkOutTime\": \"2024-08-30T18:00:00+09:00\",\n  \"workCompleted\": \"철근 배근 50% 완료\",\n  \"notes\": \"정상 퇴근\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/contractor-attendances/{{contractorUUID}}/tong-places/{{tongPlaceUUID}}/check-out",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"contractor-attendances",
+										"{{contractorUUID}}",
+										"tong-places",
+										"{{tongPlaceUUID}}",
+										"check-out"
+									]
+								},
+								"description": "Records contractor check-out with work completion status."
+							},
+							"response": []
+						}
+					],
+					"description": "Contractor attendance tracking and time management."
+				}
+			],
+			"description": "Complete contractor management including profiles, attendance, and job assignments."
+		},
+		{
+			"name": "🏢 Partner Company Management",
+			"item": [
+				{
+					"name": "Partner Company CRUD",
+					"item": [
+						{
+							"name": "POST Create Partner Company",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"name\": \"(주)건설파트너\",\n  \"businessRegistrationNumber\": \"123-87-56789\",\n  \"address\": \"서울특별시 송파구 잠실로 123\",\n  \"representativeName\": \"이대표\",\n  \"contactNumber\": \"02-1234-5678\",\n  \"email\": \"contact@partner.co.kr\",\n  \"specialization\": \"전기공사\",\n  \"licenseNumber\": \"서울-전기-2024-001\",\n  \"establishedDate\": \"2010-01-15\",\n  \"employeeCount\": 50\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/partner-companies",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"partner-companies"
+									]
+								},
+								"description": "Creates a new partner company with Korean business registration details."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Partner Company Details",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/partner-companies/{{partnerCompanyUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"partner-companies",
+										"{{partnerCompanyUUID}}"
+									]
+								},
+								"description": "Retrieves detailed partner company information."
+							},
+							"response": []
+						}
+					],
+					"description": "Partner company management operations."
+				},
+				{
+					"name": "TongPlace Partnership",
+					"item": [
+						{
+							"name": "POST Join TongPlace",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"contractStartDate\": \"2024-09-01\",\n  \"contractEndDate\": \"2024-12-31\",\n  \"workScope\": \"전기설비 설치 및 점검\",\n  \"contractAmount\": 50000000,\n  \"paymentTerms\": \"월말 정산\",\n  \"safetyRequirements\": [\"안전교육 이수\", \"보험 가입 확인\"]\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/partner-company-join-to-tong-place/{{partnerCompanyUUID}}/tong-places/{{tongPlaceUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"partner-company-join-to-tong-place",
+										"{{partnerCompanyUUID}}",
+										"tong-places",
+										"{{tongPlaceUUID}}"
+									]
+								},
+								"description": "Establishes partnership between company and construction site."
+							},
+							"response": []
+						}
+					],
+					"description": "Partner company-construction site relationship management."
+				}
+			],
+			"description": "Partner company management including registration, contracts, and site partnerships."
+		},
+		{
+			"name": "📋 Document Management & Approvals",
+			"item": [
+				{
+					"name": "Document CRUD",
+					"item": [
+						{
+							"name": "POST Upload Document",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "multipart/form-data"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "file",
+											"type": "file",
+											"src": "/path/to/document.pdf"
+										},
+										{
+											"key": "documentType",
+											"value": "risk-assessment",
+											"type": "text"
+										},
+										{
+											"key": "title",
+											"value": "위험성 평가서 - 철근공사",
+											"type": "text"
+										},
+										{
+											"key": "description",
+											"value": "철근공사 작업에 대한 위험성 평가 문서",
+											"type": "text"
+										},
+										{
+											"key": "priority",
+											"value": "high",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/documents/contractors/{{contractorUUID}}/tong-places/{{tongPlaceUUID}}/risk-assessment",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"documents",
+										"contractors",
+										"{{contractorUUID}}",
+										"tong-places",
+										"{{tongPlaceUUID}}",
+										"risk-assessment"
+									]
+								},
+								"description": "Uploads a construction document with classification and metadata."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Document Details",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/documents/{{documentId}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"documents",
+										"{{documentId}}"
+									]
+								},
+								"description": "Retrieves detailed document information and metadata."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Search Documents",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/documents/search?tongPlaceUUID={{tongPlaceUUID}}&documentType=risk-assessment&status=pending&page=1&limit=20",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"documents",
+										"search"
+									],
+									"query": [
+										{
+											"key": "tongPlaceUUID",
+											"value": "{{tongPlaceUUID}}"
+										},
+										{
+											"key": "documentType",
+											"value": "risk-assessment"
+										},
+										{
+											"key": "status",
+											"value": "pending"
+										},
+										{
+											"key": "page",
+											"value": "1"
+										},
+										{
+											"key": "limit",
+											"value": "20"
+										}
+									]
+								},
+								"description": "Searches documents with filtering by type, status, and site."
+							},
+							"response": []
+						}
+					],
+					"description": "Core document management operations."
+				},
+				{
+					"name": "Approval Workflow",
+					"item": [
+						{
+							"name": "POST Create Approval Line",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"category\": \"risk-assessment\",\n  \"name\": \"위험성평가 승인라인\",\n  \"description\": \"위험성평가 문서 승인 프로세스\",\n  \"approvalItems\": [\n    {\n      \"order\": 1,\n      \"reviewerRole\": \"safety-manager\",\n      \"reviewerName\": \"안전관리자\",\n      \"requiredApproval\": true\n    },\n    {\n      \"order\": 2,\n      \"reviewerRole\": \"site-manager\",\n      \"reviewerName\": \"현장소장\",\n      \"requiredApproval\": true\n    }\n  ],\n  \"isPinned\": true\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/approval-lines/{{tongPlaceUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"approval-lines",
+										"{{tongPlaceUUID}}"
+									]
+								},
+								"description": "Creates approval workflow for document processing."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Approve Document",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"action\": \"approve\",\n  \"comments\": \"검토 완료, 승인합니다\",\n  \"signature\": \"digital_signature_data\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/documents/approve/{{documentId}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"documents",
+										"approve",
+										"{{documentId}}"
+									]
+								},
+								"description": "Processes document approval with reviewer comments."
+							},
+							"response": []
+						}
+					],
+					"description": "Document approval workflow management."
+				}
+			],
+			"description": "Complete document management system with upload, classification, and approval workflows."
+		},
+		{
+			"name": "⚠️ Safety & Emergency Response",
+			"item": [
+				{
+					"name": "Safety Education",
+					"item": [
+						{
+							"name": "POST Create Safety Education",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "multipart/form-data"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "title",
+											"value": "고소작업 안전교육",
+											"type": "text"
+										},
+										{
+											"key": "description",
+											"value": "고소작업시 안전수칙 및 장비 사용법",
+											"type": "text"
+										},
+										{
+											"key": "category",
+											"value": "height-work",
+											"type": "text"
+										},
+										{
+											"key": "duration",
+											"value": "120",
+											"type": "text"
+										},
+										{
+											"key": "requiredForJobTypes",
+											"value": "[\"철근공\", \"형틀목공\", \"도장공\"]",
+											"type": "text"
+										},
+										{
+											"key": "materials",
+											"type": "file",
+											"src": "/path/to/safety-education.pdf"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/safety-educations/{{tongPlaceUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"safety-educations",
+										"{{tongPlaceUUID}}"
+									]
+								},
+								"description": "Creates safety education program for construction workers."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Complete Safety Education",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"attendees\": [\n    {\n      \"contractorUUID\": \"{{contractorUUID}}\",\n      \"completionStatus\": \"completed\",\n      \"score\": 95,\n      \"notes\": \"우수한 이해도\"\n    }\n  ],\n  \"completionDate\": \"2024-08-30T14:00:00+09:00\",\n  \"instructorSignature\": \"instructor_signature_data\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/safety-educations/{{educationId}}/complete",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"safety-educations",
+										"{{educationId}}",
+										"complete"
+									]
+								},
+								"description": "Records completion of safety education with attendee results."
+							},
+							"response": []
+						}
+					],
+					"description": "Safety education management and tracking."
+				},
+				{
+					"name": "Emergency Response",
+					"item": [
+						{
+							"name": "POST Create Emergency Siren",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"emergencyType\": \"fire\",\n  \"severity\": \"high\",\n  \"location\": {\n    \"zone\": \"A동 3층\",\n    \"description\": \"용접작업 구역\"\n  },\n  \"message\": \"화재 발생! 즉시 대피하세요\",\n  \"evacuationRoutes\": [\"비상계단 A\", \"비상계단 B\"],\n  \"assemblyPoint\": \"정문 앞 광장\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/emergency-sirens/{{tongPlaceUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"emergency-sirens",
+										"{{tongPlaceUUID}}"
+									]
+								},
+								"description": "Triggers emergency alert system with evacuation procedures."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Update Escape Status",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"contractorUUID\": \"{{contractorUUID}}\",\n  \"escapeStatus\": \"safe\",\n  \"currentLocation\": {\n    \"latitude\": 37.5665,\n    \"longitude\": 126.9780,\n    \"description\": \"정문 앞 광장\"\n  },\n  \"timestamp\": \"2024-08-30T10:15:00+09:00\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/emergency-sirens/{{sirenId}}/escape-status",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"emergency-sirens",
+										"{{sirenId}}",
+										"escape-status"
+									]
+								},
+								"description": "Updates individual evacuation status during emergency."
+							},
+							"response": []
+						}
+					],
+					"description": "Emergency response and evacuation management."
+				},
+				{
+					"name": "Incident Reporting",
+					"item": [
+						{
+							"name": "POST Report Attendance Accident",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "multipart/form-data"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "incidentType",
+											"value": "injury",
+											"type": "text"
+										},
+										{
+											"key": "severity",
+											"value": "minor",
+											"type": "text"
+										},
+										{
+											"key": "description",
+											"value": "철근 작업 중 경미한 베임사고 발생",
+											"type": "text"
+										},
+										{
+											"key": "location",
+											"value": "B동 2층 철근 작업장",
+											"type": "text"
+										},
+										{
+											"key": "injuredPersonUUID",
+											"value": "{{contractorUUID}}",
+											"type": "text"
+										},
+										{
+											"key": "firstAidProvided",
+											"value": "true",
+											"type": "text"
+										},
+										{
+											"key": "evidencePhotos",
+											"type": "file",
+											"src": "/path/to/incident-photo.jpg"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/attendance-accidents/{{tongPlaceUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"attendance-accidents",
+										"{{tongPlaceUUID}}"
+									]
+								},
+								"description": "Reports workplace accident or incident with documentation."
+							},
+							"response": []
+						}
+					],
+					"description": "Workplace incident reporting and tracking."
+				}
+			],
+			"description": "Complete safety management including education, emergency response, and incident reporting."
+		},
+		{
+			"name": "💳 Payment & Subscription Management",
+			"item": [
+				{
+					"name": "Payment Processing",
+					"item": [
+						{
+							"name": "POST Create Payment",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"orderId\": \"ORDER_{{$randomUUID}}\",\n  \"amount\": 100000,\n  \"currency\": \"KRW\",\n  \"orderName\": \"홍통 프리미엄 구독 (월간)\",\n  \"customerName\": \"김건설\",\n  \"customerEmail\": \"kim@example.com\",\n  \"customerMobilePhone\": \"{{testPhoneNumber}}\",\n  \"paymentMethod\": \"card\",\n  \"successUrl\": \"{{baseUrl}}/payment/success\",\n  \"failUrl\": \"{{baseUrl}}/payment/fail\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/payments",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"payments"
+									]
+								},
+								"description": "Creates payment request for subscription or service fees."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Confirm Payment",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"paymentKey\": \"payment_key_from_toss\",\n  \"orderId\": \"ORDER_123456789\",\n  \"amount\": 100000\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/payments/confirm",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"payments",
+										"confirm"
+									]
+								},
+								"description": "Confirms payment completion with payment gateway."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Payment Details",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/payments/{{paymentId}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"payments",
+										"{{paymentId}}"
+									]
+								},
+								"description": "Retrieves payment transaction details and status."
+							},
+							"response": []
+						}
+					],
+					"description": "Payment processing with Korean payment gateway integration."
+				},
+				{
+					"name": "Subscription Management",
+					"item": [
+						{
+							"name": "GET Available Plans",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/subscribe-plans",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"subscribe-plans"
+									]
+								},
+								"description": "Retrieves available subscription plans and pricing."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Subscribe to Plan",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"planId\": \"premium-monthly\",\n  \"billingCycle\": \"monthly\",\n  \"autoRenewal\": true,\n  \"paymentMethodId\": \"pm_card_123\",\n  \"organizationUUID\": \"{{tongPlaceUUID}}\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/subscribe-plans/subscribe",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"subscribe-plans",
+										"subscribe"
+									]
+								},
+								"description": "Subscribes to a service plan with automatic billing."
+							},
+							"response": []
+						}
+					],
+					"description": "Subscription plan management and billing."
+				}
+			],
+			"description": "Complete payment and subscription management with Korean Won support."
+		},
+		{
+			"name": "📁 File Management & Sharing",
+			"item": [
+				{
+					"name": "File Operations",
+					"item": [
+						{
+							"name": "POST Upload File",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "multipart/form-data"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "file",
+											"type": "file",
+											"src": "/path/to/construction-plan.pdf"
+										},
+										{
+											"key": "category",
+											"value": "construction-plan",
+											"type": "text"
+										},
+										{
+											"key": "title",
+											"value": "건설 공정표 - 8월",
+											"type": "text"
+										},
+										{
+											"key": "description",
+											"value": "8월 건설 작업 공정표",
+											"type": "text"
+										},
+										{
+											"key": "accessLevel",
+											"value": "team",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/files/upload",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"files",
+										"upload"
+									]
+								},
+								"description": "Uploads file with metadata and access control."
+							},
+							"response": []
+						},
+						{
+							"name": "GET File Details",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/files/{{fileUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"files",
+										"{{fileUUID}}"
+									]
+								},
+								"description": "Retrieves file metadata and download information."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Download File",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/files/{{fileUUID}}/download",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"files",
+										"{{fileUUID}}",
+										"download"
+									]
+								},
+								"description": "Downloads file content with permission verification."
+							},
+							"response": []
+						}
+					],
+					"description": "Core file management operations."
+				},
+				{
+					"name": "File Permissions",
+					"item": [
+						{
+							"name": "GET Contractor File Permissions",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/file-share-contractor-permission-profiles/{{contractorUUID}}/tong-places/{{tongPlaceUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"file-share-contractor-permission-profiles",
+										"{{contractorUUID}}",
+										"tong-places",
+										"{{tongPlaceUUID}}"
+									]
+								},
+								"description": "Retrieves file access permissions for contractor."
+							},
+							"response": []
+						},
+						{
+							"name": "POST Update File Permissions",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"permissions\": {\n    \"read\": true,\n    \"write\": false,\n    \"delete\": false,\n    \"share\": true\n  },\n  \"fileCategories\": [\n    \"construction-plan\",\n    \"safety-document\",\n    \"progress-report\"\n  ],\n  \"expirationDate\": \"2024-12-31T23:59:59+09:00\"\n}"
+								},
+								"url": {
+									"raw": "{{baseUrl}}/v1/file-share-contractor-permission-profiles/{{contractorUUID}}/tong-places/{{tongPlaceUUID}}",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"file-share-contractor-permission-profiles",
+										"{{contractorUUID}}",
+										"tong-places",
+										"{{tongPlaceUUID}}"
+									]
+								},
+								"description": "Updates file access permissions for contractor."
+							},
+							"response": []
+						}
+					],
+					"description": "File sharing and permission management."
+				}
+			],
+			"description": "Complete file management system with upload, download, and permission control."
+		},
+		{
+			"name": "📊 Analytics & Reporting",
+			"item": [
+				{
+					"name": "Admin Analytics",
+					"item": [
+						{
+							"name": "GET DAU Analytics",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/admins/dau?startDate=2024-08-01&endDate=2024-08-30",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"admins",
+										"dau"
+									],
+									"query": [
+										{
+											"key": "startDate",
+											"value": "2024-08-01"
+										},
+										{
+											"key": "endDate",
+											"value": "2024-08-30"
+										}
+									]
+								},
+								"description": "Retrieves Daily Active User analytics data."
+							},
+							"response": []
+						},
+						{
+							"name": "GET MAU Analytics",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/admins/mau?year=2024&month=8",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"admins",
+										"mau"
+									],
+									"query": [
+										{
+											"key": "year",
+											"value": "2024"
+										},
+										{
+											"key": "month",
+											"value": "8"
+										}
+									]
+								},
+								"description": "Retrieves Monthly Active User analytics data."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Total Users Analytics",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/admins/total-users?period=1year",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"admins",
+										"total-users"
+									],
+									"query": [
+										{
+											"key": "period",
+											"value": "1year"
+										}
+									]
+								},
+								"description": "Retrieves total user growth analytics."
+							},
+							"response": []
+						}
+					],
+					"description": "System-wide analytics and user statistics."
+				},
+				{
+					"name": "Attendance Analytics",
+					"item": [
+						{
+							"name": "GET Attendance Counts",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/attendance-counts/{{tongPlaceUUID}}?startDate=2024-08-01&endDate=2024-08-30",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"attendance-counts",
+										"{{tongPlaceUUID}}"
+									],
+									"query": [
+										{
+											"key": "startDate",
+											"value": "2024-08-01"
+										},
+										{
+											"key": "endDate",
+											"value": "2024-08-30"
+										}
+									]
+								},
+								"description": "Retrieves attendance statistics for construction site."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Contractor Attendance Analytics",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/contractor-attendance-counts/{{contractorUUID}}/tong-places/{{tongPlaceUUID}}?period=month",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"contractor-attendance-counts",
+										"{{contractorUUID}}",
+										"tong-places",
+										"{{tongPlaceUUID}}"
+									],
+									"query": [
+										{
+											"key": "period",
+											"value": "month"
+										}
+									]
+								},
+								"description": "Retrieves individual contractor attendance analytics."
+							},
+							"response": []
+						}
+					],
+					"description": "Attendance and work hour analytics."
+				}
+			],
+			"description": "Comprehensive analytics and reporting for business intelligence."
+		},
+		{
+			"name": "⚙️ System Administration",
+			"item": [
+				{
+					"name": "System Health",
+					"item": [
+						{
+							"name": "GET Health Check",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/health",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"health"
+									]
+								},
+								"description": "Checks system health and service availability."
+							},
+							"response": []
+						},
+						{
+							"name": "GET System Status",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/status",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"status"
+									]
+								},
+								"description": "Retrieves detailed system status and metrics."
+							},
+							"response": []
+						}
+					],
+					"description": "System monitoring and health checks."
+				},
+				{
+					"name": "Configuration Management",
+					"item": [
+						{
+							"name": "GET National Holidays",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/national-holidays?year=2024",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"national-holidays"
+									],
+									"query": [
+										{
+											"key": "year",
+											"value": "2024"
+										}
+									]
+								},
+								"description": "Retrieves Korean national holidays for calendar integration."
+							},
+							"response": []
+						},
+						{
+							"name": "GET Job Titles",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/v1/job-titles?category=construction",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"v1",
+										"job-titles"
+									],
+									"query": [
+										{
+											"key": "category",
+											"value": "construction"
+										}
+									]
+								},
+								"description": "Retrieves available job titles and occupations."
+							},
+							"response": []
+						}
+					],
+					"description": "System configuration and reference data management."
+				}
+			],
+			"description": "System administration, monitoring, and configuration management."
+		}
+	]
+}

@@ -1,0 +1,2247 @@
+{
+  "summary": {
+    "extractedCount": 102,
+    "documentedCount": 188,
+    "missingCount": 102,
+    "documentedMatchedCount": 0
+  },
+  "missing": [
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/admins",
+      "route": "contractors/:contractorUUID/business-register-number-image",
+      "fullPath": "/v1/adminscontractors/:contractorUUID/business-register-number-image",
+      "methodName": "replaceContractorBusinessRegisterNumberImg",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+      "line": 617
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/admins",
+      "route": "construction-types/add/:type/not-default/:uuid",
+      "fullPath": "/v1/adminsconstruction-types/add/:type/not-default/:uuid",
+      "methodName": "insertConstructionTypesFromExcel",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+      "line": 716
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/announcements",
+      "route": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+      "fullPath": "/v1/announcements/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+      "methodName": "create",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+      "line": 324
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/approval-lines",
+      "route": "/:tongPlaceUUID",
+      "fullPath": "/v1/approval-lines/:tongPlaceUUID",
+      "methodName": "createApprovalLine",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+      "line": 260
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/approval-lines",
+      "route": "/update-pin-state",
+      "fullPath": "/v1/approval-lines/update-pin-state",
+      "methodName": "updatePinStateApprovalLine",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+      "line": 606
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/attendance-accidents",
+      "route": "update-measure/:resource/:resourceUUID",
+      "fullPath": "/v1/attendance-accidentsupdate-measure/:resource/:resourceUUID",
+      "methodName": "updateAttendanceAccident",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+      "line": 304
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/attendance-accidents",
+      "route": "/modify/:resource/:resourceUUID",
+      "fullPath": "/v1/attendance-accidents/modify/:resource/:resourceUUID",
+      "methodName": "modifyAttendanceAccident",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+      "line": 486
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/auth-temporary-authorization-code",
+      "route": "/request-code/:purpose",
+      "fullPath": "/v1/auth-temporary-authorization-code/request-code/:purpose",
+      "methodName": "create",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/auth-temporary-authorization-code/auth-temporary-authorization-code.controller.ts",
+      "line": 131
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/auth-temporary-authorization-code",
+      "route": "/certificate/:purpose",
+      "fullPath": "/v1/auth-temporary-authorization-code/certificate/:purpose",
+      "methodName": "certificate",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/auth-temporary-authorization-code/auth-temporary-authorization-code.controller.ts",
+      "line": 216
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/consent-links",
+      "route": ":id",
+      "fullPath": "/v1/consent-links:id",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/consent-links/consent-links.controller.ts",
+      "line": 39
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/contractor-attendances",
+      "route": "/approve-attendance/:purpose",
+      "fullPath": "/v1/contractor-attendances/approve-attendance/:purpose",
+      "methodName": "approveContractorAttendance",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendances/contractor-attendances.controller.ts",
+      "line": 354
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/contractor-attendances",
+      "route": "/approve-attendance/users/:userUUID/:purpose",
+      "fullPath": "/v1/contractor-attendances/approve-attendance/users/:userUUID/:purpose",
+      "methodName": "approveOneContractorAttendance",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendances/contractor-attendances.controller.ts",
+      "line": 633
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/contractor-permissions",
+      "route": "/manage/:contractorUUID",
+      "fullPath": "/v1/contractor-permissions/manage/:contractorUUID",
+      "methodName": "manageContractorPermission",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-permissions/contractor-permissions.controller.ts",
+      "line": 181
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/contractors",
+      "route": "/logo-img/:contractorUUID",
+      "fullPath": "/v1/contractors/logo-img/:contractorUUID",
+      "methodName": "uploadLogoImageToContractor",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+      "line": 347
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/contractors",
+      "route": "/business-register-number-img/:contractorUUID",
+      "fullPath": "/v1/contractors/business-register-number-img/:contractorUUID",
+      "methodName": "requestChangeBusinessRegisterNumberImageToContractor",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+      "line": 535
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/contractors",
+      "route": "/update-infos",
+      "fullPath": "/v1/contractors/update-infos",
+      "methodName": "updateContractor",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+      "line": 636
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/contractors",
+      "route": "/tong-places/allow-states",
+      "fullPath": "/v1/contractors/tong-places/allow-states",
+      "methodName": "changeExistingContractorTongPlaceAllowState",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+      "line": 807
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/create-tong-places-transactions",
+      "route": "/back-office/tong-places/allow-states",
+      "fullPath": "/v1/create-tong-places-transactions/back-office/tong-places/allow-states",
+      "methodName": "changeBackOfficeTongPlaceAllowState",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/create-tong-places-transaction/create-tong-places-transaction.controller.ts",
+      "line": 251
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/create-tong-places-transactions",
+      "route": "/contractor/tong-places/allow-states",
+      "fullPath": "/v1/create-tong-places-transactions/contractor/tong-places/allow-states",
+      "methodName": "changeExistingContractorTongPlaceAllowState",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/create-tong-places-transaction/create-tong-places-transaction.controller.ts",
+      "line": 710
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+      "fullPath": "/v1/emergency-sirens/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+      "methodName": "createEmergencySiren",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 220
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "/sirens/:emergencySirenId/escape-targets/locations",
+      "fullPath": "/v1/emergency-sirens/sirens/:emergencySirenId/escape-targets/locations",
+      "methodName": "addLocationsToEscapeTargetUser",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1258
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "/sirens/:emergencySirenId/escape-targets/escape-state",
+      "fullPath": "/v1/emergency-sirens/sirens/:emergencySirenId/escape-targets/escape-state",
+      "methodName": "updateEscapeStateToEscapeTargetUser",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1297
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "settings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+      "fullPath": "/v1/emergency-sirenssettings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+      "methodName": "createSettingByContractorRole",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1489
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "settings/tong-places/:tongPlaceUUID",
+      "fullPath": "/v1/emergency-sirenssettings/tong-places/:tongPlaceUUID",
+      "methodName": "createSettingByTongPlaceRole",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1599
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "settings/:tongPlaceUUID",
+      "fullPath": "/v1/emergency-sirenssettings/:tongPlaceUUID",
+      "methodName": "updateSettings",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1863
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/employee-feedback",
+      "route": "/tong-places/:tongPlaceUUID/feed-back",
+      "fullPath": "/v1/employee-feedback/tong-places/:tongPlaceUUID/feed-back",
+      "methodName": "create",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+      "line": 213
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/files",
+      "route": "/:fileUUID",
+      "fullPath": "/v1/files/:fileUUID",
+      "methodName": "updateFile",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/files/files.controller.ts",
+      "line": 129
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/job-titles",
+      "route": "/:creator",
+      "fullPath": "/v1/job-titles/:creator",
+      "methodName": "createJobTitle",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/job-titles/job-titles.controller.ts",
+      "line": 128
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/national-holli-days",
+      "route": "/meta-data",
+      "fullPath": "/v1/national-holli-days/meta-data",
+      "methodName": "upsertMetaData",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/national-holidays/national-holidays.controller.ts",
+      "line": 163
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/partner-companies",
+      "route": "/",
+      "fullPath": "/v1/partner-companies/",
+      "methodName": "createPartnerCompany",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-companies/partner-companies.controller.ts",
+      "line": 215
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/partner-companies",
+      "route": "/partnerCompany/:partnerCompanyUUID/name",
+      "fullPath": "/v1/partner-companies/partnerCompany/:partnerCompanyUUID/name",
+      "methodName": "updatePartnerCompanyName",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-companies/partner-companies.controller.ts",
+      "line": 479
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/partner-companies",
+      "route": "/update-infos",
+      "fullPath": "/v1/partner-companies/update-infos",
+      "methodName": "updatePartnerCompany",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-companies/partner-companies.controller.ts",
+      "line": 562
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/partner-company-attendances",
+      "route": "/approve-attendance/:purpose",
+      "fullPath": "/v1/partner-company-attendances/approve-attendance/:purpose",
+      "methodName": "approvePartnerCompanyAttendance",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendances/partner-company-attendances.controller.ts",
+      "line": 377
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/partner-company-attendances",
+      "route": "/approve-attendance/users/:userUUID/:purpose",
+      "fullPath": "/v1/partner-company-attendances/approve-attendance/users/:userUUID/:purpose",
+      "methodName": "approveOnePartnerCompanyAttendance",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendances/partner-company-attendances.controller.ts",
+      "line": 667
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/partner-company-attendances",
+      "route": "/change-role/:role",
+      "fullPath": "/v1/partner-company-attendances/change-role/:role",
+      "methodName": "changePartnerCompanyRole",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendances/partner-company-attendances.controller.ts",
+      "line": 1194
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/partner-company-permissions",
+      "route": "/manage/:partnerCompanyUUID",
+      "fullPath": "/v1/partner-company-permissions/manage/:partnerCompanyUUID",
+      "methodName": "managePartnerCompanyPermission",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-permissions/partner-company-permissions.controller.ts",
+      "line": 197
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "confirm",
+      "fullPath": "/v1/paymentsconfirm",
+      "methodName": "requestTestBillingKey",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 36
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/orderId",
+      "fullPath": "/v1/paymentstest/orderId",
+      "methodName": "requestTestBillingKey",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 40
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/card-docs",
+      "fullPath": "/v1/paymentstest/card-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 90
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/payment-docs",
+      "fullPath": "/v1/paymentstest/payment-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 94
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/promotion-card-docs",
+      "fullPath": "/v1/paymentstest/promotion-card-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 98
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/billing-docs",
+      "fullPath": "/v1/paymentstest/billing-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 104
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/cash-receipt-docs",
+      "fullPath": "/v1/paymentstest/cash-receipt-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 108
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/settlement-docs",
+      "fullPath": "/v1/paymentstest/settlement-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 114
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/transaction-docs",
+      "fullPath": "/v1/paymentstest/transaction-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 118
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/payments",
+      "route": ":id",
+      "fullPath": "/v1/payments:id",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 130
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/profiles",
+      "route": "/",
+      "fullPath": "/v1/profiles/",
+      "methodName": "updateProfile",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/profiles/profiles.controller.ts",
+      "line": 176
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/profiles",
+      "route": "/basic-safety-and-health-training-certificate",
+      "fullPath": "/v1/profiles/basic-safety-and-health-training-certificate",
+      "methodName": "uploadBasicSafetyAndHealthTrainingCertificate",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/profiles/profiles.controller.ts",
+      "line": 452
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/profiles",
+      "route": "/file-share-other-file-into-tong-place",
+      "fullPath": "/v1/profiles/file-share-other-file-into-tong-place",
+      "methodName": "fileShareOtherFileIntoTongPlace",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/profiles/profiles.controller.ts",
+      "line": 773
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "",
+      "route": ":id",
+      "fullPath": ":id",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/quota-templates/quota-templates.controller.ts",
+      "line": 33
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/admins/referral-codes",
+      "route": "/discard/:referralCodeUUID",
+      "fullPath": "/v1/admins/referral-codes/discard/:referralCodeUUID",
+      "methodName": "discardReferralCode",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/referral-codes/admins-referral-codes.controller.ts",
+      "line": 329
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/admins/referral-codes",
+      "route": "/activate/:referralCodeUUID",
+      "fullPath": "/v1/admins/referral-codes/activate/:referralCodeUUID",
+      "methodName": "activateReferralCode",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/referral-codes/admins-referral-codes.controller.ts",
+      "line": 386
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/teams",
+      "route": "/contractor-team",
+      "fullPath": "/v1/teams/contractor-team",
+      "methodName": "createContractorTeam",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+      "line": 176
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/teams",
+      "route": "/partner-company-team",
+      "fullPath": "/v1/teams/partner-company-team",
+      "methodName": "createPartnerCompanyTeam",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+      "line": 284
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/teams",
+      "route": "/tong-place-team",
+      "fullPath": "/v1/teams/tong-place-team",
+      "methodName": "createTongPlaceTeam",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+      "line": 399
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/teams",
+      "route": "/contractor-team",
+      "fullPath": "/v1/teams/contractor-team",
+      "methodName": "updateContractorTeamInfo",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+      "line": 678
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/teams",
+      "route": "/partner-company-team",
+      "fullPath": "/v1/teams/partner-company-team",
+      "methodName": "updatePartnerCompanyTeamInfo",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+      "line": 752
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/teams",
+      "route": "/tong-place-team",
+      "fullPath": "/v1/teams/tong-place-team",
+      "methodName": "updateTongPlaceTeamInfo",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+      "line": 826
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/approve",
+      "route": "back-office/tong-places",
+      "fullPath": "/v1/approveback-office/tong-places",
+      "methodName": "signApproveDataByAdmin",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+      "line": 101
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/approve",
+      "route": "sales-managers/tong-places",
+      "fullPath": "/v1/approvesales-managers/tong-places",
+      "methodName": "signApproveDataBySalesManager",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+      "line": 156
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/",
+      "fullPath": "/v1/tong-place-attendances/",
+      "methodName": "createTongPlaceAttendance",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 408
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/with-latest-attendance-history",
+      "fullPath": "/v1/tong-place-attendances/with-latest-attendance-history",
+      "methodName": "createTongPlaceAttendanceWithLatestAttendance",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 985
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/qr-attendance",
+      "fullPath": "/v1/tong-place-attendances/qr-attendance",
+      "methodName": "createTongPlaceAttendanceWithQR",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 1552
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/leave-work",
+      "fullPath": "/v1/tong-place-attendances/leave-work",
+      "methodName": "updateLeaveWorkTime",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 2438
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/approve-attendance/:purpose",
+      "fullPath": "/v1/tong-place-attendances/approve-attendance/:purpose",
+      "methodName": "approveTongPlaceAttendance",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 2730
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/affiliation-change-attendance/:beforeTongPlaceUUID",
+      "fullPath": "/v1/tong-place-attendances/affiliation-change-attendance/:beforeTongPlaceUUID",
+      "methodName": "createModifyTongPlaceAttendance",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 3614
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-place-permission-profiles",
+      "route": "/:tongPlacePermissionProfileUUID",
+      "fullPath": "/v1/tong-place-permission-profiles/:tongPlacePermissionProfileUUID",
+      "methodName": "updateTongPlacePermissionProfile",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permission-profiles/tong-place-permission-profiles.controller.ts",
+      "line": 655
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-place-permission-profiles",
+      "route": "/tong-place-file/:tongPlacePermissionProfileUUID",
+      "fullPath": "/v1/tong-place-permission-profiles/tong-place-file/:tongPlacePermissionProfileUUID",
+      "methodName": "uploadTongPlacePermissionProfileFile",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permission-profiles/tong-place-permission-profiles.controller.ts",
+      "line": 948
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-place-permissions",
+      "route": "/manage/:tongPlaceUUID",
+      "fullPath": "/v1/tong-place-permissions/manage/:tongPlaceUUID",
+      "methodName": "manageTongPlacePermission",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permissions/tong-place-permissions.controller.ts",
+      "line": 178
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-places",
+      "route": "/",
+      "fullPath": "/v1/tong-places/",
+      "methodName": "createTongPlace",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+      "line": 356
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-places",
+      "route": "/create-tong-place-transaction",
+      "fullPath": "/v1/tong-places/create-tong-place-transaction",
+      "methodName": "createTongPlacesTransaction",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+      "line": 880
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-places",
+      "route": "/back-office/admins/tong-places/allow-states",
+      "fullPath": "/v1/tong-places/back-office/admins/tong-places/allow-states",
+      "methodName": "changeTongPlaceAllowState",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+      "line": 1401
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-places",
+      "route": "/back-office/admins/tong-places/operation-states",
+      "fullPath": "/v1/tong-places/back-office/admins/tong-places/operation-states",
+      "methodName": "changeTongPlaceOperationState",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+      "line": 1608
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-places",
+      "route": "/business-number-duplicate-check",
+      "fullPath": "/v1/tong-places/business-number-duplicate-check",
+      "methodName": "businessNumberDuplicateCheck",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+      "line": 1688
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-places",
+      "route": "/tong-place-number-duplicate-check",
+      "fullPath": "/v1/tong-places/tong-place-number-duplicate-check",
+      "methodName": "tongPlaceNumberDuplicateCheck",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+      "line": 1720
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-places",
+      "route": "/manage/:tongPlaceUUID/info",
+      "fullPath": "/v1/tong-places/manage/:tongPlaceUUID/info",
+      "methodName": "modifyDefaultTongPlaceInformation",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+      "line": 2259
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/create-temporary-access-token",
+      "fullPath": "/v1/users/create-temporary-access-token",
+      "methodName": "createTemporaryAccessToken",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 304
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/back-office/admins/create-account",
+      "fullPath": "/v1/users/back-office/admins/create-account",
+      "methodName": "createRemoAdminAccount",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 316
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/back-office/admins/sales-managers/create-account",
+      "fullPath": "/v1/users/back-office/admins/sales-managers/create-account",
+      "methodName": "createRemoSalesManagerAccount",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 405
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/back-office/admins/sign-in",
+      "fullPath": "/v1/users/back-office/admins/sign-in",
+      "methodName": "signInRemoAdminAccount",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 511
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/back-office/sales-managers/sign-in",
+      "fullPath": "/v1/users/back-office/sales-managers/sign-in",
+      "methodName": "signInRemoSalesManagerAccount",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 554
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/users",
+      "route": "/back-office/admins/:salesManagerUUID/sales-managers/profiles",
+      "fullPath": "/v1/users/back-office/admins/:salesManagerUUID/sales-managers/profiles",
+      "methodName": "updateSalesManagerProfileByAdmin",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 689
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/users",
+      "route": "/back-office/sales-managers/profiles",
+      "fullPath": "/v1/users/back-office/sales-managers/profiles",
+      "methodName": "updateSalesManagerProfileByRequesterUUID",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 837
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/users",
+      "route": "/back-office/sales-managers/password",
+      "fullPath": "/v1/users/back-office/sales-managers/password",
+      "methodName": "updateSalesManagerPasswordByRequesterUUID",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 903
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/back-office/sales-managers/reset-password/email",
+      "fullPath": "/v1/users/back-office/sales-managers/reset-password/email",
+      "methodName": "sendSalesManagerEmailOwnerShipCheckEmail",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 967
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/users",
+      "route": "/back-office/admins/users/permissions",
+      "fullPath": "/v1/users/back-office/admins/users/permissions",
+      "methodName": "updateUserPermissionAndPermissionProfilesByAdmin",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 1352
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/create-account",
+      "fullPath": "/v1/users/create-account",
+      "methodName": "createAccount",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 1444
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/users",
+      "route": "/set-password",
+      "fullPath": "/v1/users/set-password",
+      "methodName": "setPassword",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 1510
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/profile-initialize",
+      "fullPath": "/v1/users/profile-initialize",
+      "methodName": "profileInitialize",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 1559
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/users",
+      "route": "/terms-of-service-agreement",
+      "fullPath": "/v1/users/terms-of-service-agreement",
+      "methodName": "termsOfServiceAgreement",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 1617
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/users",
+      "route": "/signature-initialize",
+      "fullPath": "/v1/users/signature-initialize",
+      "methodName": "signatureInitialize",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 1666
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/sign-up/web",
+      "fullPath": "/v1/users/sign-up/web",
+      "methodName": "signUpUser",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 1791
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/sign-in-default",
+      "fullPath": "/v1/users/sign-in-default",
+      "methodName": "signInUser",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 1897
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/sign-in",
+      "fullPath": "/v1/users/sign-in",
+      "methodName": "signInUserWithPermission",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 1946
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/users",
+      "route": "/reset-password",
+      "fullPath": "/v1/users/reset-password",
+      "methodName": "resetPassword",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 2084
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/users",
+      "route": "/recover",
+      "fullPath": "/v1/users/recover",
+      "methodName": "recoverUser",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 2235
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/refresh-access-token",
+      "fullPath": "/v1/users/refresh-access-token",
+      "methodName": "refreshAccessToken",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 2277
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/create-short-url",
+      "fullPath": "/v1/users/create-short-url",
+      "methodName": "createShortLink",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 2334
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/create-short-url-group",
+      "fullPath": "/v1/users/create-short-url-group",
+      "methodName": "createShortLinkGroup",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 2454
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/create-user-with-short-url",
+      "fullPath": "/v1/users/create-user-with-short-url",
+      "methodName": "createUserWithShortURL",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 2593
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/users",
+      "route": "/update-device-token",
+      "fullPath": "/v1/users/update-device-token",
+      "methodName": "updateDeviceToken",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 2807
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/sign-out/:connectPlatform",
+      "fullPath": "/v1/users/sign-out/:connectPlatform",
+      "methodName": "signOut",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 2859
+    }
+  ],
+  "documented": [],
+  "documentedEndpoints": [
+    {
+      "method": "PATCH",
+      "endpoint": "admins-contractors-contractorUUID-business-register-number-image",
+      "filename": "PATCH-admins-contractors-contractorUUID-business-register-number-image.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/administrative-operations/PATCH-admins-contractors-contractorUUID-business-register-number-image.md",
+      "category": "administrative-operations"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "consortiums-consortiumUUID",
+      "filename": "PATCH-consortiums-consortiumUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/administrative-operations/PATCH-consortiums-consortiumUUID.md",
+      "category": "administrative-operations"
+    },
+    {
+      "method": "POST",
+      "endpoint": "admins-construction-types-add-type-not-default-uuid",
+      "filename": "POST-admins-construction-types-add-type-not-default-uuid.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/administrative-operations/POST-admins-construction-types-add-type-not-default-uuid.md",
+      "category": "administrative-operations"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "tong-places-back-office-admins-operation-states",
+      "filename": "PATCH-tong-places-back-office-admins-operation-states.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/administrative-system/PATCH-tong-places-back-office-admins-operation-states.md",
+      "category": "administrative-system"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "approval-lines-update-pin-state",
+      "filename": "PATCH-approval-lines-update-pin-state.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/approval-workflow/PATCH-approval-lines-update-pin-state.md",
+      "category": "approval-workflow"
+    },
+    {
+      "method": "POST",
+      "endpoint": "approval-lines-tongPlaceUUID-create",
+      "filename": "POST-approval-lines-tongPlaceUUID-create.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/approval-workflow/POST-approval-lines-tongPlaceUUID-create.md",
+      "category": "approval-workflow"
+    },
+    {
+      "method": "POST",
+      "endpoint": "approval-lines-tongPlaceUUID",
+      "filename": "POST-approval-lines-tongPlaceUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/approval-workflow/POST-approval-lines-tongPlaceUUID.md",
+      "category": "approval-workflow"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "attendance-accidents-modify-resource-resourceUUID",
+      "filename": "PATCH-attendance-accidents-modify-resource-resourceUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-accidents/PATCH-attendance-accidents-modify-resource-resourceUUID.md",
+      "category": "attendance-accidents"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "contractor-attendances-approve-attendance-purpose",
+      "filename": "PATCH-contractor-attendances-approve-attendance-purpose.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/PATCH-contractor-attendances-approve-attendance-purpose.md",
+      "category": "attendance-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "partner-company-attendances-approve-attendance-purpose",
+      "filename": "PATCH-partner-company-attendances-approve-attendance-purpose.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/PATCH-partner-company-attendances-approve-attendance-purpose.md",
+      "category": "attendance-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "partner-company-attendances-change-role-role",
+      "filename": "PATCH-partner-company-attendances-change-role-role.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/PATCH-partner-company-attendances-change-role-role.md",
+      "category": "attendance-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "tong-place-attendances-approve-attendance",
+      "filename": "PATCH-tong-place-attendances-approve-attendance.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/PATCH-tong-place-attendances-approve-attendance.md",
+      "category": "attendance-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "tong-place-attendances-leave-work",
+      "filename": "PATCH-tong-place-attendances-leave-work.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/PATCH-tong-place-attendances-leave-work.md",
+      "category": "attendance-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-place-attendances-core-attendance-creation",
+      "filename": "POST-tong-place-attendances-core-attendance-creation.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/POST-tong-place-attendances-core-attendance-creation.md",
+      "category": "attendance-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-place-attendances-qr-attendance",
+      "filename": "POST-tong-place-attendances-qr-attendance.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/POST-tong-place-attendances-qr-attendance.md",
+      "category": "attendance-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-place-attendances",
+      "filename": "POST-tong-place-attendances.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/POST-tong-place-attendances.md",
+      "category": "attendance-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "auth-temporary-authorization-code-certificate-purpose",
+      "filename": "PATCH-auth-temporary-authorization-code-certificate-purpose.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/authentication/PATCH-auth-temporary-authorization-code-certificate-purpose.md",
+      "category": "authentication"
+    },
+    {
+      "method": "POST",
+      "endpoint": "auth-temporary-authorization-code-request-code-purpose",
+      "filename": "POST-auth-temporary-authorization-code-request-code-purpose.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/authentication/POST-auth-temporary-authorization-code-request-code-purpose.md",
+      "category": "authentication"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "auth-temporary-authorization-code-certificate-purpose",
+      "filename": "PATCH-auth-temporary-authorization-code-certificate-purpose.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/authentication-core/PATCH-auth-temporary-authorization-code-certificate-purpose.md",
+      "category": "authentication-core"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "files-fileUUID",
+      "filename": "PATCH-files-fileUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/authentication-core/PATCH-files-fileUUID.md",
+      "category": "authentication-core"
+    },
+    {
+      "method": "POST",
+      "endpoint": "auth-temporary-authorization-code-request-code-purpose",
+      "filename": "POST-auth-temporary-authorization-code-request-code-purpose.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/authentication-core/POST-auth-temporary-authorization-code-request-code-purpose.md",
+      "category": "authentication-core"
+    },
+    {
+      "method": "POST",
+      "endpoint": "temporary-auth-code",
+      "filename": "POST-temporary-auth-code.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/authentication-core/POST-temporary-auth-code.md",
+      "category": "authentication-core"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "admins-contractors-contractorUUID-business-register-number-image",
+      "filename": "PATCH-admins-contractors-contractorUUID-business-register-number-image.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/business-operations-admin/PATCH-admins-contractors-contractorUUID-business-register-number-image.md",
+      "category": "business-operations-admin"
+    },
+    {
+      "method": "POST",
+      "endpoint": "admins-construction-types-add-type-not-default-uuid",
+      "filename": "POST-admins-construction-types-add-type-not-default-uuid.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/business-operations-admin/POST-admins-construction-types-add-type-not-default-uuid.md",
+      "category": "business-operations-admin"
+    },
+    {
+      "method": "POST",
+      "endpoint": "approve-back-office-tong-places",
+      "filename": "POST-approve-back-office-tong-places.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/business-operations-admin/POST-approve-back-office-tong-places.md",
+      "category": "business-operations-admin"
+    },
+    {
+      "method": "POST",
+      "endpoint": "approve-sales-managers-tong-places",
+      "filename": "POST-approve-sales-managers-tong-places.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/business-operations-admin/POST-approve-sales-managers-tong-places.md",
+      "category": "business-operations-admin"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-place-approve-back-office-tong-places",
+      "filename": "POST-tong-place-approve-back-office-tong-places.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/business-operations-admin/POST-tong-place-approve-back-office-tong-places.md",
+      "category": "business-operations-admin"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-place-approve-sales-managers-tong-places",
+      "filename": "POST-tong-place-approve-sales-managers-tong-places.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/business-operations-admin/POST-tong-place-approve-sales-managers-tong-places.md",
+      "category": "business-operations-admin"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "back-office-approve-tong-places-allow-states",
+      "filename": "PATCH-back-office-approve-tong-places-allow-states.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/business-workflow/PATCH-back-office-approve-tong-places-allow-states.md",
+      "category": "business-workflow"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "contractor-approve-tong-places-allow-states",
+      "filename": "PATCH-contractor-approve-tong-places-allow-states.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/business-workflow/PATCH-contractor-approve-tong-places-allow-states.md",
+      "category": "business-workflow"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "create-tong-places-transaction-back-office-tong-places-allow-states",
+      "filename": "PATCH-create-tong-places-transaction-back-office-tong-places-allow-states.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/business-workflow/PATCH-create-tong-places-transaction-back-office-tong-places-allow-states.md",
+      "category": "business-workflow"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "create-tong-places-transaction-contractor-tong-places-allow-states",
+      "filename": "PATCH-create-tong-places-transaction-contractor-tong-places-allow-states.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/business-workflow/PATCH-create-tong-places-transaction-contractor-tong-places-allow-states.md",
+      "category": "business-workflow"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "national-holli-days-meta-data",
+      "filename": "PATCH-national-holli-days-meta-data.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/calendar-holiday/PATCH-national-holli-days-meta-data.md",
+      "category": "calendar-holiday"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "contractors-contractorUUID-tong-places-tongPlaceUUID-announcements-announcementId",
+      "filename": "PATCH-contractors-contractorUUID-tong-places-tongPlaceUUID-announcements-announcementId.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/communication/announcements/PATCH-contractors-contractorUUID-tong-places-tongPlaceUUID-announcements-announcementId.md",
+      "category": "announcements"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractors-contractorUUID-partner-companies-partnerCompanyUUID-tong-places-tongPlaceUUID",
+      "filename": "POST-contractors-contractorUUID-partner-companies-partnerCompanyUUID-tong-places-tongPlaceUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/communication/announcements/POST-contractors-contractorUUID-partner-companies-partnerCompanyUUID-tong-places-tongPlaceUUID.md",
+      "category": "announcements"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractors-contractorUUID-tong-places-tongPlaceUUID",
+      "filename": "POST-contractors-contractorUUID-tong-places-tongPlaceUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/communication/announcements/POST-contractors-contractorUUID-tong-places-tongPlaceUUID.md",
+      "category": "announcements"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "contractor-attendances-approve-attendance-users-userUUID-purpose",
+      "filename": "PATCH-contractor-attendances-approve-attendance-users-userUUID-purpose.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/contractor-attendance-management/PATCH-contractor-attendances-approve-attendance-users-userUUID-purpose.md",
+      "category": "contractor-attendance-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "contractors-update-infos",
+      "filename": "PATCH-contractors-update-infos.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/contractor-management/PATCH-contractors-update-infos.md",
+      "category": "contractor-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractors-logo-img-contractorUUID",
+      "filename": "POST-contractors-logo-img-contractorUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/contractor-management/POST-contractors-logo-img-contractorUUID.md",
+      "category": "contractor-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "consent-links-id-update",
+      "filename": "PATCH-consent-links-id-update.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/data-privacy-compliance/PATCH-consent-links-id-update.md",
+      "category": "data-privacy-compliance"
+    },
+    {
+      "method": "POST",
+      "endpoint": "consent-links-create",
+      "filename": "POST-consent-links-create.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/data-privacy-compliance/POST-consent-links-create.md",
+      "category": "data-privacy-compliance"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "documents-contractors-contractorUUID-risk-assessments-documentId-approval-state",
+      "filename": "PATCH-documents-contractors-contractorUUID-risk-assessments-documentId-approval-state.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/PATCH-documents-contractors-contractorUUID-risk-assessments-documentId-approval-state.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "documents-contractors-contractorUUID-risk-assessments-documentId-construction-types",
+      "filename": "PATCH-documents-contractors-contractorUUID-risk-assessments-documentId-construction-types.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/PATCH-documents-contractors-contractorUUID-risk-assessments-documentId-construction-types.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "documents-contractors-contractorUUID-risk-assessments-documentId-duration",
+      "filename": "PATCH-documents-contractors-contractorUUID-risk-assessments-documentId-duration.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/PATCH-documents-contractors-contractorUUID-risk-assessments-documentId-duration.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "documents-partner-companies-partnerCompanyUUID-risk-assessments-documentId-duration",
+      "filename": "PATCH-documents-partner-companies-partnerCompanyUUID-risk-assessments-documentId-duration.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/PATCH-documents-partner-companies-partnerCompanyUUID-risk-assessments-documentId-duration.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "documents-tbm-documents-documentId",
+      "filename": "PATCH-documents-tbm-documents-documentId.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/PATCH-documents-tbm-documents-documentId.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "documents-tong-places-tongPlaceUUID-risk-assessments-documentId-duration",
+      "filename": "PATCH-documents-tong-places-tongPlaceUUID-risk-assessments-documentId-duration.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/PATCH-documents-tong-places-tongPlaceUUID-risk-assessments-documentId-duration.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "documents-work-plan-documents-documentId-approval-state",
+      "filename": "PATCH-documents-work-plan-documents-documentId-approval-state.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/PATCH-documents-work-plan-documents-documentId-approval-state.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-contractors-contractorUUID-occasional-risk-assessments-risk-frequency",
+      "filename": "POST-documents-contractors-contractorUUID-occasional-risk-assessments-risk-frequency.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-contractors-contractorUUID-occasional-risk-assessments-risk-frequency.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-contractors-contractorUUID-occasional-risk-assessments-risk-level",
+      "filename": "POST-documents-contractors-contractorUUID-occasional-risk-assessments-risk-level.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-contractors-contractorUUID-occasional-risk-assessments-risk-level.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-contractors-contractorUUID-regular-risk-assessments",
+      "filename": "POST-documents-contractors-contractorUUID-regular-risk-assessments.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-contractors-contractorUUID-regular-risk-assessments.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-contractors-contractorUUID-risk-assessments",
+      "filename": "POST-documents-contractors-contractorUUID-risk-assessments.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-contractors-contractorUUID-risk-assessments.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-contractors-contractorUUID-tbm-assessments",
+      "filename": "POST-documents-contractors-contractorUUID-tbm-assessments.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-contractors-contractorUUID-tbm-assessments.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-contractors-contractorUUID-work-plan-documents-vehicle-operation",
+      "filename": "POST-documents-contractors-contractorUUID-work-plan-documents-vehicle-operation.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-contractors-contractorUUID-work-plan-documents-vehicle-operation.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-contractors-contractorUUID",
+      "filename": "POST-documents-contractors-contractorUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-contractors-contractorUUID.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-partner-companies-partnerCompanyUUID-risk-assessments",
+      "filename": "POST-documents-partner-companies-partnerCompanyUUID-risk-assessments.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-partner-companies-partnerCompanyUUID-risk-assessments.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-partner-companies-partnerCompanyUUID-tbm-assessments",
+      "filename": "POST-documents-partner-companies-partnerCompanyUUID-tbm-assessments.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-partner-companies-partnerCompanyUUID-tbm-assessments.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-tong-places-tongPlaceUUID-tbm-documents-documentId-a-cha-accidents",
+      "filename": "POST-documents-tong-places-tongPlaceUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-tong-places-tongPlaceUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-tong-places-tongPlaceUUID-tbm-documents-documentId-notes",
+      "filename": "POST-documents-tong-places-tongPlaceUUID-tbm-documents-documentId-notes.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-management-crud/POST-documents-tong-places-tongPlaceUUID-tbm-documents-documentId-notes.md",
+      "category": "document-management-crud"
+    },
+    {
+      "method": "POST",
+      "endpoint": "documents-contractors-contractorUUID-work-plan-documents-vehicle-operation",
+      "filename": "POST-documents-contractors-contractorUUID-work-plan-documents-vehicle-operation.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/document-workflow-management/POST-documents-contractors-contractorUUID-work-plan-documents-vehicle-operation.md",
+      "category": "document-workflow-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "documents-all-risk-assessment-documents-tongPlaceUUID-confirm-list-documentId",
+      "filename": "PATCH-documents-all-risk-assessment-documents-tongPlaceUUID-confirm-list-documentId.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents/PATCH-documents-all-risk-assessment-documents-tongPlaceUUID-confirm-list-documentId.md",
+      "category": "documents"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractors-contractorUUID-tbm-documents-documentId-a-cha-accidents",
+      "filename": "POST-contractors-contractorUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents/POST-contractors-contractorUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "category": "documents"
+    },
+    {
+      "method": "POST",
+      "endpoint": "partner-companies-partnerCompanyUUID-tbm-documents-documentId-a-cha-accidents",
+      "filename": "POST-partner-companies-partnerCompanyUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents/POST-partner-companies-partnerCompanyUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "category": "documents"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-places-tongPlaceUUID-tbm-documents-documentId-a-cha-accidents",
+      "filename": "POST-tong-places-tongPlaceUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents/POST-tong-places-tongPlaceUUID-tbm-documents-documentId-a-cha-accidents.md",
+      "category": "documents"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "contractorUUID-risk-assessments-documentId-approval-state",
+      "filename": "PATCH-contractorUUID-risk-assessments-documentId-approval-state.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents-contractors/PATCH-contractorUUID-risk-assessments-documentId-approval-state.md",
+      "category": "documents-contractors"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractorUUID-create-first-risk-assessment",
+      "filename": "POST-contractorUUID-create-first-risk-assessment.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents-contractors/POST-contractorUUID-create-first-risk-assessment.md",
+      "category": "documents-contractors"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractorUUID-occasional-risk-assessments-risk-frequency",
+      "filename": "POST-contractorUUID-occasional-risk-assessments-risk-frequency.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents-contractors/POST-contractorUUID-occasional-risk-assessments-risk-frequency.md",
+      "category": "documents-contractors"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractorUUID-occasional-risk-assessments-risk-level",
+      "filename": "POST-contractorUUID-occasional-risk-assessments-risk-level.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents-contractors/POST-contractorUUID-occasional-risk-assessments-risk-level.md",
+      "category": "documents-contractors"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractorUUID-regular-risk-assessments",
+      "filename": "POST-contractorUUID-regular-risk-assessments.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents-contractors/POST-contractorUUID-regular-risk-assessments.md",
+      "category": "documents-contractors"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractorUUID-risk-assessment-meeting-record-documents",
+      "filename": "POST-contractorUUID-risk-assessment-meeting-record-documents.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents-contractors/POST-contractorUUID-risk-assessment-meeting-record-documents.md",
+      "category": "documents-contractors"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractorUUID-risk-categories-major",
+      "filename": "POST-contractorUUID-risk-categories-major.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents-contractors/POST-contractorUUID-risk-categories-major.md",
+      "category": "documents-contractors"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractorUUID-tbm-assessments",
+      "filename": "POST-contractorUUID-tbm-assessments.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents-contractors/POST-contractorUUID-tbm-assessments.md",
+      "category": "documents-contractors"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractorUUID-work-plan-documents-vehicle-operation",
+      "filename": "POST-contractorUUID-work-plan-documents-vehicle-operation.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents-contractors/POST-contractorUUID-work-plan-documents-vehicle-operation.md",
+      "category": "documents-contractors"
+    },
+    {
+      "method": "POST",
+      "endpoint": "contractorUUID",
+      "filename": "POST-contractorUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/documents-contractors/POST-contractorUUID.md",
+      "category": "documents-contractors"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "sirens-emergencySirenId-escape-targets-escape-state",
+      "filename": "PATCH-sirens-emergencySirenId-escape-targets-escape-state.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/emergency-sirens/PATCH-sirens-emergencySirenId-escape-targets-escape-state.md",
+      "category": "emergency-sirens"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "sirens-emergencySirenId-escape-targets-locations",
+      "filename": "PATCH-sirens-emergencySirenId-escape-targets-locations.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/emergency-sirens/PATCH-sirens-emergencySirenId-escape-targets-locations.md",
+      "category": "emergency-sirens"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "employee-feedback-tong-places-tongPlaceUUID-feed-back-employeeFeedBackUUID-is-public",
+      "filename": "PATCH-employee-feedback-tong-places-tongPlaceUUID-feed-back-employeeFeedBackUUID-is-public.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/employee-feedback/PATCH-employee-feedback-tong-places-tongPlaceUUID-feed-back-employeeFeedBackUUID-is-public.md",
+      "category": "employee-feedback"
+    },
+    {
+      "method": "POST",
+      "endpoint": "employee-feedback-tong-places-tongPlaceUUID-feed-back",
+      "filename": "POST-employee-feedback-tong-places-tongPlaceUUID-feed-back.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/employee-feedback/POST-employee-feedback-tong-places-tongPlaceUUID-feed-back.md",
+      "category": "employee-feedback"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "files-fileUUID-comprehensive-update",
+      "filename": "PATCH-files-fileUUID-comprehensive-update.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/file-management/PATCH-files-fileUUID-comprehensive-update.md",
+      "category": "file-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "files-fileUUID-comprehensive",
+      "filename": "PATCH-files-fileUUID-comprehensive.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/file-management/PATCH-files-fileUUID-comprehensive.md",
+      "category": "file-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "files-fileUUID-metadata-update",
+      "filename": "PATCH-files-fileUUID-metadata-update.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/file-management/PATCH-files-fileUUID-metadata-update.md",
+      "category": "file-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "files-fileUUID",
+      "filename": "PATCH-files-fileUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/file-management/PATCH-files-fileUUID.md",
+      "category": "file-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "files-fileUUID-access-control",
+      "filename": "PATCH-files-fileUUID-access-control.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/file-sharing/PATCH-files-fileUUID-access-control.md",
+      "category": "file-sharing"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "national-holidays-metadata-upsert",
+      "filename": "PATCH-national-holidays-metadata-upsert.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/international-calendar/PATCH-national-holidays-metadata-upsert.md",
+      "category": "international-calendar"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "job-titles-creator",
+      "filename": "PATCH-job-titles-creator.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/job-title-management/PATCH-job-titles-creator.md",
+      "category": "job-title-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "consent-links-id",
+      "filename": "PATCH-consent-links-id.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/legal-compliance/PATCH-consent-links-id.md",
+      "category": "legal-compliance"
+    },
+    {
+      "method": "POST",
+      "endpoint": "consent-links",
+      "filename": "POST-consent-links.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/legal-compliance/POST-consent-links.md",
+      "category": "legal-compliance"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "users-update-device-token",
+      "filename": "PATCH-users-update-device-token.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/mobile-application/PATCH-users-update-device-token.md",
+      "category": "mobile-application"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-create-short-url",
+      "filename": "POST-users-create-short-url.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/mobile-application/POST-users-create-short-url.md",
+      "category": "mobile-application"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "users-update-device-token",
+      "filename": "PATCH-users-update-device-token.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/mobile-device-management/PATCH-users-update-device-token.md",
+      "category": "mobile-device-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "profiles-comprehensive-update",
+      "filename": "PATCH-profiles-comprehensive-update.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/mobile-profile-management/PATCH-profiles-comprehensive-update.md",
+      "category": "mobile-profile-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "profiles-file-share-other-file-into-tong-place",
+      "filename": "PATCH-profiles-file-share-other-file-into-tong-place.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/mobile-profile-management/PATCH-profiles-file-share-other-file-into-tong-place.md",
+      "category": "mobile-profile-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "partner-companies-update-infos",
+      "filename": "PATCH-partner-companies-update-infos.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/partner-company-management/PATCH-partner-companies-update-infos.md",
+      "category": "partner-company-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "partner-company-attendances-approve-attendance-users-userUUID-purpose",
+      "filename": "PATCH-partner-company-attendances-approve-attendance-users-userUUID-purpose.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/partner-company-management/PATCH-partner-company-attendances-approve-attendance-users-userUUID-purpose.md",
+      "category": "partner-company-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "partner-companies-create",
+      "filename": "POST-partner-companies-create.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/partner-company-management/POST-partner-companies-create.md",
+      "category": "partner-company-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "partner-companies",
+      "filename": "POST-partner-companies.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/partner-company-management/POST-partner-companies.md",
+      "category": "partner-company-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "payments-id-comprehensive",
+      "filename": "PATCH-payments-id-comprehensive.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/payment-processing/PATCH-payments-id-comprehensive.md",
+      "category": "payment-processing"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "payments-id",
+      "filename": "PATCH-payments-id.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/payment-processing/PATCH-payments-id.md",
+      "category": "payment-processing"
+    },
+    {
+      "method": "POST",
+      "endpoint": "payments-confirm",
+      "filename": "POST-payments-confirm.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/payment-processing/POST-payments-confirm.md",
+      "category": "payment-processing"
+    },
+    {
+      "method": "POST",
+      "endpoint": "payments-test-additional-docs",
+      "filename": "POST-payments-test-additional-docs.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/payment-processing/POST-payments-test-additional-docs.md",
+      "category": "payment-processing"
+    },
+    {
+      "method": "POST",
+      "endpoint": "payments-test-billing-docs",
+      "filename": "POST-payments-test-billing-docs.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/payment-processing/POST-payments-test-billing-docs.md",
+      "category": "payment-processing"
+    },
+    {
+      "method": "POST",
+      "endpoint": "payments-test-card-docs",
+      "filename": "POST-payments-test-card-docs.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/payment-processing/POST-payments-test-card-docs.md",
+      "category": "payment-processing"
+    },
+    {
+      "method": "POST",
+      "endpoint": "payments-test-cash-receipt-docs",
+      "filename": "POST-payments-test-cash-receipt-docs.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/payment-processing/POST-payments-test-cash-receipt-docs.md",
+      "category": "payment-processing"
+    },
+    {
+      "method": "POST",
+      "endpoint": "payments-test-orderId-comprehensive",
+      "filename": "POST-payments-test-orderId-comprehensive.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/payment-processing/POST-payments-test-orderId-comprehensive.md",
+      "category": "payment-processing"
+    },
+    {
+      "method": "POST",
+      "endpoint": "payments-test-orderId-generation",
+      "filename": "POST-payments-test-orderId-generation.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/payment-processing/POST-payments-test-orderId-generation.md",
+      "category": "payment-processing"
+    },
+    {
+      "method": "POST",
+      "endpoint": "payments-test-orderId",
+      "filename": "POST-payments-test-orderId.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/payment-processing/POST-payments-test-orderId.md",
+      "category": "payment-processing"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "contractor-permissions-manage-contractorUUID",
+      "filename": "PATCH-contractor-permissions-manage-contractorUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/permission-management/PATCH-contractor-permissions-manage-contractorUUID.md",
+      "category": "permission-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "partner-company-permissions-manage-partnerCompanyUUID",
+      "filename": "PATCH-partner-company-permissions-manage-partnerCompanyUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/permission-management/PATCH-partner-company-permissions-manage-partnerCompanyUUID.md",
+      "category": "permission-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "tong-place-permission-profiles-tongPlacePermissionProfileUUID",
+      "filename": "PATCH-tong-place-permission-profiles-tongPlacePermissionProfileUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/permission-management/PATCH-tong-place-permission-profiles-tongPlacePermissionProfileUUID.md",
+      "category": "permission-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "tong-place-permissions-manage-tongPlaceUUID",
+      "filename": "PATCH-tong-place-permissions-manage-tongPlaceUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/permission-management/PATCH-tong-place-permissions-manage-tongPlaceUUID.md",
+      "category": "permission-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-place-permission-profiles-synchronization",
+      "filename": "POST-tong-place-permission-profiles-synchronization.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/permission-management/POST-tong-place-permission-profiles-synchronization.md",
+      "category": "permission-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "profiles-comprehensive-update",
+      "filename": "PATCH-profiles-comprehensive-update.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/profile-management/PATCH-profiles-comprehensive-update.md",
+      "category": "profile-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "profiles-file-share-other-file-into-tong-place",
+      "filename": "PATCH-profiles-file-share-other-file-into-tong-place.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/profile-management/PATCH-profiles-file-share-other-file-into-tong-place.md",
+      "category": "profile-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "profiles",
+      "filename": "PATCH-profiles.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/profile-management/PATCH-profiles.md",
+      "category": "profile-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "profiles-basic-safety-and-health-training-certificate",
+      "filename": "POST-profiles-basic-safety-and-health-training-certificate.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/profile-management/POST-profiles-basic-safety-and-health-training-certificate.md",
+      "category": "profile-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "basic-safety-and-health-training-certificate",
+      "filename": "POST-basic-safety-and-health-training-certificate.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/profiles/POST-basic-safety-and-health-training-certificate.md",
+      "category": "profiles"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "quota-templates-id",
+      "filename": "PATCH-quota-templates-id.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/quota-management/PATCH-quota-templates-id.md",
+      "category": "quota-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "quota-templates",
+      "filename": "POST-quota-templates.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/quota-management/POST-quota-templates.md",
+      "category": "quota-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "admins-referral-codes-activate-referralCodeUUID",
+      "filename": "PATCH-admins-referral-codes-activate-referralCodeUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/referral-codes/PATCH-admins-referral-codes-activate-referralCodeUUID.md",
+      "category": "referral-codes"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "admins-referral-codes",
+      "filename": "PATCH-admins-referral-codes.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/referral-codes/PATCH-admins-referral-codes.md",
+      "category": "referral-codes"
+    },
+    {
+      "method": "POST",
+      "endpoint": "admins-referral-codes",
+      "filename": "POST-admins-referral-codes.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/referral-codes/POST-admins-referral-codes.md",
+      "category": "referral-codes"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "safety-educations-document-safetyEducationId-contractors-contractorUUID-tong-places-tongPlaceUUID-confirm-list",
+      "filename": "PATCH-safety-educations-document-safetyEducationId-contractors-contractorUUID-tong-places-tongPlaceUUID-confirm-list.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-compliance/PATCH-safety-educations-document-safetyEducationId-contractors-contractorUUID-tong-places-tongPlaceUUID-confirm-list.md",
+      "category": "safety-compliance"
+    },
+    {
+      "method": "POST",
+      "endpoint": "safety-educations-contractors-contractorUUID-tong-places-tongPlaceUUID",
+      "filename": "POST-safety-educations-contractors-contractorUUID-tong-places-tongPlaceUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-compliance/POST-safety-educations-contractors-contractorUUID-tong-places-tongPlaceUUID.md",
+      "category": "safety-compliance"
+    },
+    {
+      "method": "POST",
+      "endpoint": "safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-safety-education-images",
+      "filename": "POST-safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-safety-education-images.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-compliance/POST-safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-safety-education-images.md",
+      "category": "safety-compliance"
+    },
+    {
+      "method": "POST",
+      "endpoint": "safety-educations-partner-companies-partnerCompanyUUID-tong-places-tongPlaceUUID",
+      "filename": "POST-safety-educations-partner-companies-partnerCompanyUUID-tong-places-tongPlaceUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-compliance/POST-safety-educations-partner-companies-partnerCompanyUUID-tong-places-tongPlaceUUID.md",
+      "category": "safety-compliance"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-all-properties",
+      "filename": "PATCH-safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-all-properties.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-education-advanced/PATCH-safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-all-properties.md",
+      "category": "safety-education-advanced"
+    },
+    {
+      "method": "POST",
+      "endpoint": "safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-attachments",
+      "filename": "POST-safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-attachments.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-education-advanced/POST-safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-attachments.md",
+      "category": "safety-education-advanced"
+    },
+    {
+      "method": "POST",
+      "endpoint": "safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-notes",
+      "filename": "POST-safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-notes.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-education-advanced/POST-safety-educations-document-safetyEducationId-tong-places-tongPlaceUUID-notes.md",
+      "category": "safety-education-advanced"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "emergency-sirens-solved",
+      "filename": "PATCH-emergency-sirens-solved.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-incident/PATCH-emergency-sirens-solved.md",
+      "category": "safety-incident"
+    },
+    {
+      "method": "POST",
+      "endpoint": "attendance-accidents",
+      "filename": "POST-attendance-accidents.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-incident/POST-attendance-accidents.md",
+      "category": "safety-incident"
+    },
+    {
+      "method": "POST",
+      "endpoint": "emergency-sirens",
+      "filename": "POST-emergency-sirens.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-incident/POST-emergency-sirens.md",
+      "category": "safety-incident"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "attendance-accidents-update-measure-resource-resourceUUID",
+      "filename": "PATCH-attendance-accidents-update-measure-resource-resourceUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-incident-response/PATCH-attendance-accidents-update-measure-resource-resourceUUID.md",
+      "category": "safety-incident-response"
+    },
+    {
+      "method": "POST",
+      "endpoint": "attendance-accidents-create-safety-incident",
+      "filename": "POST-attendance-accidents-create-safety-incident.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-incident-response/POST-attendance-accidents-create-safety-incident.md",
+      "category": "safety-incident-response"
+    },
+    {
+      "method": "POST",
+      "endpoint": "attendance-accidents-escalation-protocol",
+      "filename": "POST-attendance-accidents-escalation-protocol.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-incident-response/POST-attendance-accidents-escalation-protocol.md",
+      "category": "safety-incident-response"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "attendance-accidents-update-measure-resource-resourceUUID-comprehensive",
+      "filename": "PATCH-attendance-accidents-update-measure-resource-resourceUUID-comprehensive.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-management/PATCH-attendance-accidents-update-measure-resource-resourceUUID-comprehensive.md",
+      "category": "safety-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "sales-managers-referral-codes",
+      "filename": "PATCH-sales-managers-referral-codes.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/sales-management/PATCH-sales-managers-referral-codes.md",
+      "category": "sales-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "subscribe-plans-comprehensive",
+      "filename": "POST-subscribe-plans-comprehensive.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/subscription-management/POST-subscribe-plans-comprehensive.md",
+      "category": "subscription-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "status-comprehensive",
+      "filename": "PATCH-status-comprehensive.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/system-administration/PATCH-status-comprehensive.md",
+      "category": "system-administration"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "status",
+      "filename": "PATCH-status.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/system-administration/PATCH-status.md",
+      "category": "system-administration"
+    },
+    {
+      "method": "POST",
+      "endpoint": "status-create-comprehensive",
+      "filename": "POST-status-create-comprehensive.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/system-administration/POST-status-create-comprehensive.md",
+      "category": "system-administration"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "status-update",
+      "filename": "PATCH-status-update.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/system-status/PATCH-status-update.md",
+      "category": "system-status"
+    },
+    {
+      "method": "POST",
+      "endpoint": "status-create",
+      "filename": "POST-status-create.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/system-status/POST-status-create.md",
+      "category": "system-status"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "teams-contractor-team",
+      "filename": "PATCH-teams-contractor-team.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/PATCH-teams-contractor-team.md",
+      "category": "team-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "teams-partner-company-team",
+      "filename": "PATCH-teams-partner-company-team.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/PATCH-teams-partner-company-team.md",
+      "category": "team-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "teams-tong-place-team",
+      "filename": "PATCH-teams-tong-place-team.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/PATCH-teams-tong-place-team.md",
+      "category": "team-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "teams-contractor-team",
+      "filename": "POST-teams-contractor-team.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/POST-teams-contractor-team.md",
+      "category": "team-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "teams-partner-company-team",
+      "filename": "POST-teams-partner-company-team.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/POST-teams-partner-company-team.md",
+      "category": "team-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "teams-tong-place-team",
+      "filename": "POST-teams-tong-place-team.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/POST-teams-tong-place-team.md",
+      "category": "team-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "tong-place-permissions-manage-tongPlaceUUID",
+      "filename": "PATCH-tong-place-permissions-manage-tongPlaceUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-place-permissions/PATCH-tong-place-permissions-manage-tongPlaceUUID.md",
+      "category": "tong-place-permissions"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-place-permission-profiles-tong-place-file-tongPlacePermissionProfileUUID",
+      "filename": "POST-tong-place-permission-profiles-tong-place-file-tongPlacePermissionProfileUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-place-permissions/POST-tong-place-permission-profiles-tong-place-file-tongPlacePermissionProfileUUID.md",
+      "category": "tong-place-permissions"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-place-permissions",
+      "filename": "POST-tong-place-permissions.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-place-permissions/POST-tong-place-permissions.md",
+      "category": "tong-place-permissions"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "back-office-admins-tong-places-allow-states",
+      "filename": "PATCH-back-office-admins-tong-places-allow-states.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/PATCH-back-office-admins-tong-places-allow-states.md",
+      "category": "tong-places"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "business-number-duplicate-check",
+      "filename": "PATCH-business-number-duplicate-check.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/PATCH-business-number-duplicate-check.md",
+      "category": "tong-places"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "tong-place-number-duplicate-check",
+      "filename": "PATCH-tong-place-number-duplicate-check.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/PATCH-tong-place-number-duplicate-check.md",
+      "category": "tong-places"
+    },
+    {
+      "method": "POST",
+      "endpoint": "create-tong-place-transaction",
+      "filename": "POST-create-tong-place-transaction.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/POST-create-tong-place-transaction.md",
+      "category": "tong-places"
+    },
+    {
+      "method": "POST",
+      "endpoint": "create",
+      "filename": "POST-create.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/POST-create.md",
+      "category": "tong-places"
+    },
+    {
+      "method": "POST",
+      "endpoint": "register-initialization-contractors",
+      "filename": "POST-register-initialization-contractors.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/POST-register-initialization-contractors.md",
+      "category": "tong-places"
+    },
+    {
+      "method": "POST",
+      "endpoint": "register-initialization-tong-places",
+      "filename": "POST-register-initialization-tong-places.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/POST-register-initialization-tong-places.md",
+      "category": "tong-places"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "tong-places-tongPlaceUUID-info",
+      "filename": "PATCH-tong-places-tongPlaceUUID-info.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tongplace-management/PATCH-tong-places-tongPlaceUUID-info.md",
+      "category": "tongplace-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-places-create",
+      "filename": "POST-tong-places-create.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tongplace-management/POST-tong-places-create.md",
+      "category": "tongplace-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "auth-temporary-authorization-code-certificate",
+      "filename": "PATCH-auth-temporary-authorization-code-certificate.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-auth-temporary-authorization-code-certificate.md",
+      "category": "user-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "back-office-admins-salesManagerUUID-sales-managers-profiles",
+      "filename": "PATCH-back-office-admins-salesManagerUUID-sales-managers-profiles.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-back-office-admins-salesManagerUUID-sales-managers-profiles.md",
+      "category": "user-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "back-office-sales-managers-password",
+      "filename": "PATCH-back-office-sales-managers-password.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-back-office-sales-managers-password.md",
+      "category": "user-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "back-office-sales-managers-profiles",
+      "filename": "PATCH-back-office-sales-managers-profiles.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-back-office-sales-managers-profiles.md",
+      "category": "user-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "users-back-office-admins-users-permissions",
+      "filename": "PATCH-users-back-office-admins-users-permissions.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-back-office-admins-users-permissions.md",
+      "category": "user-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "users-recover",
+      "filename": "PATCH-users-recover.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-recover.md",
+      "category": "user-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "users-reset-password",
+      "filename": "PATCH-users-reset-password.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-reset-password.md",
+      "category": "user-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "users-set-password",
+      "filename": "PATCH-users-set-password.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-set-password.md",
+      "category": "user-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "users-signature-initialize",
+      "filename": "PATCH-users-signature-initialize.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-signature-initialize.md",
+      "category": "user-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "users-terms-of-service-agreement",
+      "filename": "PATCH-users-terms-of-service-agreement.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-terms-of-service-agreement.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "auth-temporary-authorization-code-request-code",
+      "filename": "POST-auth-temporary-authorization-code-request-code.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-auth-temporary-authorization-code-request-code.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "back-office-sales-managers-reset-password-email",
+      "filename": "POST-back-office-sales-managers-reset-password-email.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-back-office-sales-managers-reset-password-email.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-back-office-admins-create-account-comprehensive",
+      "filename": "POST-users-back-office-admins-create-account-comprehensive.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-back-office-admins-create-account-comprehensive.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-back-office-admins-create-account",
+      "filename": "POST-users-back-office-admins-create-account.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-back-office-admins-create-account.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-back-office-admins-sales-managers-create-account",
+      "filename": "POST-users-back-office-admins-sales-managers-create-account.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-back-office-admins-sales-managers-create-account.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-back-office-admins-sign-in",
+      "filename": "POST-users-back-office-admins-sign-in.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-back-office-admins-sign-in.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-back-office-sales-managers-sign-in-comprehensive",
+      "filename": "POST-users-back-office-sales-managers-sign-in-comprehensive.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-back-office-sales-managers-sign-in-comprehensive.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-back-office-sales-managers-sign-in",
+      "filename": "POST-users-back-office-sales-managers-sign-in.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-back-office-sales-managers-sign-in.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-create-account",
+      "filename": "POST-users-create-account.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-create-account.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-create-temporary-access-token",
+      "filename": "POST-users-create-temporary-access-token.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-create-temporary-access-token.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-profile-initialize",
+      "filename": "POST-users-profile-initialize.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-profile-initialize.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-refresh-token",
+      "filename": "POST-users-refresh-token.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-refresh-token.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-sign-in",
+      "filename": "POST-users-sign-in.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-sign-in.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-sign-out-platform",
+      "filename": "POST-users-sign-out-platform.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-sign-out-platform.md",
+      "category": "user-management"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-sign-up-web",
+      "filename": "POST-users-sign-up-web.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-sign-up-web.md",
+      "category": "user-management"
+    },
+    {
+      "method": "PATCH",
+      "endpoint": "users-back-office-sales-managers-password",
+      "filename": "PATCH-users-back-office-sales-managers-password.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management-authentication/PATCH-users-back-office-sales-managers-password.md",
+      "category": "user-management-authentication"
+    },
+    {
+      "method": "POST",
+      "endpoint": "users-create-short-url",
+      "filename": "POST-users-create-short-url.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management-authentication/POST-users-create-short-url.md",
+      "category": "user-management-authentication"
+    },
+    {
+      "method": "POST",
+      "endpoint": "tong-place-attendances-affiliation-change-attendance-beforeTongPlaceUUID",
+      "filename": "POST-tong-place-attendances-affiliation-change-attendance-beforeTongPlaceUUID.md",
+      "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/workforce-mobility/POST-tong-place-attendances-affiliation-change-attendance-beforeTongPlaceUUID.md",
+      "category": "workforce-mobility"
+    }
+  ]
+}

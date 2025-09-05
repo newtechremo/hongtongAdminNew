@@ -1,0 +1,78 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo update npm...
+      - npm update -g npm
+      - echo node -v
+      - node -v
+      - curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+      - export NVM_DIR="$HOME/.nvm"
+      - '[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"'
+      - '[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"'
+      - . "$NVM_DIR/nvm.sh" && nvm install lts/iron
+      - echo npm -v
+      - npm -v
+      - echo install yarn...
+      - npm install -g yarn
+      - echo yarn -v
+      - yarn -v
+      - echo "Restoring dnf cache..."
+      - mkdir -p /var/cache/dnf
+      - if [ -d "/codebuild/cache/dnf" ]; then cp -r /codebuild/cache/dnf/* /var/cache/dnf/ || true; fi
+      - dnf -y install gcc gcc-c++ cairo-devel pango-devel libjpeg-turbo-devel giflib-devel
+  pre_build:
+    commands:
+      - echo Installing source NPM dependencies...
+      - yarn install --production=false
+  build:
+    commands:
+      - echo Build started on `date`
+      - rm -rf dist
+      - |
+        #!/bin/bash
+        if [[ "$NODE_ENV" == "production" ]]; then
+          aws s3 sync s3://env-tong-codepipeline/TongCommonAPI/production .
+        else
+          aws s3 sync s3://env-tong-codepipeline/TongCommonAPI/dev .
+        fi
+      - yarn build
+      - cd client
+      - |
+        #!/bin/bash
+        if [[ "$NODE_ENV" == "development" ]]; then
+          aws s3 sync s3://env-tong-codepipeline/TongCommonAPI/client .
+        fi
+      - mkdir swagger
+      - ls -al
+  post_build:
+    commands:
+      - echo Build completed on `date`
+      - echo "Saving dnf cache..."
+      - mkdir -p /codebuild/cache/dnf
+      - cp -r /var/cache/dnf/* /codebuild/cache/dnf/ || true
+artifacts:
+  files:
+    - .ebextensions/**/*
+    - .platform/**/*
+    - Procfile
+    - package.json
+    - yarn.lock
+    - dist/**/*
+    - .production.env
+    - .development.env
+    - .local.env
+    - MappedGoogleHolliDaysMetaDataList.json
+    - agreementTemplate-KR.json
+    - new-tong-peoples-firebase-adminsdk-serviceAccountKey.json
+    - work-plan-guide.json
+    - apple-tong-people-store-connect-api-key.p8
+    - new-tong-people-apn-api-key.p8
+    - aws-config.json
+    - CHANGELOG.md
+    - client/**/*
+cache:
+  paths:
+    - node_modules/**/*
+    - /codebuild/cache/dnf/**

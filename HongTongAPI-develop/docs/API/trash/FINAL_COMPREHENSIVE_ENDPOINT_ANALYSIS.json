@@ -1,0 +1,2340 @@
+{
+  "summary": {
+    "totalExtracted": 102,
+    "totalDocumented": 188,
+    "matched": 67,
+    "missing": 35,
+    "coverage": "65.7"
+  },
+  "matches": [
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/announcements",
+        "route": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "fullPath": "/v1/announcements/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "methodName": "create",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/announcements/announcements.controller.ts",
+        "line": 324
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/announcements/contractors/{contractorUUID}/tong-places/{tongPlaceUUID}",
+        "filenameEndpoint": "contractors-contractorUUID-tong-places-tongPlaceUUID",
+        "filename": "POST-contractors-contractorUUID-tong-places-tongPlaceUUID.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/communication/announcements/POST-contractors-contractorUUID-tong-places-tongPlaceUUID.md",
+        "category": "announcements",
+        "content": "# POST /v1/announcements/contractors/{contractorUUID}/tong-places/{tongPlaceUUID}\n\n## Overview\nCreates a new announcement for a specific contractor and construction site (TongPlace). This endpoint enables contractors to broadcast important information, safety notices, and operational updates to their teams working at specific construction sites.\n\n## Endpoint Details\n- **Method**: POST\n- **URL**: `/v1/announcements/contractors/{contractorUUID}/tong-places/{tongPlaceUUID}`\n- **Content-Type**: `multipart/form-data`\n\n## Authentication\n- **Required**: Yes\n- **Type**: Bearer Token (JWT)\n- **Guards**: \n  - `HealthStatusCheckGuard` - System health verification\n  - `JWTUserGuard` - User authentication\n  - `EmergencySirenGuard` - Emergency status check\n  - `RoleGuard` - Permission-based access control\n\n## Path Parameters\n\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| `contractorUUID` | string (UUID v4) | Yes | Unique identifier of the contractor or"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/approval-lines",
+        "route": "/:tongPlaceUUID",
+        "fullPath": "/v1/approval-lines/:tongPlaceUUID",
+        "methodName": "createApprovalLine",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+        "line": 260
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/approval-lines/{tongPlaceUUID}",
+        "filenameEndpoint": "approval-lines-tongPlaceUUID-create",
+        "filename": "POST-approval-lines-tongPlaceUUID-create.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/approval-workflow/POST-approval-lines-tongPlaceUUID-create.md",
+        "category": "approval-workflow",
+        "content": "# POST /v1/approval-lines/{tongPlaceUUID} - Create Approval Line\n\n## 1. Endpoint Overview\n\nCreates a new approval line for a construction site with associated approval items (reviewers). This API establishes approval workflow processes for various document categories including risk assessments, TBM, safety education, work plans, and meeting records. The system automatically manages pin states to ensure only one approval line per category can be pinned as the default.\n\n**Key Features:**\n- Multi-category approval line creation (Risk Assessment, TBM, Safety Education, Work Plan, Meeting Records)\n- Automatic pin state management (first line is automatically pinned)\n- Maximum 3 approval lines per category enforcement\n- Sequential approval item configuration with role-based assignments\n- Multi-tenant support for contractors and partner companies\n\n## 2. HTTP Method & URL\n\n```\nPOST /v1/approval-lines/{tongPlaceUUID}\n```\n\n**Route Handler:** `ApprovalLinesController.createApprovalLine()`\n\n## 3. "
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/approval-lines",
+        "route": "/update-pin-state",
+        "fullPath": "/v1/approval-lines/update-pin-state",
+        "methodName": "updatePinStateApprovalLine",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/approval-lines/approval-lines.controller.ts",
+        "line": 606
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/approval-lines/update-pin-state",
+        "filenameEndpoint": "approval-lines-update-pin-state",
+        "filename": "PATCH-approval-lines-update-pin-state.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/approval-workflow/PATCH-approval-lines-update-pin-state.md",
+        "category": "approval-workflow",
+        "content": "# PATCH /v1/approval-lines/update-pin-state - Update Approval Line Pin State\n\n## 1. Endpoint Overview\n\nUpdates the pin state of an approval line to control which approval line is designated as the default for a specific category within a construction site. Pin state management ensures only one approval line per category can be marked as pinned (default), enabling streamlined workflow selection for document approval processes. This API provides crucial workflow state management for approval line prioritization and default selection.\n\n**Key Features:**\n- Pin state toggle functionality for approval line prioritization\n- Automatic unpinning of previously pinned approval lines within the same category\n- Multi-tenant authorization with role-based access control\n- Immediate workflow impact for document approval processes\n- Transaction-safe pin state management to prevent conflicts\n\n## 2. HTTP Method & URL\n\n```\nPATCH /v1/approval-lines/update-pin-state\n```\n\n**Route Handler:** `ApprovalLinesCon"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/auth-temporary-authorization-code",
+        "route": "/request-code/:purpose",
+        "fullPath": "/v1/auth-temporary-authorization-code/request-code/:purpose",
+        "methodName": "create",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/auth-temporary-authorization-code/auth-temporary-authorization-code.controller.ts",
+        "line": 131
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/auth-temporary-authorization-code/request-code/{purpose}",
+        "filenameEndpoint": "auth-temporary-authorization-code-request-code-purpose",
+        "filename": "POST-auth-temporary-authorization-code-request-code-purpose.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/authentication/POST-auth-temporary-authorization-code-request-code-purpose.md",
+        "category": "authentication",
+        "content": "# POST /v1/auth-temporary-authorization-code/request-code/{purpose} - Request Temporary Authorization Code\n\n## 1. Endpoint Overview\n\nRequests a temporary authorization code for user authentication purposes, primarily for mobile phone verification during user registration and password reset processes. This API generates secure, time-limited verification codes sent via SMS to validate user identity and enable secure account operations. The system supports multiple authorization purposes with different business logic flows based on user existence and account state.\n\n**Key Features:**\n- Mobile phone verification code generation and SMS delivery\n- Multi-purpose authorization support (sign-up, password reset)\n- User existence validation with appropriate response handling\n- Secure code generation with expiration management\n- Rate limiting and abuse prevention mechanisms\n- Locale-specific mobile phone validation\n\n## 2. HTTP Method & URL\n\n```\nPOST /v1/auth-temporary-authorization-code/request-c"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/auth-temporary-authorization-code",
+        "route": "/certificate/:purpose",
+        "fullPath": "/v1/auth-temporary-authorization-code/certificate/:purpose",
+        "methodName": "certificate",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/auth-temporary-authorization-code/auth-temporary-authorization-code.controller.ts",
+        "line": 216
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/auth-temporary-authorization-code/certificate/{purpose}",
+        "filenameEndpoint": "auth-temporary-authorization-code-certificate-purpose",
+        "filename": "PATCH-auth-temporary-authorization-code-certificate-purpose.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/authentication/PATCH-auth-temporary-authorization-code-certificate-purpose.md",
+        "category": "authentication",
+        "content": "# PATCH /v1/auth-temporary-authorization-code/certificate/{purpose} - Verify and Certify Authorization Code\n\n## 1. Endpoint Overview\n\nVerifies and certifies a temporary authorization code for user authentication processes, completing the two-step verification workflow. This API validates the provided verification code against the stored authorization record and issues a temporary access token upon successful verification. The endpoint supports multiple authentication purposes and provides secure token-based authentication for subsequent user registration or password reset operations.\n\n**Key Features:**\n- Authorization code verification and certification\n- Temporary access token generation for secure subsequent operations\n- Multi-purpose authentication support (sign-up completion, password reset)\n- Code expiration validation and single-use enforcement\n- Secure token generation with limited lifespan\n- Mobile and email verification support (mobile primarily implemented)\n\n## 2. HTTP Method"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/contractor-attendances",
+        "route": "/approve-attendance/:purpose",
+        "fullPath": "/v1/contractor-attendances/approve-attendance/:purpose",
+        "methodName": "approveContractorAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendances/contractor-attendances.controller.ts",
+        "line": 354
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/contractor-attendances/approve-attendance/{purpose}",
+        "filenameEndpoint": "contractor-attendances-approve-attendance-purpose",
+        "filename": "PATCH-contractor-attendances-approve-attendance-purpose.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/PATCH-contractor-attendances-approve-attendance-purpose.md",
+        "category": "attendance-management",
+        "content": "# PATCH /v1/contractor-attendances/approve-attendance/{purpose} - Contractor Attendance Approval\n\n## 1. Endpoint Overview\n\nThis is the **contractor-specific attendance approval endpoint** that enables contractor management personnel to approve or manage attendance records for their workforce. It implements role-based approval workflows with hierarchical permission validation and supports both bulk and individual attendance approval processes.\n\n**Primary Use Cases:**\n- Contractor managers approving daily workforce attendance\n- Hierarchical approval workflows (OWNER → CO_OWNER → MANAGER)\n- First-time worker attendance approval with permission validation\n- Bulk attendance approval for efficient workforce management\n- Integration with contractor permission profiles and role-based access control\n\n## 2. HTTP Method & URL\n\n**Method:** `PATCH`  \n**URL:** `/v1/contractor-attendances/approve-attendance/{purpose}`  \n**Version:** `v1`  \n**Controller:** `ContractorAttendancesController`\n\n## 3. Auth"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/contractor-attendances",
+        "route": "/approve-attendance/users/:userUUID/:purpose",
+        "fullPath": "/v1/contractor-attendances/approve-attendance/users/:userUUID/:purpose",
+        "methodName": "approveOneContractorAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-attendances/contractor-attendances.controller.ts",
+        "line": 633
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/contractor-attendances/approve-attendance/users/{userUUID}/{purpose}",
+        "filenameEndpoint": "contractor-attendances-approve-attendance-users-userUUID-purpose",
+        "filename": "PATCH-contractor-attendances-approve-attendance-users-userUUID-purpose.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/contractor-attendance-management/PATCH-contractor-attendances-approve-attendance-users-userUUID-purpose.md",
+        "category": "contractor-attendance-management",
+        "content": "# PATCH /v1/contractor-attendances/approve-attendance/users/{userUUID}/{purpose}\n\n## Business Context\n\nThis API represents a cornerstone of the enterprise contractor attendance management system, enabling individual worker attendance approval with comprehensive document compliance integration. It facilitates sophisticated approval workflows that distinguish between first-time attendance requests (workplace discovery) and regular attendance approvals (authorized workplace access), ensuring regulatory compliance and safety protocol adherence for construction workforce management.\n\nThe endpoint orchestrates complex multi-organizational approval processes, coordinating contractor, partner company, and workplace-level attendance records while simultaneously managing document compliance requirements including risk assessments, safety education certificates, and TBM (Toolbox Meeting) documentation. This functionality is critical for maintaining safety standards and regulatory compliance acros"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/contractor-permissions",
+        "route": "/manage/:contractorUUID",
+        "fullPath": "/v1/contractor-permissions/manage/:contractorUUID",
+        "methodName": "manageContractorPermission",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractor-permissions/contractor-permissions.controller.ts",
+        "line": 181
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/contractor-permissions/manage/{contractorUUID}",
+        "filenameEndpoint": "contractor-permissions-manage-contractorUUID",
+        "filename": "PATCH-contractor-permissions-manage-contractorUUID.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/permission-management/PATCH-contractor-permissions-manage-contractorUUID.md",
+        "category": "permission-management",
+        "content": "# PATCH /v1/contractor-permissions/manage/{contractorUUID}\n\n## 1. Endpoint Overview\n\nThe Contractor Permission Management API provides comprehensive role-based access control (RBAC) for managing contractor permissions within the HyeonJangTong construction management system. This endpoint allows authorized users (OWNER, CO_OWNER, MANAGER) to modify contractor permissions including roles, team assignments, job titles, and attendance aggregation settings with real-time token refresh for immediate permission updates.\n\n**Key Features:**\n- Hierarchical role management with authority validation\n- Real-time attendance role synchronization across contractor and TongPlace attendances\n- Automatic token refresh upon permission changes\n- Viewer role management for attendance aggregation control\n- Owner succession handling with automatic role transfers\n- Profile updates (name, phone) alongside permission changes\n- Comprehensive attendance count recalculation for role transitions\n\n## 2. HTTP Method &"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/contractors",
+        "route": "/logo-img/:contractorUUID",
+        "fullPath": "/v1/contractors/logo-img/:contractorUUID",
+        "methodName": "uploadLogoImageToContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "line": 347
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/contractors/logo-img/:contractorUUID",
+        "filenameEndpoint": "contractors-logo-img-contractorUUID",
+        "filename": "POST-contractors-logo-img-contractorUUID.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/contractor-management/POST-contractors-logo-img-contractorUUID.md",
+        "category": "contractor-management",
+        "content": "# POST /v1/contractors/logo-img/:contractorUUID\n\n**Verification Status**: ⚠️ Needs Review\n\n## Overview\n\nThis API endpoint allows authorized users to upload logo images for contractors. Users with OWNER, CO_OWNER, or MANAGER roles can upload and update contractor logo images stored in AWS S3. The endpoint handles multipart form data and stores the uploaded image in a public S3 bucket with CloudFront CDN integration.\n\n## Technical Specification\n\n- **Controller**: `ContractorsController`\n- **Service Method**: `contractorsService.updateLogoImage()`\n- **Route**: `POST /v1/contractors/logo-img/:contractorUUID`\n- **API Version**: v1\n- **Module**: `ContractorsModule`\n- **Content Type**: `multipart/form-data`\n\n## Request\n\n### Headers\n```\nAuthorization: Bearer {JWT_TOKEN}\nContent-Type: multipart/form-data\n```\n\n### Path Parameters\n\n| Parameter | Type | Required | Description | Validation |\n|-----------|------|----------|-------------|------------|\n| `contractorUUID` | string | Yes | UUID of the c"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/contractors",
+        "route": "/update-infos",
+        "fullPath": "/v1/contractors/update-infos",
+        "methodName": "updateContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "line": 636
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/contractors/update-infos",
+        "filenameEndpoint": "contractors-update-infos",
+        "filename": "PATCH-contractors-update-infos.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/contractor-management/PATCH-contractors-update-infos.md",
+        "category": "contractor-management",
+        "content": "# PATCH /v1/contractors/update-infos\n\n**Verification Status**: ⚠️ Needs Review\n\n## Overview\n\nThis API endpoint allows authorized users to update contractor profile information. Only users with OWNER, CO_OWNER, or MANAGER roles can modify contractor details. The endpoint requires the contractor to be in an approved state and excludes logo and business registration image updates, which must be handled through separate dedicated endpoints.\n\n## Technical Specification\n\n- **Controller**: `ContractorsController`\n- **Service Method**: `contractorsService.updateContractor()`\n- **Route**: `PATCH /v1/contractors/update-infos`\n- **API Version**: v1\n- **Module**: `ContractorsModule`\n- **Content Type**: `application/json`\n\n## Request\n\n### Headers\n```\nAuthorization: Bearer {JWT_TOKEN}\nContent-Type: application/json\n```\n\n### Request Body\n\n| Field | Type | Required | Description | Validation |\n|-------|------|----------|-------------|------------|\n| `contractorUUID` | string | Yes | UUID of contractor"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/emergency-sirens",
+        "route": "/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "fullPath": "/v1/emergency-sirens/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "methodName": "createEmergencySiren",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "line": 220
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/emergency-sirens/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "filenameEndpoint": "emergency-sirens",
+        "filename": "POST-emergency-sirens.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/safety-incident/POST-emergency-sirens.md",
+        "category": "safety-incident",
+        "content": "# POST /v1/emergency-sirens/contractors/:contractorUUID/tong-places/:tongPlaceUUID\n\n## 개요\n건설 현장에서 긴급 상황 발생 시 위급사이렌을 발동하고 대피 대상자 명단을 생성하여 FCM 푸시 알림과 WebSocket을 통해 실시간으로 알려주는 안전사고 대응 시스템의 핵심 API입니다. 중대재해처벌법에 따른 건설업 안전관리 의무를 준수하기 위한 비상 대응 체계를 구현합니다.\n\n## 비즈니스 로직\n1. **권한 검증**: 시공사 관리자(OWNER, CO_OWNER, MANAGER) 권한이 있는 사용자만 위급사이렌 발동 가능\n2. **시간 제한 검증**: 위급사이렌 설정에 정의된 발동 가능 시간대 내에서만 작동\n3. **중복 방지**: 이미 활성화된 위급사이렌이 있는 현장에서는 추가 발동 불가\n4. **출근자 확인**: 당일 출근한 사용자가 있어야 위급사이렌 발동 가능\n5. **대피 명단 자동 생성**: 당일 출근 승인된 모든 작업자를 대피 대상자로 등록\n6. **다중 알림 발송**: FCM 푸시 알림(Android, iOS, Web) + WebSocket 실시간 알림 동시 발송\n7. **현장 시간대 적용**: 현장별 timezone 설정에 따른 정확한 시간 관리\n\n## 데이터 플로우\n```\nPOST /v1/emergency-sirens/contractors/:contractorUUID/tong-places/:tongPlaceUUID\n ↓\nEmergencySirensController.createEmergencySiren()\n ↓\nexecuteQueryAndOperationWithTransaction() [MySQL + MongoDB 트랜잭션]\n ├─ 1. 위급사이렌 설정 조회 및 검증\n ├─ 2. 기존 활성화된 사이렌 확인 (중복 방지)\n ├─ 3. 발동 시간대 검증 (현장별 timezone 적용)\n ├─ 4. 발동자 출근 여부 및 권한 확인\n ├─ 5. 발동자 권한 프로필 조회 (시공사/협력사별)"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/emergency-sirens",
+        "route": "/sirens/:emergencySirenId/escape-targets/locations",
+        "fullPath": "/v1/emergency-sirens/sirens/:emergencySirenId/escape-targets/locations",
+        "methodName": "addLocationsToEscapeTargetUser",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "line": 1258
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/emergency-sirens/sirens/:emergencySirenId/escape-targets/locations",
+        "filenameEndpoint": "sirens-emergencySirenId-escape-targets-locations",
+        "filename": "PATCH-sirens-emergencySirenId-escape-targets-locations.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/emergency-sirens/PATCH-sirens-emergencySirenId-escape-targets-locations.md",
+        "category": "emergency-sirens",
+        "content": "# PATCH /emergency-sirens/sirens/:emergencySirenId/escape-targets/locations\n\n## Overview\n**Critical Life-Safety API** for updating evacuation target user locations during emergency situations. This endpoint enables real-time location tracking of personnel during emergency evacuations, providing crucial data for rescue coordination and safety monitoring. Essential for emergency response teams to track evacuation progress and locate individuals requiring assistance.\n\n## Technical Specification\n- **Controller**: `EmergencySirensController`\n- **Service Method**: `addLocationHistoryToUser` via `EmergencySirenTargetUsersService`\n- **Route**: `PATCH /v1/emergency-sirens/sirens/:emergencySirenId/escape-targets/locations`\n- **Version**: v1\n\n## Authentication & Authorization\n- **Authentication**: Required (`JWTUserGuard`)\n- **Health Check**: Required (`HealthStatusCheckGuard`)\n- **Authorization**: User must be an evacuation target in the specified emergency\n- **Self-Update Only**: Users can only"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/emergency-sirens",
+        "route": "/sirens/:emergencySirenId/escape-targets/escape-state",
+        "fullPath": "/v1/emergency-sirens/sirens/:emergencySirenId/escape-targets/escape-state",
+        "methodName": "updateEscapeStateToEscapeTargetUser",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "line": 1297
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/emergency-sirens/sirens/:emergencySirenId/escape-targets/escape-state",
+        "filenameEndpoint": "sirens-emergencySirenId-escape-targets-escape-state",
+        "filename": "PATCH-sirens-emergencySirenId-escape-targets-escape-state.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/emergency-sirens/PATCH-sirens-emergencySirenId-escape-targets-escape-state.md",
+        "category": "emergency-sirens",
+        "content": "# PATCH /emergency-sirens/sirens/:emergencySirenId/escape-targets/escape-state\n\n## Overview\n**Critical Life-Safety API** for updating evacuation status of personnel during emergency situations. This endpoint allows individuals to report their evacuation status (escaped/not escaped), providing real-time evacuation progress data essential for emergency response coordination and rescue operations. Core component of the emergency management system for ensuring personnel safety.\n\n## Technical Specification\n- **Controller**: `EmergencySirensController`\n- **Service Method**: `updateEscapeStateToUser` via `EmergencySirenTargetUsersService`\n- **Route**: `PATCH /v1/emergency-sirens/sirens/:emergencySirenId/escape-targets/escape-state`\n- **Version**: v1\n\n## Authentication & Authorization\n- **Authentication**: Required (`JWTUserGuard`)\n- **Health Check**: Required (`HealthStatusCheckGuard`)\n- **Authorization**: User must be an evacuation target in the specified emergency\n- **Self-Update Only**: Us"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/employee-feedback",
+        "route": "/tong-places/:tongPlaceUUID/feed-back",
+        "fullPath": "/v1/employee-feedback/tong-places/:tongPlaceUUID/feed-back",
+        "methodName": "create",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/employee-feedback/employee-feedback.controller.ts",
+        "line": 213
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/employee-feedback/tong-places/:tongPlaceUUID/feed-back",
+        "filenameEndpoint": "employee-feedback-tong-places-tongPlaceUUID-feed-back",
+        "filename": "POST-employee-feedback-tong-places-tongPlaceUUID-feed-back.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/employee-feedback/POST-employee-feedback-tong-places-tongPlaceUUID-feed-back.md",
+        "category": "employee-feedback",
+        "content": "# POST /v1/employee-feedback/tong-places/:tongPlaceUUID/feed-back\n\n## Summary\nCreates employee feedback with image attachments for construction site safety compliance and incident reporting.\n\n## Description\nCreates employee feedback (종사자 의견청취) for a specific construction site (TongPlace). This API supports both \"before\" (처리전) and \"after\" (처리후) feedback creation with image uploads. The feedback system is critical for construction safety compliance where workers can report safety issues with visual evidence. The system supports permission profile-based authentication across contractors, partner companies, and site-specific roles.\n\n## Endpoint Details\n- **Method**: POST\n- **Path**: `/v1/employee-feedback/tong-places/:tongPlaceUUID/feed-back`\n- **Content-Type**: `multipart/form-data`\n\n## Authentication & Authorization\n- **Authentication**: Bearer Token (JWT)\n- **Guards**: HealthStatusCheckGuard, JWTUserGuard, EmergencySirenGuard, RoleGuard\n- **Required Roles**:\n  - **Contractor**: OWNER, C"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/files",
+        "route": "/:fileUUID",
+        "fullPath": "/v1/files/:fileUUID",
+        "methodName": "updateFile",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/files/files.controller.ts",
+        "line": 129
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/files/{fileUUID}",
+        "filenameEndpoint": "files-fileUUID",
+        "filename": "PATCH-files-fileUUID.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/authentication-core/PATCH-files-fileUUID.md",
+        "category": "authentication-core",
+        "content": "# PATCH /v1/files/{fileUUID}\n\n## Overview\n\n**Endpoint**: `PATCH /v1/files/{fileUUID}`  \n**Authentication**: JWT User Guard (Bearer Token Required)  \n**Authorization**: HealthStatusCheckGuard + JWTUserGuard  \n**Rate Limiting**: Yes - Throttled via Redis-based CommonThrottlerGuard  \n**Business Context**: Secure file metadata management with permission-aware sharing across construction organizations\n\n## Business Context\n\nThis endpoint provides comprehensive file metadata management within the construction workforce management platform, enabling secure document updates with sophisticated permission propagation across organizational hierarchies. It supports the platform's document management system that handles construction-related files such as safety certificates, training documents, and project materials for 625,000+ construction workers.\n\n### Key Business Functions\n- **Document Metadata Management**: Updates file names and properties for construction-related documents\n- **Permission-Awa"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/job-titles",
+        "route": "/:creator",
+        "fullPath": "/v1/job-titles/:creator",
+        "methodName": "createJobTitle",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/job-titles/job-titles.controller.ts",
+        "line": 128
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/job-titles/:creator",
+        "filenameEndpoint": "job-titles-creator",
+        "filename": "PATCH-job-titles-creator.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/job-title-management/PATCH-job-titles-creator.md",
+        "category": "job-title-management",
+        "content": "# PATCH /v1/job-titles/:creator\n\n## Overview\nCreates a new job title in the system based on the creator type (contractor or workplace). This endpoint supports creating job titles for either contractors or specific TongPlaces, with transaction-based processing to ensure data consistency.\n\n## Authentication\n- **Required**: Yes\n- **Type**: Bearer Token (JWT)\n- **Guards**: \n  - `HealthStatusCheckGuard` - System health validation\n  - `JWTUserGuard` - User authentication\n  - `EmergencySirenGuard` - Emergency state check\n\n## Request\n\n### HTTP Method\n```\nPATCH /v1/job-titles/:creator\n```\n\n### Path Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| `creator` | string | Yes | Job title creator type. Must be one of:<br/>• `CONTRACTOR` - For contractor-specific job titles<br/>• `TONG_PLACE` - For workplace-specific job titles |\n\n### Request Headers\n```\nAuthorization: Bearer <jwt_token>\nContent-Type: application/json\n```\n\n### Request Body\n```jso"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/national-holli-days",
+        "route": "/meta-data",
+        "fullPath": "/v1/national-holli-days/meta-data",
+        "methodName": "upsertMetaData",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/national-holidays/national-holidays.controller.ts",
+        "line": 163
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/national-holli-days/meta-data",
+        "filenameEndpoint": "national-holli-days-meta-data",
+        "filename": "PATCH-national-holli-days-meta-data.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/calendar-holiday/PATCH-national-holli-days-meta-data.md",
+        "category": "calendar-holiday",
+        "content": "# PATCH /v1/national-holli-days/meta-data\n\n## Overview\nSynchronizes Google Calendar holiday metadata to the database by upserting (updating or inserting) national holiday records. This API fetches fresh data from Google Calendar sources and persists it to the database for application use.\n\n**⚠️ Important**: This API is intended for automated cron job execution only. It should not be called manually or by client applications as it performs bulk database operations that can take significant time.\n\n## Endpoint Details\n- **Method**: `PATCH`\n- **Path**: `/v1/national-holli-days/meta-data`\n- **Version**: v1\n- **Content-Type**: `application/json`\n\n## Authentication & Authorization\n- **Authentication**: Bearer Token (JWT)\n- **Guards**: \n  - `HealthStatusCheckGuard` - System health verification\n  - `InternalAuthGuard` - Internal service authentication\n- **Required Scopes**: Internal service access only\n\n## Request Specification\n\n### Headers\n```http\nAuthorization: Bearer <internal_jwt_token>\nCon"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/partner-companies",
+        "route": "/",
+        "fullPath": "/v1/partner-companies/",
+        "methodName": "createPartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-companies/partner-companies.controller.ts",
+        "line": 215
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/partner-companies/",
+        "filenameEndpoint": "partner-companies",
+        "filename": "POST-partner-companies.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/partner-company-management/POST-partner-companies.md",
+        "category": "partner-company-management",
+        "content": "# POST /v1/partner-companies/\n\n## Overview\nCreates a new partner company with file upload capabilities for logo and business registration documents. The partner company must be associated with a TongPlace and can optionally be linked to a contractor.\n\n## Endpoint Information\n- **Method**: POST\n- **URL**: `/v1/partner-companies/`\n- **Controller**: `PartnerCompaniesController.createPartnerCompany`\n- **Authentication**: Required (Bearer Token)\n\n## Authentication & Authorization\n- **Guard**: `HealthStatusCheckGuard`, `JWTUserGuard`, `EmergencySirenGuard`\n- **Permission**: User authentication required\n- **Bearer Token**: Required in Authorization header\n\n## Request Specification\n\n### Content Type\n```\nmultipart/form-data\n```\n\n### Request Body Parameters\n\n| Parameter | Type | Required | Description | Validation |\n|-----------|------|----------|-------------|------------|\n| `name` | string | Yes | Partner company name | 1-200 characters |\n| `address` | string | No | Company address | - |\n| `ad"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/partner-companies",
+        "route": "/update-infos",
+        "fullPath": "/v1/partner-companies/update-infos",
+        "methodName": "updatePartnerCompany",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-companies/partner-companies.controller.ts",
+        "line": 562
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/partner-companies/update-infos",
+        "filenameEndpoint": "partner-companies-update-infos",
+        "filename": "PATCH-partner-companies-update-infos.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/partner-company-management/PATCH-partner-companies-update-infos.md",
+        "category": "partner-company-management",
+        "content": "# PATCH /v1/partner-companies/update-infos\n\n## Overview\nUpdates partner company information. This endpoint allows modification of company details but explicitly excludes logo and business registration certificate images, which must be updated through separate file upload APIs.\n\n## Endpoint Information\n- **Method**: PATCH\n- **URL**: `/v1/partner-companies/update-infos`\n- **Controller**: `PartnerCompaniesController.updatePartnerCompany`\n- **Authentication**: Required (Bearer Token)\n\n## Authentication & Authorization\n- **Guard**: `HealthStatusCheckGuard`, `JWTUserGuard`, `RoleGuard`\n- **Permission**: Role-based access control\n- **Bearer Token**: Required in Authorization header\n\n### Role Requirements\n- **Contractor**: OWNER, CO_OWNER, MANAGER (hierarchy strength: 0)\n- **PartnerCompany**: OWNER, CO_OWNER, MANAGER (hierarchy strength: 1)\n\n## Request Specification\n\n### Content Type\n```\napplication/json\n```\n\n### Request Body Parameters\n\n| Parameter | Type | Required | Description | Validation"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/partner-company-attendances",
+        "route": "/approve-attendance/:purpose",
+        "fullPath": "/v1/partner-company-attendances/approve-attendance/:purpose",
+        "methodName": "approvePartnerCompanyAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendances/partner-company-attendances.controller.ts",
+        "line": 377
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/partner-company-attendances/approve-attendance/{purpose}",
+        "filenameEndpoint": "partner-company-attendances-approve-attendance-purpose",
+        "filename": "PATCH-partner-company-attendances-approve-attendance-purpose.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/PATCH-partner-company-attendances-approve-attendance-purpose.md",
+        "category": "attendance-management",
+        "content": "# PATCH /v1/partner-company-attendances/approve-attendance/{purpose} - Partner Company Attendance Approval\n\n## 1. Endpoint Overview\n\nThis is the **partner company-specific attendance approval endpoint** that enables partner company management personnel to approve attendance records for their subcontracted workforce. It mirrors the contractor approval workflow but operates within the partner company permission hierarchy and supports complex multi-tier contractor-partner company relationships.\n\n**Primary Use Cases:**\n- Partner company managers approving subcontracted worker attendance\n- Multi-tier approval workflows in complex construction projects\n- First-time partner company worker onboarding approval\n- Cross-organizational attendance approval with contractor oversight\n- Integration with partner company permission profiles and role-based access\n\n## 2. HTTP Method & URL\n\n**Method:** `PATCH`  \n**URL:** `/v1/partner-company-attendances/approve-attendance/{purpose}`  \n**Version:** `v1`  \n*"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/partner-company-attendances",
+        "route": "/approve-attendance/users/:userUUID/:purpose",
+        "fullPath": "/v1/partner-company-attendances/approve-attendance/users/:userUUID/:purpose",
+        "methodName": "approveOnePartnerCompanyAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendances/partner-company-attendances.controller.ts",
+        "line": 667
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/partner-company-attendances/approve-attendance/users/{userUUID}/{purpose}",
+        "filenameEndpoint": "partner-company-attendances-approve-attendance-users-userUUID-purpose",
+        "filename": "PATCH-partner-company-attendances-approve-attendance-users-userUUID-purpose.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/partner-company-management/PATCH-partner-company-attendances-approve-attendance-users-userUUID-purpose.md",
+        "category": "partner-company-management",
+        "content": "# PATCH /v1/partner-company-attendances/approve-attendance/users/{userUUID}/{purpose}\n\n## API Summary\n**Individual Partner Company Attendance Approval API** - Enterprise-grade individual worker attendance approval system with comprehensive document compliance integration, multi-organizational workflow coordination, and advanced safety protocol management across construction sites.\n\n## Business Context\nThis critical enterprise API enables granular individual worker attendance approval workflows within the Korean construction industry's multi-organizational partner company management system. Serving 625,000+ construction workers, it provides sophisticated attendance approval capabilities with integrated document compliance (risk assessment, safety education, TBM documents), FCM notification systems, and comprehensive safety protocol coordination across partner company networks.\n\n## Endpoint Information\n- **URL**: `/v1/partner-company-attendances/approve-attendance/users/{userUUID}/{purpo"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/partner-company-permissions",
+        "route": "/manage/:partnerCompanyUUID",
+        "fullPath": "/v1/partner-company-permissions/manage/:partnerCompanyUUID",
+        "methodName": "managePartnerCompanyPermission",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-permissions/partner-company-permissions.controller.ts",
+        "line": 197
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/partner-company-permissions/manage/{partnerCompanyUUID}",
+        "filenameEndpoint": "partner-company-permissions-manage-partnerCompanyUUID",
+        "filename": "PATCH-partner-company-permissions-manage-partnerCompanyUUID.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/permission-management/PATCH-partner-company-permissions-manage-partnerCompanyUUID.md",
+        "category": "permission-management",
+        "content": "# PATCH /v1/partner-company-permissions/manage/{partnerCompanyUUID}\n\n## 1. Endpoint Overview\n\nThe Partner Company Permission Management API enables comprehensive role-based access control (RBAC) for managing partner company permissions within the HyeonJangTong construction management ecosystem. This endpoint supports hierarchical permission management with cross-organizational authority delegation, allowing both partner company administrators and associated contractor administrators to manage partner company user permissions.\n\n**Key Features:**\n- Multi-organizational permission management (Partner Company + Contractor oversight)\n- Cross-organizational authority validation with contractor delegation capabilities\n- Synchronized TongPlace permission management for multi-site operations\n- Real-time attendance role synchronization across partner company and TongPlace attendances\n- Automatic token refresh for immediate permission updates\n- Viewer role management for attendance aggregation co"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/profiles",
+        "route": "/basic-safety-and-health-training-certificate",
+        "fullPath": "/v1/profiles/basic-safety-and-health-training-certificate",
+        "methodName": "uploadBasicSafetyAndHealthTrainingCertificate",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/profiles/profiles.controller.ts",
+        "line": 452
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/profiles/basic-safety-and-health-training-certificate",
+        "filenameEndpoint": "profiles-basic-safety-and-health-training-certificate",
+        "filename": "POST-profiles-basic-safety-and-health-training-certificate.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/profile-management/POST-profiles-basic-safety-and-health-training-certificate.md",
+        "category": "profile-management",
+        "content": "# POST /v1/profiles/basic-safety-and-health-training-certificate\n\n## 📋 Overview\n**Upload Safety Training Certificates**\n\nThis endpoint allows authenticated users to upload their Basic Safety and Health Training Certificate (기초안전보건교육증), a mandatory safety compliance document required for construction site access in South Korea. The system automatically shares this certificate across all construction sites (TongPlaces) where the user has permission profiles.\n\n- **Method**: `POST`\n- **Path**: `/v1/profiles/basic-safety-and-health-training-certificate`\n- **Content Type**: `multipart/form-data`\n- **Controller**: `ProfilesController.uploadBasicSafetyAndHealthTrainingCertificate`\n\n## 🔒 Authentication & Authorization\n\n### Required Guards\n- `HealthStatusCheckGuard` - System health verification\n- `JWTUserGuard` - JWT token validation\n\n### Authentication Requirements\n- **Bearer Token**: Required in `Authorization` header\n- **Token Type**: Access token with subject `ACCESS_TOKEN`\n- **User Status"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/profiles",
+        "route": "/file-share-other-file-into-tong-place",
+        "fullPath": "/v1/profiles/file-share-other-file-into-tong-place",
+        "methodName": "fileShareOtherFileIntoTongPlace",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/profiles/profiles.controller.ts",
+        "line": 773
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/profiles/file-share-other-file-into-tong-place",
+        "filenameEndpoint": "profiles-file-share-other-file-into-tong-place",
+        "filename": "PATCH-profiles-file-share-other-file-into-tong-place.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/profile-management/PATCH-profiles-file-share-other-file-into-tong-place.md",
+        "category": "profile-management",
+        "content": "# PATCH /v1/profiles/file-share-other-file-into-tong-place\n\n## 📋 Overview\n**Cross-Site File Sharing for Construction Teams**\n\nThis endpoint enables authenticated users to share their personal profile files (OTHER_FILE type) across multiple construction sites (TongPlaces). It's designed for construction teams who need to distribute safety documents, certifications, or other relevant files to multiple job sites efficiently while maintaining proper access control and file quotas.\n\n- **Method**: `PATCH`\n- **Path**: `/v1/profiles/file-share-other-file-into-tong-place`\n- **Content Type**: `application/json`\n- **Controller**: `ProfilesController.fileShareOtherFileIntoTongPlace`\n\n## 🔒 Authentication & Authorization\n\n### Required Guards\n- `HealthStatusCheckGuard` - System health verification  \n- `JWTUserGuard` - JWT token validation\n\n### Authentication Requirements\n- **Bearer Token**: Required in `Authorization` header\n- **Token Type**: Access token with subject `ACCESS_TOKEN`\n- **User Status"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/admins/referral-codes",
+        "route": "/activate/:referralCodeUUID",
+        "fullPath": "/v1/admins/referral-codes/activate/:referralCodeUUID",
+        "methodName": "activateReferralCode",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/referral-codes/admins-referral-codes.controller.ts",
+        "line": 386
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/admins/referral-codes/activate/:referralCodeUUID",
+        "filenameEndpoint": "admins-referral-codes-activate-referralCodeUUID",
+        "filename": "PATCH-admins-referral-codes-activate-referralCodeUUID.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/referral-codes/PATCH-admins-referral-codes-activate-referralCodeUUID.md",
+        "category": "referral-codes",
+        "content": "# PATCH /v1/admins/referral-codes/activate/:referralCodeUUID\n\n⚠️ **Needs Review** - This documentation needs technical review and validation\n\n## 개요\n\n**한국어**: 관리자가 세일즈 매니저의 추천 코드를 활성화하는 API입니다. 폐기된 추천코드를 다시 활성화시켜 사용 가능한 상태로 만들 때 사용합니다.\n\n**English**: Administrative API for activating referral codes for Sales Managers. Used to reactivate discarded referral codes, making them usable again.\n\n## 엔드포인트 정보\n\n- **URL**: `/v1/admins/referral-codes/activate/:referralCodeUUID`\n- **Method**: `PATCH`\n- **Controller**: `AdminsReferralCodesController.activateReferralCode`\n- **Service**: `ReferralCodesService.activateSalesManagerCodeByAdmin`\n\n## 인증 및 권한\n\n- **인증 방식**: Bearer Token (JWT)\n- **필요 권한**: Back Office Admin\n- **가드**: `JWTBackOfficeAdminGuard`\n\n```typescript\n@UseGuards(JWTBackOfficeAdminGuard)\n@ApiBearerAuth('authorization')\n```\n\n## Request\n\n### Headers\n\n```http\nAuthorization: Bearer <JWT_TOKEN>\nContent-Type: application/json\n```\n\n### Path Parameters\n\n| Parameter | Type | Required | Description "
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/teams",
+        "route": "/contractor-team",
+        "fullPath": "/v1/teams/contractor-team",
+        "methodName": "createContractorTeam",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+        "line": 176
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/teams/contractor-team",
+        "filenameEndpoint": "teams-contractor-team",
+        "filename": "POST-teams-contractor-team.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/POST-teams-contractor-team.md",
+        "category": "team-management",
+        "content": "# POST /v1/teams/contractor-team\n\n**Verification Status**: ⚠️ Needs Review\n\n## Overview\n\nThis API endpoint allows authorized users to create teams for contractors. Users with OWNER, CO_OWNER, or MANAGER roles can create custom teams for their contractors to organize workers and manage organizational structure. The endpoint also automatically creates team permissions and permission profiles for the team creator. Teams are limited to a maximum of 15 per contractor.\n\n## Technical Specification\n\n- **Controller**: `TeamsController`\n- **Service Method**: `teamsService.createTeam()`, `contractorTeamsService.createContractorTeam()`\n- **Route**: `POST /v1/teams/contractor-team`\n- **API Version**: v1\n- **Module**: `TeamsModule`\n- **Content Type**: `application/json`\n\n## Request\n\n### Headers\n```\nAuthorization: Bearer {JWT_TOKEN}\nContent-Type: application/json\n```\n\n### Request Body\n\n| Field | Type | Required | Description | Validation |\n|-------|------|----------|-------------|------------|\n| `nam"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/teams",
+        "route": "/partner-company-team",
+        "fullPath": "/v1/teams/partner-company-team",
+        "methodName": "createPartnerCompanyTeam",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+        "line": 284
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/teams/partner-company-team",
+        "filenameEndpoint": "teams-partner-company-team",
+        "filename": "POST-teams-partner-company-team.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/POST-teams-partner-company-team.md",
+        "category": "team-management",
+        "content": "# POST /v1/teams/partner-company-team\n\n**Verification Status**: ⚠️ Needs Review\n\n## Overview\n\nThis API endpoint allows authorized users to create teams for partner companies. Users with OWNER, CO_OWNER, or MANAGER roles can create custom teams for their partner companies to organize workers and manage organizational structure. The endpoint also automatically creates team permissions and permission profiles for the team creator. Teams are limited to a maximum of 15 per partner company.\n\n## Technical Specification\n\n- **Controller**: `TeamsController`\n- **Service Method**: `teamsService.createTeam()`, `partnerCompanyTeamsService.createPartnerCompanyTeam()`\n- **Route**: `POST /v1/teams/partner-company-team`\n- **API Version**: v1\n- **Module**: `TeamsModule`\n- **Content Type**: `application/json`\n\n## Request\n\n### Headers\n```\nAuthorization: Bearer {JWT_TOKEN}\nContent-Type: application/json\n```\n\n### Request Body\n\n| Field | Type | Required | Description | Validation |\n|-------|------|----------"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/teams",
+        "route": "/tong-place-team",
+        "fullPath": "/v1/teams/tong-place-team",
+        "methodName": "createTongPlaceTeam",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+        "line": 399
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/teams/tong-place-team",
+        "filenameEndpoint": "teams-tong-place-team",
+        "filename": "POST-teams-tong-place-team.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/POST-teams-tong-place-team.md",
+        "category": "team-management",
+        "content": "# POST /v1/teams/tong-place-team\n\n**Verification Status**: ⚠️ Needs Review\n\n## Overview\n\nThis API endpoint allows authorized users to create teams for TongPlaces (construction sites). Users with OWNER, CO_OWNER, or MANAGER roles can create custom teams for their TongPlaces to organize workers and manage organizational structure. The endpoint supports file uploads for logo and business registration images, automatically creates team permissions and permission profiles for the team creator, and includes emergency siren validation. Teams are limited to a maximum of 15 per TongPlace.\n\n## Technical Specification\n\n- **Controller**: `TeamsController`\n- **Service Method**: `teamsService.createTeam()`, `tongPlaceTeamsService.createTongPlaceTeam()`\n- **Route**: `POST /v1/teams/tong-place-team`\n- **API Version**: v1\n- **Module**: `TeamsModule`\n- **Content Type**: `multipart/form-data`\n\n## Request\n\n### Headers\n```\nAuthorization: Bearer {JWT_TOKEN}\nContent-Type: multipart/form-data\n```\n\n### Request"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/teams",
+        "route": "/contractor-team",
+        "fullPath": "/v1/teams/contractor-team",
+        "methodName": "updateContractorTeamInfo",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+        "line": 678
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/teams/contractor-team",
+        "filenameEndpoint": "teams-contractor-team",
+        "filename": "PATCH-teams-contractor-team.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/PATCH-teams-contractor-team.md",
+        "category": "team-management",
+        "content": "# PATCH /v1/teams/contractor-team\n\n## 개요\n시공사 팀의 기본 정보(이름)를 수정하는 API입니다. 팀 이름 변경 시 연관된 팀 권한 프로필의 소속 텍스트도 함께 업데이트되어 시스템 전체에서 일관성을 유지합니다. 이 API는 시공사 팀의 소유자나 관리자 권한을 가진 사용자만 사용할 수 있습니다.\n\n## 기본 정보\n- **URL**: `/v1/teams/contractor-team`\n- **Method**: `PATCH`\n- **Authentication**: Required (JWT User Token)\n- **Content-Type**: `application/json`\n\n## 요청\n\n### 헤더\n```http\nAuthorization: Bearer {accessToken}\nContent-Type: application/json\n```\n\n### 요청 본문\n```json\n{\n  \"name\": \"건축1팀\",\n  \"teamUUID\": \"550e8400-e29b-41d4-a716-446655440000\",\n  \"contractorUUID\": \"660f9500-f39c-52e5-b827-557766551111\"\n}\n```\n\n### 요청 필드 설명\n| 필드 | 타입 | 필수 | 제약사항 | 설명 |\n|------|------|------|---------|------|\n| name | string | 필수 | 1-50자 | 변경할 팀 이름 |\n| teamUUID | string | 필수 | UUID v4 | 수정할 팀의 고유 식별자 |\n| contractorUUID | string | 필수 | UUID v4 | 팀이 소속된 시공사의 고유 식별자 |\n\n## 응답\n\n### 성공 응답 (200 OK)\n```json\n{\n  \"team\": {\n    \"uuid\": \"550e8400-e29b-41d4-a716-446655440000\",\n    \"name\": \"건축1팀\",\n    \"ownerUUID\": \"770g0600-g40d-63f6-c938-668"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/teams",
+        "route": "/partner-company-team",
+        "fullPath": "/v1/teams/partner-company-team",
+        "methodName": "updatePartnerCompanyTeamInfo",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+        "line": 752
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/teams/partner-company-team",
+        "filenameEndpoint": "teams-partner-company-team",
+        "filename": "PATCH-teams-partner-company-team.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/PATCH-teams-partner-company-team.md",
+        "category": "team-management",
+        "content": "# PATCH /v1/teams/partner-company-team\n\n## 개요\n협력사 팀의 기본 정보(이름)를 수정하는 API입니다. 팀 이름 변경 시 연관된 팀 권한 프로필의 소속 텍스트도 함께 업데이트되어 시스템 전체에서 일관성을 유지합니다. 이 API는 협력사 팀의 소유자나 관리자 권한을 가진 사용자만 사용할 수 있습니다.\n\n## 기본 정보\n- **URL**: `/v1/teams/partner-company-team`\n- **Method**: `PATCH`\n- **Authentication**: Required (JWT User Token)\n- **Content-Type**: `application/json`\n\n## 요청\n\n### 헤더\n```http\nAuthorization: Bearer {accessToken}\nContent-Type: application/json\n```\n\n### 요청 본문\n```json\n{\n  \"name\": \"안전관리팀\",\n  \"teamUUID\": \"550e8400-e29b-41d4-a716-446655440000\",\n  \"partnerCompanyUUID\": \"660f9500-f39c-52e5-b827-557766551111\"\n}\n```\n\n### 요청 필드 설명\n| 필드 | 타입 | 필수 | 제약사항 | 설명 |\n|------|------|------|---------|------|\n| name | string | 필수 | 1-50자 | 변경할 팀 이름 |\n| teamUUID | string | 필수 | UUID v4 | 수정할 팀의 고유 식별자 |\n| partnerCompanyUUID | string | 필수 | UUID v4 | 팀이 소속된 협력사의 고유 식별자 |\n\n## 응답\n\n### 성공 응답 (200 OK)\n```json\n{\n  \"team\": {\n    \"uuid\": \"550e8400-e29b-41d4-a716-446655440000\",\n    \"name\": \"안전관리팀\",\n    \"ownerUUID\": \"770g060"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/teams",
+        "route": "/tong-place-team",
+        "fullPath": "/v1/teams/tong-place-team",
+        "methodName": "updateTongPlaceTeamInfo",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/teams/teams.controller.ts",
+        "line": 826
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/teams/tong-place-team",
+        "filenameEndpoint": "teams-tong-place-team",
+        "filename": "PATCH-teams-tong-place-team.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/team-management/PATCH-teams-tong-place-team.md",
+        "category": "team-management",
+        "content": "# PATCH /v1/teams/tong-place-team\n\n## 개요\n현장(TongPlace) 팀의 기본 정보(이름)를 수정하는 API입니다. 팀 이름 변경 시 연관된 팀 권한 프로필의 소속 텍스트도 함께 업데이트되어 시스템 전체에서 일관성을 유지합니다. 현장 팀은 비상 상황 관리 기능이 포함되어 있어 EmergencySirenGuard가 적용됩니다.\n\n## 기본 정보\n- **URL**: `/v1/teams/tong-place-team`\n- **Method**: `PATCH`\n- **Authentication**: Required (JWT User Token)\n- **Content-Type**: `application/json`\n\n## 요청\n\n### 헤더\n```http\nAuthorization: Bearer {accessToken}\nContent-Type: application/json\n```\n\n### 요청 본문\n```json\n{\n  \"name\": \"현장관리팀\",\n  \"teamUUID\": \"550e8400-e29b-41d4-a716-446655440000\",\n  \"tongPlaceUUID\": \"660f9500-f39c-52e5-b827-557766551111\"\n}\n```\n\n### 요청 필드 설명\n| 필드 | 타입 | 필수 | 제약사항 | 설명 |\n|------|------|------|---------|------|\n| name | string | 필수 | 1-50자 | 변경할 팀 이름 |\n| teamUUID | string | 필수 | UUID v4 | 수정할 팀의 고유 식별자 |\n| tongPlaceUUID | string | 필수 | UUID v4 | 팀이 소속된 현장의 고유 식별자 |\n\n## 응답\n\n### 성공 응답 (200 OK)\n```json\n{\n  \"team\": {\n    \"uuid\": \"550e8400-e29b-41d4-a716-446655440000\",\n    \"name\": \"현장관리팀\",\n    \"ownerUUID\": \"770g0600-g"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/tong-place-attendances",
+        "route": "/",
+        "fullPath": "/v1/tong-place-attendances/",
+        "methodName": "createTongPlaceAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "line": 408
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/tong-place-attendances/",
+        "filenameEndpoint": "tong-place-attendances-core-attendance-creation",
+        "filename": "POST-tong-place-attendances-core-attendance-creation.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/POST-tong-place-attendances-core-attendance-creation.md",
+        "category": "attendance-management",
+        "content": "# POST /v1/tong-place-attendances/ - Core Attendance Creation\n\n## 1. Endpoint Overview\n\nThis is the **core attendance creation endpoint** that enables workers to check-in at construction sites (TongPlaces) in the HyeonJangTong platform. It supports multi-tenant attendance tracking with QR-based systems, timezone-aware processing, and complex approval workflows based on contractor/partner company hierarchies.\n\n**Primary Use Cases:**\n- Standard attendance check-in for construction workers\n- QR code-based attendance for approved workers\n- Multi-company attendance tracking (contractors, partner companies, direct site workers)\n- Emergency siren integration for real-time safety monitoring\n- Attendance history tracking with approval workflows\n\n## 2. HTTP Method & URL\n\n**Method:** `POST`  \n**URL:** `/v1/tong-place-attendances/`  \n**Version:** `v1`  \n**Controller:** `TongPlaceAttendancesController`\n\n## 3. Authentication & Authorization\n\n**Authentication Required:** Yes  \n**Guard Stack:**\n- `Hea"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/tong-place-attendances",
+        "route": "/approve-attendance/:purpose",
+        "fullPath": "/v1/tong-place-attendances/approve-attendance/:purpose",
+        "methodName": "approveTongPlaceAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "line": 2730
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/tong-place-attendances/approve-attendance/{purpose}",
+        "filenameEndpoint": "tong-place-attendances-approve-attendance",
+        "filename": "PATCH-tong-place-attendances-approve-attendance.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/attendance-management/PATCH-tong-place-attendances-approve-attendance.md",
+        "category": "attendance-management",
+        "content": "# PATCH /v1/tong-place-attendances/approve-attendance/{purpose}\n\n## 개요\n현장 관리자가 작업자의 출근 신청을 승인 또는 거부하는 API입니다. 중대재해처벌법에 따른 현장 출입 통제 및 안전관리를 위한 핵심 관리 기능으로, 미승인 출근자의 현장 접근을 제한하고 승인된 인원만 작업에 투입되도록 보장합니다.\n\n## 비즈니스 로직\n1. **권한 기반 승인**: 현장 관리자, 시공사 관리자, 협력업체 관리자만 승인 권한\n2. **계층적 승인 체계**: 역할별 승인 권한 강도 차등 적용\n3. **실시간 상태 업데이트**: 승인/거부 시 즉시 현장 현황 업데이트\n4. **알림 시스템**: 승인 결과를 작업자에게 실시간 푸시 알림\n5. **안전관리 연계**: 승인 시 안전교육 이수 여부 재확인\n6. **출근 통계 갱신**: 승인된 출근자 수 기준으로 현장 통계 업데이트\n7. **감사 로그**: 모든 승인/거부 결정에 대한 상세 이력 기록\n\n## 데이터 플로우\n```\nPATCH /v1/tong-place-attendances/approve-attendance/{purpose}\n ↓\n[JWT 인증: JWTUserGuard]\n ↓\n[역할 기반 권한 확인: RoleGuard]\n ├─ TongPlace 관리 권한 확인\n ├─ Contractor 관리 권한 확인  \n ├─ PartnerCompany 관리 권한 확인\n └─ 계층적 권한 강도 검증\n ↓\nTongPlaceAttendancesController.approveTongPlaceAttendance()\n ↓\n[트랜잭션 시작]\n ├─ 1. 출근 기록 조회 및 검증\n │   ├─ TongPlaceAttendance 존재 여부 확인\n │   ├─ 이미 승인된 출근인지 확인\n │   ├─ 승인 권한 보유자인지 확인\n │   └─ 승인 가능한 상태인지 검증\n ├─ 2. 승인 처리 (purpose: APPROVE)\n │   ├─ attendanceApproved = true 설정\n │   "
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/tong-place-attendances",
+        "route": "/affiliation-change-attendance/:beforeTongPlaceUUID",
+        "fullPath": "/v1/tong-place-attendances/affiliation-change-attendance/:beforeTongPlaceUUID",
+        "methodName": "createModifyTongPlaceAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "line": 3614
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/tong-place-attendances/affiliation-change-attendance/{beforeTongPlaceUUID}",
+        "filenameEndpoint": "tong-place-attendances-affiliation-change-attendance-beforeTongPlaceUUID",
+        "filename": "POST-tong-place-attendances-affiliation-change-attendance-beforeTongPlaceUUID.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/workforce-mobility/POST-tong-place-attendances-affiliation-change-attendance-beforeTongPlaceUUID.md",
+        "category": "workforce-mobility",
+        "content": "# POST /v1/tong-place-attendances/affiliation-change-attendance/{beforeTongPlaceUUID} - Worker Affiliation Transfer Attendance\n\n## 1. Endpoint Overview\n\nThis is a **critical workforce mobility management endpoint** that enables seamless construction worker transitions between construction sites while maintaining attendance continuity and organizational integrity. It manages complex multi-step processes including attendance record cleanup, organizational transfer workflows, system queue management, and new attendance initialization across contractor and partner company boundaries.\n\n**Primary Use Cases:**\n- Construction worker inter-site mobility management and coordination\n- Real-time organizational affiliation changes with attendance continuity\n- Multi-organizational workforce transfer workflows with compliance tracking\n- Construction project workforce reallocation and resource optimization\n- Cross-site worker deployment with attendance audit trail maintenance\n- Emergency workforce red"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/tong-place-permission-profiles",
+        "route": "/:tongPlacePermissionProfileUUID",
+        "fullPath": "/v1/tong-place-permission-profiles/:tongPlacePermissionProfileUUID",
+        "methodName": "updateTongPlacePermissionProfile",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permission-profiles/tong-place-permission-profiles.controller.ts",
+        "line": 655
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/tong-place-permission-profiles/:tongPlacePermissionProfileUUID",
+        "filenameEndpoint": "tong-place-permission-profiles-tongPlacePermissionProfileUUID",
+        "filename": "PATCH-tong-place-permission-profiles-tongPlacePermissionProfileUUID.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/permission-management/PATCH-tong-place-permission-profiles-tongPlacePermissionProfileUUID.md",
+        "category": "permission-management",
+        "content": "# PATCH /v1/tong-place-permission-profiles/:tongPlacePermissionProfileUUID\n\n## Overview\nUpdates TongPlace permission profiles with comprehensive profile data synchronization capabilities across organizational boundaries. This endpoint enables both individual profile updates and cross-organizational data consistency maintenance between TongPlace, contractor, and partner company profiles.\n\n**Priority**: MEDIUM  \n**HTTP Method**: PATCH  \n**Route**: `/v1/tong-place-permission-profiles/:tongPlacePermissionProfileUUID`  \n**Content-Type**: `multipart/form-data`\n\n## Purpose\nThis endpoint serves dual purposes:\n1. **Direct Profile Updates**: Update individual TongPlace permission profile attributes\n2. **Cross-Organizational Synchronization**: Maintain consistency between organizational profiles during updates\n\n## Authentication & Authorization\n\n### Required Guards\n- `HealthStatusCheckGuard` - System health verification\n- `JWTUserGuard` - JWT token authentication\n- `EmergencySirenGuard` - Emergen"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/tong-place-permission-profiles",
+        "route": "/tong-place-file/:tongPlacePermissionProfileUUID",
+        "fullPath": "/v1/tong-place-permission-profiles/tong-place-file/:tongPlacePermissionProfileUUID",
+        "methodName": "uploadTongPlacePermissionProfileFile",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permission-profiles/tong-place-permission-profiles.controller.ts",
+        "line": 948
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/tong-place-permission-profiles/tong-place-file/:tongPlacePermissionProfileUUID",
+        "filenameEndpoint": "tong-place-permission-profiles-tong-place-file-tongPlacePermissionProfileUUID",
+        "filename": "POST-tong-place-permission-profiles-tong-place-file-tongPlacePermissionProfileUUID.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-place-permissions/POST-tong-place-permission-profiles-tong-place-file-tongPlacePermissionProfileUUID.md",
+        "category": "tong-place-permissions",
+        "content": "# POST /v1/tong-place-permission-profiles/tong-place-file/:tongPlacePermissionProfileUUID\n\n## 📋 Overview\n**Upload Construction Site Safety Documents**\n\nThis endpoint allows construction workers to upload mandatory safety compliance documents directly to their construction site (TongPlace) permission profile. It handles the complete workflow of safety document registration, including file upload to S3, agreement form processing, and automatic compliance tracking integration.\n\n- **Method**: `POST`\n- **Path**: `/v1/tong-place-permission-profiles/tong-place-file/:tongPlacePermissionProfileUUID`\n- **Content Type**: `multipart/form-data`\n- **Controller**: `TongPlacePermissionProfilesController.uploadTongPlacePermissionProfileFile`\n\n## 🔒 Authentication & Authorization\n\n### Required Guards\n- `HealthStatusCheckGuard` - System health verification\n- `JWTUserGuard` - JWT token validation\n- `EmergencySirenGuard` - Emergency response state validation\n\n### Authentication Requirements\n- **Bearer Tok"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/tong-place-permissions",
+        "route": "/manage/:tongPlaceUUID",
+        "fullPath": "/v1/tong-place-permissions/manage/:tongPlaceUUID",
+        "methodName": "manageTongPlacePermission",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-permissions/tong-place-permissions.controller.ts",
+        "line": 178
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/tong-place-permissions/manage/{tongPlaceUUID}",
+        "filenameEndpoint": "tong-place-permissions-manage-tongPlaceUUID",
+        "filename": "PATCH-tong-place-permissions-manage-tongPlaceUUID.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/permission-management/PATCH-tong-place-permissions-manage-tongPlaceUUID.md",
+        "category": "permission-management",
+        "content": "# PATCH /v1/tong-place-permissions/manage/{tongPlaceUUID}\n\n## Overview\n**Endpoint**: `PATCH /v1/tong-place-permissions/manage/{tongPlaceUUID}`  \n**Method**: PATCH  \n**Authentication**: Required (JWT User Token)  \n**Authorization**: Multi-level role-based access control with hierarchical permissions\n\n## Description\nManages and updates user permissions within a specific TongPlace (construction site). This endpoint provides comprehensive permission management capabilities for multi-organizational construction projects, supporting complex hierarchical permission structures where contractors, partner companies, and site-specific roles interact. Essential for maintaining secure access control across Korean construction sites.\n\n## Path Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| `tongPlaceUUID` | string | Yes | Unique identifier of the TongPlace (construction site) |\n\n## Headers\n| Header | Type | Required | Description |\n|--------|-"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/tong-places",
+        "route": "/",
+        "fullPath": "/v1/tong-places/",
+        "methodName": "createTongPlace",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+        "line": 356
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/tong-places/",
+        "filenameEndpoint": "create",
+        "filename": "POST-create.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/POST-create.md",
+        "category": "tong-places",
+        "content": "# POST /v1/tong-places/ - Construction Site Creation\n\n## Overview\n\nCreates a new construction site (TongPlace) with comprehensive configuration including contractor relationships, business registration, location data, construction timeline, and file uploads. This is a core operation that establishes the foundation for construction project management within the Korean construction industry ecosystem.\n\n**Key Features:**\n- Dual database operations (MySQL + MongoDB for geospatial data)\n- File upload support for site images and business registration documents\n- Automatic contractor creation or association\n- Default risk assessment category creation\n- Comprehensive validation and business rule enforcement\n- Queue-based initialization workflow\n\n**Business Context:**\n- Supports three site types: Initial Contractor, Existing Contractor, or Independent Site\n- Integrates with Korean business registration requirements\n- Implements construction site lifecycle management\n- Provides foundation for wo"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/tong-places",
+        "route": "/create-tong-place-transaction",
+        "fullPath": "/v1/tong-places/create-tong-place-transaction",
+        "methodName": "createTongPlacesTransaction",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+        "line": 880
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/tong-places/create-tong-place-transaction",
+        "filenameEndpoint": "create-tong-place-transaction",
+        "filename": "POST-create-tong-place-transaction.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/POST-create-tong-place-transaction.md",
+        "category": "tong-places",
+        "content": "# POST /v1/tong-places/create-tong-place-transaction - Construction Site Creation Transaction\n\n## Overview\n\nCreates a construction site creation transaction for approval workflow. This endpoint differs from direct site creation by establishing a request/approval process where the construction site creation parameters are stored as a transaction record that requires approval before the actual site is created.\n\n**Key Features:**\n- Transaction-based approval workflow for site creation\n- Dual contractor handling (initial vs existing contractor scenarios)\n- File upload support with transaction-linked storage\n- Permission validation and automatic role assignment\n- Background job integration for contractor initialization\n- Comprehensive audit trail for approval process\n\n**Business Context:**\n- Part of Korean construction industry approval workflow\n- Enables controlled construction site creation process\n- Supports enterprise approval chains and compliance\n- Provides transaction history for reg"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/tong-places",
+        "route": "/back-office/admins/tong-places/allow-states",
+        "fullPath": "/v1/tong-places/back-office/admins/tong-places/allow-states",
+        "methodName": "changeTongPlaceAllowState",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+        "line": 1401
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/tong-places/back-office/admins/tong-places/allow-states",
+        "filenameEndpoint": "back-office-admins-tong-places-allow-states",
+        "filename": "PATCH-back-office-admins-tong-places-allow-states.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/PATCH-back-office-admins-tong-places-allow-states.md",
+        "category": "tong-places",
+        "content": "# PATCH /v1/tong-places/back-office/admins/tong-places/allow-states - Admin TongPlace Approval Management\n\n## Overview\n\nAdministrative endpoint for back-office admins to approve or reject TongPlace creation requests and associated contractor permissions. This endpoint is central to the construction site approval workflow, handling both initial contractor sites and independent sites with comprehensive permission management.\n\n**Key Features:**\n- Dual entity approval (contractor and TongPlace) or TongPlace-only approval\n- Permission state management with ALLOWED/DISALLOWED/REQUESTED states\n- Owner permission synchronization and validation\n- Automatic TongPlace state management and queue job scheduling\n- Transaction-based consistency across multiple entity updates\n- Integration with background job system for site lifecycle management\n\n**Business Context:**\n- Essential for Korean construction industry compliance and approval workflows\n- Enables administrative oversight of construction site "
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/tong-places",
+        "route": "/back-office/admins/tong-places/operation-states",
+        "fullPath": "/v1/tong-places/back-office/admins/tong-places/operation-states",
+        "methodName": "changeTongPlaceOperationState",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+        "line": 1608
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/tong-places/back-office/admins/tong-places/operation-states",
+        "filenameEndpoint": "tong-places-back-office-admins-operation-states",
+        "filename": "PATCH-tong-places-back-office-admins-operation-states.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/administrative-system/PATCH-tong-places-back-office-admins-operation-states.md",
+        "category": "administrative-system",
+        "content": "# PATCH /v1/tong-places/back-office/admins/tong-places/operation-states\n\n## 1. Administrative System Overview\n\n**Enterprise Construction Site Operation State Management System**\n\nThis endpoint serves as a critical administrative system component for managing construction site operational states and construction duration schedules within the HongTong platform. It provides back-office administrators with comprehensive control over construction site lifecycle management, including operational state transitions, construction timeline modifications, and automated workflow orchestration.\n\nThe system implements enterprise-grade construction project management patterns including state machine automation, job queue management, and compliance-driven operational controls for the construction industry's complex regulatory requirements.\n\n## 2. HTTP Method & URL\n\n**PATCH** `/v1/tong-places/back-office/admins/tong-places/operation-states`\n\n**Base URL**: `https://api.hyeonjang-tong.com`  \n**Full URL**"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/tong-places",
+        "route": "/business-number-duplicate-check",
+        "fullPath": "/v1/tong-places/business-number-duplicate-check",
+        "methodName": "businessNumberDuplicateCheck",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+        "line": 1688
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/tong-places/business-number-duplicate-check",
+        "filenameEndpoint": "business-number-duplicate-check",
+        "filename": "PATCH-business-number-duplicate-check.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/PATCH-business-number-duplicate-check.md",
+        "category": "tong-places",
+        "content": "# PATCH /v1/tong-places/business-number-duplicate-check - Business Registration Number Validation\n\n## Overview\n\nValidates whether a business registration number is already in use by an existing contractor in the system. This endpoint is essential for preventing duplicate contractor registration and ensuring data integrity during TongPlace creation workflows.\n\n**Key Features:**\n- Business registration number format validation\n- Real-time duplicate checking against existing contractors\n- Simple boolean-style response for integration with forms\n- No authentication required for validation (public utility endpoint)\n- Fast response optimized for form validation workflows\n\n**Business Context:**\n- Essential for Korean construction industry compliance (unique business registration requirements)\n- Prevents duplicate contractor creation during site setup\n- Supports data quality and regulatory compliance\n- Integrates with contractor onboarding and verification processes\n- Enables real-time form va"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/tong-places",
+        "route": "/tong-place-number-duplicate-check",
+        "fullPath": "/v1/tong-places/tong-place-number-duplicate-check",
+        "methodName": "tongPlaceNumberDuplicateCheck",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+        "line": 1720
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/tong-places/tong-place-number-duplicate-check",
+        "filenameEndpoint": "tong-place-number-duplicate-check",
+        "filename": "PATCH-tong-place-number-duplicate-check.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tong-places/PATCH-tong-place-number-duplicate-check.md",
+        "category": "tong-places",
+        "content": "# PATCH /v1/tong-places/tong-place-number-duplicate-check - TongPlace Phone Number Validation\n\n## Overview\n\nValidates whether a phone/fax number is already in use by an existing construction site (TongPlace) in the system. This endpoint prevents duplicate phone number registration and ensures unique contact information for each construction site.\n\n**Key Features:**\n- Phone number uniqueness validation across all TongPlaces\n- Real-time duplicate checking for form validation\n- Simple boolean-style response for UI integration\n- No authentication required (public utility endpoint)\n- Optimized for responsive form validation workflows\n\n**Business Context:**\n- Ensures unique contact numbers for construction sites\n- Supports site identification and communication requirements\n- Prevents confusion in emergency and business communications\n- Maintains data quality across construction site registry\n- Integrates with site creation and management workflows\n\n## Technical Specification\n\n**Endpoint:** `"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/tong-places",
+        "route": "/manage/:tongPlaceUUID/info",
+        "fullPath": "/v1/tong-places/manage/:tongPlaceUUID/info",
+        "methodName": "modifyDefaultTongPlaceInformation",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-places/tong-places.controller.ts",
+        "line": 2259
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/tong-places/manage/{tongPlaceUUID}/info",
+        "filenameEndpoint": "tong-places-tongPlaceUUID-info",
+        "filename": "PATCH-tong-places-tongPlaceUUID-info.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/tongplace-management/PATCH-tong-places-tongPlaceUUID-info.md",
+        "category": "tongplace-management",
+        "content": "# PATCH /v1/tong-places/manage/{tongPlaceUUID}/info - TongPlace Information Update\n\n## Overview\n\nUpdates comprehensive information for an existing TongPlace (construction site). This endpoint provides full control over TongPlace metadata, construction details, business registration information, location data, and associated contractor information. Supports both partial updates and file uploads for images and business registration certificates.\n\n**Key Features:**\n- Comprehensive TongPlace metadata update\n- File upload support (site images, business registration certificates)\n- Location and construction timeline management\n- Contractor association updates\n- Business registration and DUNS number management\n- Construction type and amount specification\n- System leave configuration\n- Site operation state control\n\n**Business Context:**\n- Essential for TongPlace lifecycle management\n- Supports business registration compliance\n- Enables construction project timeline updates\n- Facilitates contra"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/create-temporary-access-token",
+        "fullPath": "/v1/users/create-temporary-access-token",
+        "methodName": "createTemporaryAccessToken",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 304
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/users/create-temporary-access-token",
+        "filenameEndpoint": "users-create-temporary-access-token",
+        "filename": "POST-users-create-temporary-access-token.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-create-temporary-access-token.md",
+        "category": "user-management",
+        "content": "# POST /v1/users/create-temporary-access-token\n\n## 개요\n회원가입 과정에서 S3 파일 업로드(프로필 이미지, 서명 이미지) 작업을 위한 10분 유효 임시 JWT 토큰을 발급하는 긴급 액세스 API입니다. 이 API는 회원가입 진행 중인 사용자가 파일 업로드 등의 민감한 작업을 수행할 수 있도록 제한된 권한의 임시 토큰을 제공합니다.\n\n## 비즈니스 로직\n1. **회원가입 전용**: 가입 완료 후 `state`가 `SIGNATURE_INITIALIZED_AND_COMPLETED`인 사용자는 사용 불가\n2. **제한된 권한**: 빈 권한 객체로 구성되어 파일 업로드 등 특정 작업에만 사용 가능\n3. **단기 유효성**: 10분 유효로 보안 위험 최소화\n4. **전화번호 기반 검증**: 기존 사용자 정보를 전화번호로 검색하여 토큰 발급\n5. **S3 업로드 지원**: 유저 서명 초기화, 프로필 이미지 업로드 등에 활용\n\n## 데이터 플로우\n```\nPOST /v1/users/create-temporary-access-token\n ↓\nUsersController.createTemporaryAccessToken()\n ↓\nUsersService.createTemporaryAccessToken() [트랜잭션 내 실행]\n ├─ 1. 전화번호로 사용자 검색 (User Entity)\n ├─ 2. 사용자 존재 여부 검증 (NOT_FOUND 예외 처리)\n ├─ 3. 프로필 정보 포함하여 사용자 정보 조회\n ├─ 4. 빈 권한 객체 구성 (Contractor, PartnerCompany, TongPlace, Team)\n ├─ 5. JWT 임시 토큰 생성 (10분 유효)\n └─ 6. 임시 토큰 반환\n```\n\n## Request\n\n### Method & Path\n- **Method**: `POST`\n- **Path**: `/v1/users/create-temporary-access-token`\n- **Authentication**: None (Pub"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/back-office/admins/create-account",
+        "fullPath": "/v1/users/back-office/admins/create-account",
+        "methodName": "createRemoAdminAccount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 316
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/users/back-office/admins/create-account",
+        "filenameEndpoint": "users-back-office-admins-create-account-comprehensive",
+        "filename": "POST-users-back-office-admins-create-account-comprehensive.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-back-office-admins-create-account-comprehensive.md",
+        "category": "user-management",
+        "content": "# POST /users/back-office/admins/create-account\n\n## 개요\n백오피스용 관리자 계정을 생성하는 API입니다. 핸드폰 번호로만 가입되며, 추후 앱 사용 승인 및 비밀번호 설정이 필요합니다. 이 API는 시스템 관리자만이 호출할 수 있는 고위험 작업으로, 강력한 인증과 권한 검증을 수행합니다.\n\n## 기본 정보\n- **HTTP Method**: POST\n- **Endpoint**: `/v1/users/back-office/admins/create-account`\n- **Content-Type**: `application/json`\n- **인증**: 필요 (Internal Auth Guard)\n- **권한**: 시스템 관리자 전용\n\n## Request Headers\n\n```\nAuthorization: Bearer {GUARD_IGNORE_KEY}\nContent-Type: application/json\n```\n\n## Request Body\n\n### CreateBackOfficeAdminAccountDto\n\n```typescript\ninterface CreateBackOfficeAdminAccountDto {\n  locale: string;              // 핸드폰 지역 코드\n  phone: string;               // 전화번호 (ID로 사용)\n  adminSecretKey: string;      // 관리자 계정 생성용 암호키\n}\n```\n\n### Request Body Fields\n\n#### locale\n- **Type**: `string`\n- **Required**: `true`\n- **Enum**: Mobile phone locale codes\n- **Description**: 핸드폰 지역 코드\n- **Example**: `\"ko-KR\"`\n- **Available Values**: \n  ```\n  'am-Am', 'ar-AE', 'ar-BH', 'ar-DZ', 'ar-EG', 'ar-IQ', \n  "
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/back-office/admins/sales-managers/create-account",
+        "fullPath": "/v1/users/back-office/admins/sales-managers/create-account",
+        "methodName": "createRemoSalesManagerAccount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 405
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/users/back-office/admins/sales-managers/create-account",
+        "filenameEndpoint": "users-back-office-admins-sales-managers-create-account",
+        "filename": "POST-users-back-office-admins-sales-managers-create-account.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-back-office-admins-sales-managers-create-account.md",
+        "category": "user-management",
+        "content": "# POST /v1/users/back-office/admins/sales-managers/create-account\n\n## 1. Endpoint Overview\nCreates a new sales manager account in the HongTong back-office system. Sales managers have specialized access for managing construction project sales, client relationships, and partnership operations. This endpoint requires back-office admin authentication and creates a fully functional sales manager account with complete profile information and immediate access capabilities.\n\n**Primary Purpose**: Create new sales manager accounts for construction project sales and partnership management with comprehensive profile setup.\n\n## 2. HTTP Method & URL\n```\nPOST /v1/users/back-office/admins/sales-managers/create-account\n```\n\n**Base URL**: `https://api.example.com/v1`\n**Full URL**: `https://api.example.com/v1/users/back-office/admins/sales-managers/create-account`\n\n## 3. Authentication & Authorization\n\n**Authentication Required**: Yes  \n**Authorization Guard**: `JWTBackOfficeAdminGuard`  \n**Bearer Token*"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/back-office/admins/sign-in",
+        "fullPath": "/v1/users/back-office/admins/sign-in",
+        "methodName": "signInRemoAdminAccount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 511
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/users/back-office/admins/sign-in",
+        "filenameEndpoint": "users-back-office-admins-sign-in",
+        "filename": "POST-users-back-office-admins-sign-in.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-back-office-admins-sign-in.md",
+        "category": "user-management",
+        "content": "# POST /v1/users/back-office/admins/sign-in\n\n## 개요\nHyeonJangTong 백오피스 시스템의 관리자(Admin) 인증 API입니다. 리모 프로젝트 최고 관리자 계정의 로그인을 처리하며, 전체 시스템의 관리 권한을 가진 루트 관리자 전용 엔드포인트입니다.\n\n## 비즈니스 로직\n1. **최고 관리자 인증**: 시스템에 단 하나만 존재하는 루트 관리자 계정 인증\n2. **백오피스 전용 접근**: 일반 사용자와 완전히 분리된 관리자 인증 체계\n3. **강화된 보안**: 관리자용 JWT 토큰 발급 및 별도 권한 체계 적용\n4. **감사 로그**: 모든 관리자 로그인 이력을 상세 기록\n5. **시스템 관리**: 사용자 관리, 현장 관리, 결제 관리, 시스템 설정 등 전체 권한\n\n## 데이터 플로우\n```\nPOST /v1/users/back-office/admins/sign-in\n ↓\nUsersController.signInRemoAdminAccount()\n ↓\nUsersService.signInBackOfficeAdminAccount(body, false)\n ↓\n[관리자 인증 프로세스]\n ├─ 1. 관리자 계정 검증\n │   ├─ phone 기반 사용자 검색\n │   ├─ isAdmin = true 확인\n │   └─ adminRole = 'ADMIN' 확인\n ├─ 2. 비밀번호 검증\n │   ├─ 관리자 전용 비밀번호 정책 적용\n │   └─ 실패 시도 횟수 추적\n ├─ 3. 계정 상태 검증\n │   ├─ USER_STATE.ACTIVE 확인\n │   └─ 계정 잠금 상태 확인\n ├─ 4. 관리자 JWT 토큰 생성\n │   ├─ AccessToken (ADMIN 권한 포함)\n │   └─ RefreshToken (관리자 전용)\n ├─ 5. 관리자 프로필 조회\n │   └─ AdminProfile Entity 포함 반환\n ├─ 6. 감사 로그 기록\n │   ├─ 로그인 시간 기록\n │   ├─ IP 주소 기록\n │   └─ Use"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/back-office/sales-managers/sign-in",
+        "fullPath": "/v1/users/back-office/sales-managers/sign-in",
+        "methodName": "signInRemoSalesManagerAccount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 554
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/users/back-office/sales-managers/sign-in",
+        "filenameEndpoint": "users-back-office-sales-managers-sign-in-comprehensive",
+        "filename": "POST-users-back-office-sales-managers-sign-in-comprehensive.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-back-office-sales-managers-sign-in-comprehensive.md",
+        "category": "user-management",
+        "content": "# POST /users/back-office/sales-managers/sign-in\n\n## 개요\n백오피스 시스템에서 세일즈 매니저가 로그인할 때 사용하는 API입니다. 전화번호와 비밀번호를 통해 인증하며, 성공 시 액세스 토큰과 리프레시 토큰을 반환합니다. 디바이스 토큰을 포함하여 푸시 알림을 위한 정보도 함께 등록합니다.\n\n## 기본 정보\n- **HTTP Method**: POST\n- **Endpoint**: `/v1/users/back-office/sales-managers/sign-in`\n- **Content-Type**: `application/json`\n- **인증**: 불필요 (로그인 API)\n\n## Request Body\n\n### SignInBackOfficeAdminDto\n\n```typescript\ninterface SignInBackOfficeAdminDto {\n  phone: string;                    // 전화번호 (ID로 사용)\n  password: string;                 // 비밀번호\n  deviceToken?: string;            // Android 디바이스 토큰\n  appleDeviceToken?: string;       // Apple 디바이스 토큰  \n  webDeviceToken?: string;         // Web 디바이스 토큰\n}\n```\n\n### Request Body Fields\n\n#### phone\n- **Type**: `string`\n- **Required**: `true`\n- **Description**: 세일즈 매니저의 전화번호 (로그인 ID로 사용)\n- **Example**: `\"01012345678\"`\n- **Format**: 숫자만, '-' 없이 입력\n\n#### password\n- **Type**: `string`\n- **Required**: `true`\n- **Description**: 리모 프로젝트 관리자로부터 받은 비밀번호\n- **Vali"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/users",
+        "route": "/back-office/admins/:salesManagerUUID/sales-managers/profiles",
+        "fullPath": "/v1/users/back-office/admins/:salesManagerUUID/sales-managers/profiles",
+        "methodName": "updateSalesManagerProfileByAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 689
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/users/back-office/admins/:salesManagerUUID/sales-managers/profiles",
+        "filenameEndpoint": "back-office-admins-salesManagerUUID-sales-managers-profiles",
+        "filename": "PATCH-back-office-admins-salesManagerUUID-sales-managers-profiles.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-back-office-admins-salesManagerUUID-sales-managers-profiles.md",
+        "category": "user-management",
+        "content": "# PATCH /users/back-office/admins/:salesManagerUUID/sales-managers/profiles\n\nUpdate sales manager profile information by admin.\n\n## Summary\nAllows back-office administrators to update sales manager profile information including personal details, contact information, and company information. This endpoint provides full administrative control over sales manager profiles.\n\n## HTTP Method and URL\n```\nPATCH /users/back-office/admins/:salesManagerUUID/sales-managers/profiles\n```\n\n## Authentication\n**Required**: Sales Manager Authentication\n- **Guard**: `JWTSalesManagerGuard`\n- **Token Type**: Sales manager access token\n- **Header**: `Authorization: Bearer <sales_manager_token>`\n\n## Request Parameters\n\n### Path Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| `salesManagerUUID` | string | Yes | UUID of the sales manager to update |\n\n### Headers\n| Header | Type | Required | Description |\n|--------|------|----------|-------------|\n| `Autho"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/users",
+        "route": "/back-office/sales-managers/profiles",
+        "fullPath": "/v1/users/back-office/sales-managers/profiles",
+        "methodName": "updateSalesManagerProfileByRequesterUUID",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 837
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/users/back-office/sales-managers/profiles",
+        "filenameEndpoint": "back-office-sales-managers-profiles",
+        "filename": "PATCH-back-office-sales-managers-profiles.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-back-office-sales-managers-profiles.md",
+        "category": "user-management",
+        "content": "# PATCH /users/back-office/sales-managers/profiles\n\nUpdate sales manager's own profile information.\n\n## Summary\nAllows sales managers to update their own profile information including personal details, contact information, and company information. This endpoint provides self-service profile management capabilities for sales managers.\n\n## HTTP Method and URL\n```\nPATCH /users/back-office/sales-managers/profiles\n```\n\n## Authentication\n**Required**: Sales Manager Authentication\n- **Guard**: `JWTSalesManagerGuard`\n- **Token Type**: Sales manager access token\n- **Header**: `Authorization: Bearer <sales_manager_token>`\n\n## Request Parameters\n\n### Headers\n| Header | Type | Required | Description |\n|--------|------|----------|-------------|\n| `Authorization` | string | Yes | Bearer token for sales manager authentication |\n\n### Request Body\n| Field | Type | Required | Validation | Description |\n|-------|------|----------|------------|-------------|\n| `userUUID` | string | Yes | UUID v4 | UUID of"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/users",
+        "route": "/back-office/sales-managers/password",
+        "fullPath": "/v1/users/back-office/sales-managers/password",
+        "methodName": "updateSalesManagerPasswordByRequesterUUID",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 903
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/users/back-office/sales-managers/password",
+        "filenameEndpoint": "back-office-sales-managers-password",
+        "filename": "PATCH-back-office-sales-managers-password.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-back-office-sales-managers-password.md",
+        "category": "user-management",
+        "content": "# PATCH /users/back-office/sales-managers/password\n\nUpdate sales manager password.\n\n## Summary\nAllows sales managers to update their own password. The new password must meet strong password requirements including minimum length, complexity, and character diversity requirements.\n\n## HTTP Method and URL\n```\nPATCH /users/back-office/sales-managers/password\n```\n\n## Authentication\n**Required**: Sales Manager Authentication\n- **Guard**: `JWTSalesManagerGuard`\n- **Token Type**: Sales manager access token\n- **Header**: `Authorization: Bearer <sales_manager_token>`\n\n## Request Parameters\n\n### Headers\n| Header | Type | Required | Description |\n|--------|------|----------|-------------|\n| `Authorization` | string | Yes | Bearer token for sales manager authentication |\n\n### Request Body\n| Field | Type | Required | Validation | Description |\n|-------|------|----------|------------|-------------|\n| `password` | string | Yes | Strong password | New password meeting complexity requirements |\n\n#### Pas"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/back-office/sales-managers/reset-password/email",
+        "fullPath": "/v1/users/back-office/sales-managers/reset-password/email",
+        "methodName": "sendSalesManagerEmailOwnerShipCheckEmail",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 967
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/users/back-office/sales-managers/reset-password/email",
+        "filenameEndpoint": "back-office-sales-managers-reset-password-email",
+        "filename": "POST-back-office-sales-managers-reset-password-email.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-back-office-sales-managers-reset-password-email.md",
+        "category": "user-management",
+        "content": "# POST /users/back-office/sales-managers/reset-password/email\n\nRequest password reset email for sales manager.\n\n## Summary\nInitiates a password reset process for sales managers by sending a password reset email with a temporary token. This endpoint allows sales managers to reset their password when they cannot access their account through normal channels.\n\n## HTTP Method and URL\n```\nPOST /users/back-office/sales-managers/reset-password/email\n```\n\n## Authentication\n**Required**: None (Public endpoint for password recovery)\n\n## Request Parameters\n\n### Request Body\n| Field | Type | Required | Validation | Description |\n|-------|------|----------|------------|-------------|\n| `email` | string | Yes | Email format | Email address of the sales manager requesting password reset |\n\n## Request Example\n```bash\ncurl -X POST \\\n  'https://api.tongpeople.com/users/back-office/sales-managers/reset-password/email' \\\n  -H 'Content-Type: application/json' \\\n  -d '{\n    \"email\": \"sales@partner.com\"\n  }'\n"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/users",
+        "route": "/back-office/admins/users/permissions",
+        "fullPath": "/v1/users/back-office/admins/users/permissions",
+        "methodName": "updateUserPermissionAndPermissionProfilesByAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 1352
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/users/back-office/admins/users/permissions",
+        "filenameEndpoint": "users-back-office-admins-users-permissions",
+        "filename": "PATCH-users-back-office-admins-users-permissions.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-back-office-admins-users-permissions.md",
+        "category": "user-management",
+        "content": "# PATCH /v1/users/back-office/admins/users/permissions\n\n## 1. Endpoint Overview\nUpdates user permissions and permission profiles through back-office administration interface. This endpoint allows administrators to modify user roles, permission states, and associated profile information across all permission types (Contractor, PartnerCompany, TongPlace). This is a critical administrative function for user access management and organizational hierarchy control.\n\n**Primary Purpose**: Administrative management of user permissions and profiles with comprehensive role and state modification capabilities.\n\n## 2. HTTP Method & URL\n```\nPATCH /v1/users/back-office/admins/users/permissions\n```\n\n**Base URL**: `https://api.example.com/v1`\n**Full URL**: `https://api.example.com/v1/users/back-office/admins/users/permissions`\n\n## 3. Authentication & Authorization\n\n**Authentication Required**: Yes  \n**Authorization Guard**: `JWTBackOfficeAdminGuard`  \n**Bearer Token**: Required in Authorization header "
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/create-account",
+        "fullPath": "/v1/users/create-account",
+        "methodName": "createAccount",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 1444
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/users/create-account",
+        "filenameEndpoint": "users-create-account",
+        "filename": "POST-users-create-account.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-create-account.md",
+        "category": "user-management",
+        "content": "# POST /users/create-account\n\nCreate a standard user account.\n\n## Summary\nCreates a new user account with basic phone number and locale information. This endpoint is used for standard user registration and creates the foundational user record that can later be enhanced with profile information and permissions.\n\n## HTTP Method and URL\n```\nPOST /users/create-account\n```\n\n## Authentication\n**Required**: None (Public endpoint for registration)\n\n## Request Parameters\n\n### Request Body\n| Field | Type | Required | Validation | Description |\n|-------|------|----------|------------|-------------|\n| `phone` | string | Yes | Phone format | User phone number (without dashes, numbers only) |\n| `locale` | string | Yes | Mobile locale | Phone number locale/region code |\n\n#### Supported Locales\nThe `locale` field must be one of the following mobile phone locale codes:\n- `ko-KR` (South Korea)\n- `en-US` (United States) \n- `ja-JP` (Japan)\n- `zh-CN` (China)\n- And many others (see full list in validation m"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/users",
+        "route": "/set-password",
+        "fullPath": "/v1/users/set-password",
+        "methodName": "setPassword",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 1510
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/users/set-password",
+        "filenameEndpoint": "users-set-password",
+        "filename": "PATCH-users-set-password.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-set-password.md",
+        "category": "user-management",
+        "content": "# PATCH /users/set-password\n\nSet password for user account after creation.\n\n## Summary\nSets the password for a newly created user account. This endpoint is used as the second step in the user registration process, after account creation but before profile initialization. The password must meet HongTong security requirements.\n\n## HTTP Method and URL\n```\nPATCH /users/set-password\n```\n\n## Authentication\n**Required**: None (Public endpoint for account setup)\n\n## Request Parameters\n\n### Request Body\n| Field | Type | Required | Validation | Description |\n|-------|------|----------|------------|-------------|\n| `phone` | string | Yes | Phone format | User phone number (ID) |\n| `password` | string | Yes | HongTong password | Password meeting security requirements |\n\n#### Password Requirements\nThe password must be either:\n- **6-digit PIN**: Exactly 6 numeric characters (e.g., \"123456\")\n- **Strong Password**: Minimum 8 characters including:\n  - At least 1 lowercase letter (a-z)\n  - At least 1 nu"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/profile-initialize",
+        "fullPath": "/v1/users/profile-initialize",
+        "methodName": "profileInitialize",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 1559
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/users/profile-initialize",
+        "filenameEndpoint": "users-profile-initialize",
+        "filename": "POST-users-profile-initialize.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-profile-initialize.md",
+        "category": "user-management",
+        "content": "# POST /users/profile-initialize\n\nInitialize user profile with personal information.\n\n## Summary\nInitializes a user's profile with essential personal information including name, birthday, gender, and nationality. This endpoint is the third step in the user registration process and creates the comprehensive user profile that enables full system functionality.\n\n## HTTP Method and URL\n```\nPOST /users/profile-initialize\n```\n\n## Authentication\n**Required**: None (Public endpoint for account setup)\n\n## Request Parameters\n\n### Request Body\n| Field | Type | Required | Validation | Description |\n|-------|------|----------|------------|-------------|\n| `phone` | string | Yes | Phone format | User phone number (ID) |\n| `locale` | string | No | Mobile locale | Phone number locale/region code |\n| `name` | string | Yes | 1-50 chars | User's full name |\n| `birthDay` | string | Yes | ISO date string | User's birth date (YYYY-MM-DD) |\n| `gender` | string | Yes | Enum | User's gender (male, female, othe"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/users",
+        "route": "/terms-of-service-agreement",
+        "fullPath": "/v1/users/terms-of-service-agreement",
+        "methodName": "termsOfServiceAgreement",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 1617
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/users/terms-of-service-agreement",
+        "filenameEndpoint": "users-terms-of-service-agreement",
+        "filename": "PATCH-users-terms-of-service-agreement.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-terms-of-service-agreement.md",
+        "category": "user-management",
+        "content": "# PATCH /users/terms-of-service-agreement\n\nAccept terms of service and privacy agreements.\n\n## Summary\nProcesses user acceptance of required legal agreements including service terms, privacy policy, and location-based service terms. This endpoint is a critical step in the user registration process and is required before account activation.\n\n## HTTP Method and URL\n```\nPATCH /users/terms-of-service-agreement\n```\n\n## Authentication\n**Required**: None (Public endpoint for account setup)\n\n## Request Parameters\n\n### Request Body\n| Field | Type | Required | Description |\n|-------|------|----------|-------------|\n| `phone` | string | Yes | User phone number (ID) |\n| `service` | boolean | Yes | Agreement to service terms of use |\n| `privacy` | boolean | Yes | Agreement to privacy policy |\n| `location` | boolean | Yes | Agreement to location-based service terms |\n\n#### Agreement Requirements\nAll three agreement fields must be set to `true` to proceed:\n- **Service Terms**: General terms and condi"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/users",
+        "route": "/signature-initialize",
+        "fullPath": "/v1/users/signature-initialize",
+        "methodName": "signatureInitialize",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 1666
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/users/signature-initialize",
+        "filenameEndpoint": "users-signature-initialize",
+        "filename": "PATCH-users-signature-initialize.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-signature-initialize.md",
+        "category": "user-management",
+        "content": "# PATCH /users/signature-initialize\n\nInitialize user signature with file uploads.\n\n## Summary\nUploads and initializes a user's digital signature by accepting both original signature image and thumbnail version. This endpoint also optionally handles device token registration for push notifications. This is typically the final step in user account setup before activation.\n\n## HTTP Method and URL\n```\nPATCH /users/signature-initialize\n```\n\n## Authentication\n**Required**: None (Public endpoint for account setup)\n\n## Content Type\n```\nContent-Type: multipart/form-data\n```\n\n## Request Parameters\n\n### Form Data Fields\n| Field | Type | Required | Description |\n|-------|------|----------|-------------|\n| `phone` | string | Yes | User phone number (ID) |\n| `signature` | file | Yes | Original signature image file |\n| `signature_thumbnail` | file | Yes | Thumbnail version of signature (low quality) |\n| `deviceToken` | string | No | Android device token for push notifications |\n| `appleDeviceToken` |"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/sign-up/web",
+        "fullPath": "/v1/users/sign-up/web",
+        "methodName": "signUpUser",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 1791
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/users/sign-up/web",
+        "filenameEndpoint": "users-sign-up-web",
+        "filename": "POST-users-sign-up-web.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-sign-up-web.md",
+        "category": "user-management",
+        "content": "# POST /v1/users/sign-up/web\n\n## 개요\n웹 플랫폼을 통한 새로운 사용자 회원가입을 처리하는 API입니다. 한국 건설업계의 외국인 근로자 및 내국인 작업자들이 HyeonJangTong 서비스에 신규 가입할 때 사용됩니다. 중대재해처벌법 준수를 위한 필수 개인정보 수집 및 약관 동의를 포함합니다.\n\n## 비즈니스 로직\n1. **법적 약관 동의 검증**: 서비스 이용약관, 개인정보 처리방침, 위치기반 서비스 약관 필수 동의\n2. **다국어 사용자 등록**: 77개국 전화번호 형식 지원 및 locale 설정\n3. **건설업 특화 정보 수집**: 생년월일, 성별, 국적 등 중대재해처벌법 요구사항 충족\n4. **추천코드 시스템**: 영업 관리 및 사용자 유입 경로 추적\n5. **프로필 자동 생성**: 사용자 계정과 함께 기본 프로필 정보 생성\n6. **권한 프로필 초기화**: 기본 권한 프로필 할당 및 초기 설정\n\n## 데이터 플로우\n```\nPOST /v1/users/sign-up/web\n ↓\nUsersController.signUpUser()\n ↓\n[트랜잭션 시작]\n ├─ 1. 전화번호 중복 검증 (User Entity)\n ├─ 2. 추천코드 검증 및 처리\n │   ├─ ReferralCodesService.validateCode()\n │   └─ 추천자 정보 연결\n ├─ 3. 사용자 계정 생성\n │   ├─ 비밀번호 암호화 (bcrypt)\n │   ├─ User Entity INSERT\n │   └─ 초기 상태 설정 (NEED_PASSWORD_SET)\n ├─ 4. 프로필 정보 생성\n │   ├─ Profile Entity INSERT\n │   └─ 개인정보 저장 (이름, 생년월일, 성별, 국적)\n ├─ 5. 약관 동의 이력 저장\n │   └─ TermsAgreement Collection INSERT (MongoDB)\n ├─ 6. 기본 권한 프로필 할당\n │   ├─ ContractorPermissionProfile 생성\n │   ├─ Par"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/sign-in",
+        "fullPath": "/v1/users/sign-in",
+        "methodName": "signInUserWithPermission",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 1946
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/users/sign-in",
+        "filenameEndpoint": "users-sign-in",
+        "filename": "POST-users-sign-in.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-sign-in.md",
+        "category": "user-management",
+        "content": "# POST /v1/users/sign-in\n\n## 개요\n일반 사용자(현장 작업자, 관리자) 인증 및 로그인 처리를 담당하는 핵심 API입니다. 625,000명의 외국인 근로자 및 한국 건설업계 종사자들이 HyeonJangTong 서비스에 접근하기 위한 주요 진입점입니다.\n\n## 비즈니스 로직\n1. **전화번호 기반 인증**: 한국 건설업계의 특성상 전화번호를 사용자 ID로 사용\n2. **다중 디바이스 지원**: Android, iOS, Web 플랫폼에서 동시 로그인 지원\n3. **권한 정보 포함**: 로그인 성공 시 사용자의 TongPlace, 협력업체, 팀, 개인사업자 권한 정보를 함께 반환\n4. **디바이스 토큰 등록**: FCM 푸시 알림을 위한 디바이스 토큰 자동 등록\n5. **중대재해처벌법 준수**: 건설업 안전관리 법규 준수를 위한 사용자 상태 검증\n\n## 데이터 플로우\n```\nPOST /v1/users/sign-in\n ↓\nUsersController.signInUserWithPermission()\n ↓\nUsersService.signInUser() [트랜잭션 내 실행]\n ├─ 1. 전화번호로 사용자 검색 (User Entity)\n ├─ 2. 비밀번호 검증 (bcrypt 암호화 비교)\n ├─ 3. 사용자 상태 검증 (USER_STATE enum)\n ├─ 4. 디바이스 토큰 업데이트\n ├─ 5. 권한 정보 조회\n │   ├─ ContractorPermission (개인사업자 권한)\n │   ├─ PartnerCompanyPermission (협력업체 권한)\n │   ├─ TeamPermission (팀 권한)\n │   └─ TongPlacePermission (현장 권한)\n ├─ 6. JWT AccessToken 생성 (24시간 유효)\n ├─ 7. JWT RefreshToken 생성 (30일 유효)\n └─ 8. 종합 응답 반환\n```\n\n## Request\n\n### Method & Path\n- **Method**: `POST`\n- **Path**: `"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/users",
+        "route": "/reset-password",
+        "fullPath": "/v1/users/reset-password",
+        "methodName": "resetPassword",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 2084
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/users/reset-password",
+        "filenameEndpoint": "users-reset-password",
+        "filename": "PATCH-users-reset-password.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-reset-password.md",
+        "category": "user-management",
+        "content": "# PATCH /v1/users/reset-password\n\n## Overview\n사용자의 비밀번호를 재설정하는 API입니다. 전화번호와 새 비밀번호를 사용하여 기존 비밀번호를 변경하며, 건설업계의 다양한 사용자(내국인/외국인 근로자)의 접근성을 고려한 유연한 비밀번호 정책을 지원합니다.\n\n## Technical Specification\n\n### Method & Path\n- **Method**: `PATCH`\n- **Path**: `/v1/users/reset-password`\n- **Authentication**: None (Public endpoint with additional security measures)\n\n## Authentication\n**Required**: None (Public endpoint for password recovery)\n\n## Request Parameters\n\n### Request Body\n| Field | Type | Required | Validation | Description |\n|-------|------|----------|------------|-------------|\n| `phone` | string | Yes | Phone format | User phone number (ID) |\n| `password` | string | Yes | HongTong password | New password meeting security requirements |\n\n#### Password Requirements\nThe password must be either:\n- **6-digit PIN**: Exactly 6 numeric characters (e.g., \"123456\")\n- **Strong Password**: Minimum 8 characters including:\n  - At least 1 lowercase letter (a-z)\n  - At least 1 number (0-9) \n  - At least 1 s"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/users",
+        "route": "/recover",
+        "fullPath": "/v1/users/recover",
+        "methodName": "recoverUser",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 2235
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/users/recover",
+        "filenameEndpoint": "users-recover",
+        "filename": "PATCH-users-recover.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/PATCH-users-recover.md",
+        "category": "user-management",
+        "content": "# PATCH /users/recover\n\nRecover a deleted user account within recovery period.\n\n## Summary\nRestores a previously deleted user account and associated data within the recovery period. This endpoint allows users to undo account deletion and restore their access to the system with most of their original data intact.\n\n## HTTP Method and URL\n```\nPATCH /users/recover\n```\n\n## Authentication\n**Required**: None (Public endpoint for account recovery)\n\n## Request Parameters\n\n### Request Body\n| Field | Type | Required | Validation | Description |\n|-------|------|----------|------------|-------------|\n| `phone` | string | Yes | Mobile phone format | Phone number of the deleted account |\n| `locale` | string | Yes | Mobile locale | Phone number locale/region code |\n\n## Request Example\n```bash\ncurl -X PATCH \\\n  'https://api.tongpeople.com/users/recover' \\\n  -H 'Content-Type: application/json' \\\n  -d '{\n    \"phone\": \"01012345678\",\n    \"locale\": \"ko-KR\"\n  }'\n```\n\n## Response\n\n### Success Response (200 OK"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/refresh-access-token",
+        "fullPath": "/v1/users/refresh-access-token",
+        "methodName": "refreshAccessToken",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 2277
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/users/refresh-access-token",
+        "filenameEndpoint": "users-refresh-token",
+        "filename": "POST-users-refresh-token.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-refresh-token.md",
+        "category": "user-management",
+        "content": "# POST /v1/users/refresh-access-token\n\n## 개요\n만료된 JWT AccessToken을 RefreshToken을 사용하여 갱신하는 API입니다. 사용자의 로그인 세션을 유지하고, 보안성을 위해 주기적으로 토큰을 교체하는 중요한 인증 관리 엔드포인트입니다.\n\n## 비즈니스 로직\n1. **토큰 생명주기 관리**: AccessToken(24시간), RefreshToken(30일) 교체 정책\n2. **무중단 서비스**: 사용자 재로그인 없이 지속적인 서비스 이용 보장\n3. **보안 강화**: 토큰 회전(Token Rotation) 통한 보안 위험 최소화\n4. **다중 디바이스 지원**: 각 플랫폼별 독립적인 토큰 관리\n5. **감사 추적**: 모든 토큰 갱신 이력 기록 및 모니터링\n\n## 데이터 플로우\n```\nPOST /v1/users/refresh-access-token\n ↓\nUsersController.refreshAccessToken()\n ↓\nUsersService.refreshAccessToken()\n ↓\n[토큰 갱신 프로세스]\n ├─ 1. RefreshToken 검증\n │   ├─ JWT 서명 검증\n │   ├─ 토큰 만료 시간 확인\n │   ├─ 토큰 블랙리스트 확인 (Redis)\n │   └─ 토큰 무결성 검증\n ├─ 2. 사용자 정보 확인\n │   ├─ Token payload에서 userUUID 추출\n │   ├─ User Entity 조회\n │   ├─ 사용자 상태 검증 (ACTIVE)\n │   └─ 계정 잠금 상태 확인\n ├─ 3. 기존 토큰 무효화\n │   ├─ 기존 RefreshToken Redis 블랙리스트 추가\n │   ├─ 기존 AccessToken 즉시 무효화\n │   └─ 토큰 세션 정리\n ├─ 4. 새로운 토큰 생성\n │   ├─ 새로운 AccessToken 생성 (24시간)\n │   ├─ 새로운 RefreshToken 생성 (30일)\n │   ├─ 토큰 페어 Redis 저장\n │   └─ 사용자 권한 "
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/create-short-url",
+        "fullPath": "/v1/users/create-short-url",
+        "methodName": "createShortLink",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 2334
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/users/create-short-url",
+        "filenameEndpoint": "users-create-short-url",
+        "filename": "POST-users-create-short-url.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/mobile-application/POST-users-create-short-url.md",
+        "category": "mobile-application",
+        "content": "# POST /v1/users/create-short-url\n\n## 개요\n건설 현장에 신규 사용자를 초대하기 위한 암호화된 단축 URL을 생성하고 SMS로 전송하는 핵심 사용자 온보딩 API입니다. 복잡한 현장 등록 정보를 암호화하여 간단한 링크로 변환하고, 수신자가 링크를 클릭하면 자동으로 계정이 생성되도록 하는 완전 자동화된 초대 시스템을 제공합니다.\n\n## 비즈니스 로직\n1. **중복 사용자 검증**: 전화번호로 기존 계정 존재 여부 확인\n2. **현장 참여 검증**: 대상 현장 및 다른 현장 참여 이력 확인\n3. **암호화된 페이로드 생성**: 사용자 정보를 AES 암호화하여 보안 강화\n4. **임시 액세스 토큰 생성**: 계정 생성용 단기 유효 토큰 발급\n5. **단축 URL 생성**: 외부 단축 서비스를 통한 사용자 친화적 링크\n6. **SMS 자동 발송**: 생성된 단축 URL을 대상 전화번호로 즉시 전송\n7. **매직 번호 지원**: 특정 사업자등록번호에 대한 고정 비밀번호 제공\n\n## 데이터 플로우\n```\nPOST /v1/users/create-short-url\n ↓\nUsersController.createShortLink()\n ├─ 1. 전화번호 형식 검증 (isMobilePhone)\n ├─ 2. 기존 사용자 검색 (FindUserDto)\n ├─ 3. 현장 권한 충돌 검증 (TongPlace 참여 여부)\n ├─ 4. 현장 존재 여부 확인 (TongPlace + Contractor)\n ├─ 5. 비밀번호 생성 (매직넘버 or 랜덤 6자리)\n ├─ 6. 임시 액세스 토큰 생성\n ├─ 7. 사용자 정보 암호화 (AES encrypt)\n ↓\n단축 URL 생성 프로세스\n ├─ 1. 쿼리 URL 구성 (프로토콜 + 호스트 + 경로)\n ├─ 2. 외부 단축 서비스 호출 (CreateShortUrlBodyDto)\n ├─ 3. 단축 URL 응답 수신\n ↓\nSMS 발송\n ├─ 1. 단축 URL 메시지 생성\n ├─ 2. SMS 발송 서비스 호출\n └─ 3. 단축"
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "PATCH",
+        "controllerPath": "/v1/users",
+        "route": "/update-device-token",
+        "fullPath": "/v1/users/update-device-token",
+        "methodName": "updateDeviceToken",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 2807
+      },
+      "documented": {
+        "method": "PATCH",
+        "endpoint": "/v1/users/update-device-token",
+        "filenameEndpoint": "users-update-device-token",
+        "filename": "PATCH-users-update-device-token.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/mobile-application/PATCH-users-update-device-token.md",
+        "category": "mobile-application",
+        "content": "# PATCH /v1/users/update-device-token\n\n## 개요\n모바일 디바이스의 FCM(Firebase Cloud Messaging) 푸시 알림을 위한 디바이스 토큰을 업데이트하는 핵심 모바일 애플리케이션 API입니다. Android, iOS, Web 플랫폼 별 디바이스 토큰을 관리하며, 현장 관련 알림, 출입 알림, 긴급상황 알림 등을 수신할 수 있도록 합니다.\n\n## 비즈니스 로직\n1. **멀티 플랫폼 지원**: Android (deviceToken), iOS (appleDeviceToken), Web (webDeviceToken) 각각 관리\n2. **선택적 식별자**: `userUUID` 또는 `phone` 중 하나를 필수로 제공하여 사용자 식별\n3. **부분 업데이트**: 제공된 디바이스 토큰만 업데이트하며 기존 다른 플랫폼 토큰은 유지\n4. **FCM 통합**: Firebase 푸시 알림 시스템과 연동하여 실시간 알림 기능 지원\n5. **보안 인증**: JWT 사용자 토큰과 헬스체크를 통한 보안 검증 필수\n\n## 데이터 플로우\n```\nPATCH /v1/users/update-device-token\n ↓\nUsersController.updateDeviceToken()\n ├─ 1. 입력 검증 (userUUID 또는 phone 필수)\n ├─ 2. BadRequestException 발생 (둘 다 없는 경우)\n ↓\nUsersService.updateDeviceToken()\n ├─ 1. 사용자 식별 (UUID 또는 전화번호 기반)\n ├─ 2. 디바이스 토큰 업데이트 (User Entity)\n ├─ 3. 플랫폼별 토큰 저장 (Android/iOS/Web)\n └─ 4. 업데이트 결과 반환\n```\n\n## Request\n\n### Method & Path\n- **Method**: `PATCH`\n- **Path**: `/v1/users/update-device-token`\n- **Authentication**: Bearer Token (JWT User "
+      },
+      "matchType": "exact"
+    },
+    {
+      "extracted": {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/sign-out/:connectPlatform",
+        "fullPath": "/v1/users/sign-out/:connectPlatform",
+        "methodName": "signOut",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 2859
+      },
+      "documented": {
+        "method": "POST",
+        "endpoint": "/v1/users/sign-out/:connectPlatform",
+        "filenameEndpoint": "users-sign-out-platform",
+        "filename": "POST-users-sign-out-platform.md",
+        "fullPath": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/docs/API/endpoints/user-management/POST-users-sign-out-platform.md",
+        "category": "user-management",
+        "content": "# POST /v1/users/sign-out/:connectPlatform\n\n## Overview\n사용자의 특정 플랫폼(Android, iOS, Web)에서 로그아웃을 처리하는 API입니다. 디바이스 토큰 제거, 소켓 연결 해제, 세션 정리 등을 통해 완전한 로그아웃을 구현하며, 다중 플랫폼 환경에서 플랫폼별 독립적인 로그아웃을 지원합니다.\n\n## Technical Specification\n\n### Method & Path\n- **Method**: `POST`\n- **Path**: `/v1/users/sign-out/:connectPlatform`\n- **Authentication**: `JWT Bearer Token` (expired tokens accepted)\n\n### Guards & Middleware\n- `HealthStatusCheckGuard`: System health validation\n\n### Content Type\n- **Request**: `application/json`\n- **Response**: `application/json`\n\n## Request Specification\n\n### Headers\n```http\nAuthorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...\nContent-Type: application/json\nAccept: application/json\n```\n\n### Path Parameters\n```typescript\n{\n  \"connectPlatform\": \"web\" | \"android\" | \"ios\"  // Required: Platform to sign out from\n}\n```\n\n### Body Parameters\nNone - All required information is extracted from the JWT token and path parameter.\n\n### Request Examples\n\n#### Web Platform Sign Out\n```"
+      },
+      "matchType": "exact"
+    }
+  ],
+  "missing": [
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/admins",
+      "route": "contractors/:contractorUUID/business-register-number-image",
+      "fullPath": "/v1/adminscontractors/:contractorUUID/business-register-number-image",
+      "methodName": "replaceContractorBusinessRegisterNumberImg",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+      "line": 617,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/admins",
+      "route": "construction-types/add/:type/not-default/:uuid",
+      "fullPath": "/v1/adminsconstruction-types/add/:type/not-default/:uuid",
+      "methodName": "insertConstructionTypesFromExcel",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+      "line": 716,
+      "priority": "LOW"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/attendance-accidents",
+      "route": "update-measure/:resource/:resourceUUID",
+      "fullPath": "/v1/attendance-accidentsupdate-measure/:resource/:resourceUUID",
+      "methodName": "updateAttendanceAccident",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+      "line": 304,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/attendance-accidents",
+      "route": "/modify/:resource/:resourceUUID",
+      "fullPath": "/v1/attendance-accidents/modify/:resource/:resourceUUID",
+      "methodName": "modifyAttendanceAccident",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+      "line": 486,
+      "priority": "LOW"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/consent-links",
+      "route": ":id",
+      "fullPath": "/v1/consent-links:id",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/consent-links/consent-links.controller.ts",
+      "line": 39,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/contractors",
+      "route": "/business-register-number-img/:contractorUUID",
+      "fullPath": "/v1/contractors/business-register-number-img/:contractorUUID",
+      "methodName": "requestChangeBusinessRegisterNumberImageToContractor",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+      "line": 535,
+      "priority": "LOW"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/contractors",
+      "route": "/tong-places/allow-states",
+      "fullPath": "/v1/contractors/tong-places/allow-states",
+      "methodName": "changeExistingContractorTongPlaceAllowState",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+      "line": 807,
+      "priority": "LOW"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/create-tong-places-transactions",
+      "route": "/back-office/tong-places/allow-states",
+      "fullPath": "/v1/create-tong-places-transactions/back-office/tong-places/allow-states",
+      "methodName": "changeBackOfficeTongPlaceAllowState",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/create-tong-places-transaction/create-tong-places-transaction.controller.ts",
+      "line": 251,
+      "priority": "LOW"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/create-tong-places-transactions",
+      "route": "/contractor/tong-places/allow-states",
+      "fullPath": "/v1/create-tong-places-transactions/contractor/tong-places/allow-states",
+      "methodName": "changeExistingContractorTongPlaceAllowState",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/create-tong-places-transaction/create-tong-places-transaction.controller.ts",
+      "line": 710,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "settings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+      "fullPath": "/v1/emergency-sirenssettings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+      "methodName": "createSettingByContractorRole",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1489,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "settings/tong-places/:tongPlaceUUID",
+      "fullPath": "/v1/emergency-sirenssettings/tong-places/:tongPlaceUUID",
+      "methodName": "createSettingByTongPlaceRole",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1599,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "settings/:tongPlaceUUID",
+      "fullPath": "/v1/emergency-sirenssettings/:tongPlaceUUID",
+      "methodName": "updateSettings",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1863,
+      "priority": "HIGH"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/partner-companies",
+      "route": "/partnerCompany/:partnerCompanyUUID/name",
+      "fullPath": "/v1/partner-companies/partnerCompany/:partnerCompanyUUID/name",
+      "methodName": "updatePartnerCompanyName",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-companies/partner-companies.controller.ts",
+      "line": 479,
+      "priority": "LOW"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/partner-company-attendances",
+      "route": "/change-role/:role",
+      "fullPath": "/v1/partner-company-attendances/change-role/:role",
+      "methodName": "changePartnerCompanyRole",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendances/partner-company-attendances.controller.ts",
+      "line": 1194,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "confirm",
+      "fullPath": "/v1/paymentsconfirm",
+      "methodName": "requestTestBillingKey",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 36,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/orderId",
+      "fullPath": "/v1/paymentstest/orderId",
+      "methodName": "requestTestBillingKey",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 40,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/card-docs",
+      "fullPath": "/v1/paymentstest/card-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 90,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/payment-docs",
+      "fullPath": "/v1/paymentstest/payment-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 94,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/promotion-card-docs",
+      "fullPath": "/v1/paymentstest/promotion-card-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 98,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/billing-docs",
+      "fullPath": "/v1/paymentstest/billing-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 104,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/cash-receipt-docs",
+      "fullPath": "/v1/paymentstest/cash-receipt-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 108,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/settlement-docs",
+      "fullPath": "/v1/paymentstest/settlement-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 114,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/payments",
+      "route": "test/transaction-docs",
+      "fullPath": "/v1/paymentstest/transaction-docs",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 118,
+      "priority": "LOW"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/payments",
+      "route": ":id",
+      "fullPath": "/v1/payments:id",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+      "line": 130,
+      "priority": "LOW"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/profiles",
+      "route": "/",
+      "fullPath": "/v1/profiles/",
+      "methodName": "updateProfile",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/profiles/profiles.controller.ts",
+      "line": 176,
+      "priority": "MEDIUM"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "",
+      "route": ":id",
+      "fullPath": ":id",
+      "methodName": "",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/quota-templates/quota-templates.controller.ts",
+      "line": 33,
+      "priority": "LOW"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/admins/referral-codes",
+      "route": "/discard/:referralCodeUUID",
+      "fullPath": "/v1/admins/referral-codes/discard/:referralCodeUUID",
+      "methodName": "discardReferralCode",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/referral-codes/admins-referral-codes.controller.ts",
+      "line": 329,
+      "priority": "LOW"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/approve",
+      "route": "back-office/tong-places",
+      "fullPath": "/v1/approveback-office/tong-places",
+      "methodName": "signApproveDataByAdmin",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+      "line": 101,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/approve",
+      "route": "sales-managers/tong-places",
+      "fullPath": "/v1/approvesales-managers/tong-places",
+      "methodName": "signApproveDataBySalesManager",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+      "line": 156,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/with-latest-attendance-history",
+      "fullPath": "/v1/tong-place-attendances/with-latest-attendance-history",
+      "methodName": "createTongPlaceAttendanceWithLatestAttendance",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 985,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/qr-attendance",
+      "fullPath": "/v1/tong-place-attendances/qr-attendance",
+      "methodName": "createTongPlaceAttendanceWithQR",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 1552,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/leave-work",
+      "fullPath": "/v1/tong-place-attendances/leave-work",
+      "methodName": "updateLeaveWorkTime",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 2438,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/sign-in-default",
+      "fullPath": "/v1/users/sign-in-default",
+      "methodName": "signInUser",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 1897,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/create-short-url-group",
+      "fullPath": "/v1/users/create-short-url-group",
+      "methodName": "createShortLinkGroup",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 2454,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/users",
+      "route": "/create-user-with-short-url",
+      "fullPath": "/v1/users/create-user-with-short-url",
+      "methodName": "createUserWithShortURL",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+      "line": 2593,
+      "priority": "CRITICAL"
+    }
+  ],
+  "byPriority": {
+    "CRITICAL": [
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/attendance-accidents",
+        "route": "update-measure/:resource/:resourceUUID",
+        "fullPath": "/v1/attendance-accidentsupdate-measure/:resource/:resourceUUID",
+        "methodName": "updateAttendanceAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+        "line": 304,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/emergency-sirens",
+        "route": "settings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "fullPath": "/v1/emergency-sirenssettings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "methodName": "createSettingByContractorRole",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "line": 1489,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/emergency-sirens",
+        "route": "settings/tong-places/:tongPlaceUUID",
+        "fullPath": "/v1/emergency-sirenssettings/tong-places/:tongPlaceUUID",
+        "methodName": "createSettingByTongPlaceRole",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "line": 1599,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/approve",
+        "route": "back-office/tong-places",
+        "fullPath": "/v1/approveback-office/tong-places",
+        "methodName": "signApproveDataByAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+        "line": 101,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/approve",
+        "route": "sales-managers/tong-places",
+        "fullPath": "/v1/approvesales-managers/tong-places",
+        "methodName": "signApproveDataBySalesManager",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+        "line": 156,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/tong-place-attendances",
+        "route": "/with-latest-attendance-history",
+        "fullPath": "/v1/tong-place-attendances/with-latest-attendance-history",
+        "methodName": "createTongPlaceAttendanceWithLatestAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "line": 985,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/tong-place-attendances",
+        "route": "/qr-attendance",
+        "fullPath": "/v1/tong-place-attendances/qr-attendance",
+        "methodName": "createTongPlaceAttendanceWithQR",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "line": 1552,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/tong-place-attendances",
+        "route": "/leave-work",
+        "fullPath": "/v1/tong-place-attendances/leave-work",
+        "methodName": "updateLeaveWorkTime",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "line": 2438,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/sign-in-default",
+        "fullPath": "/v1/users/sign-in-default",
+        "methodName": "signInUser",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 1897,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/create-short-url-group",
+        "fullPath": "/v1/users/create-short-url-group",
+        "methodName": "createShortLinkGroup",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 2454,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/users",
+        "route": "/create-user-with-short-url",
+        "fullPath": "/v1/users/create-user-with-short-url",
+        "methodName": "createUserWithShortURL",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/users/users.controller.ts",
+        "line": 2593,
+        "priority": "CRITICAL"
+      }
+    ],
+    "HIGH": [
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/emergency-sirens",
+        "route": "settings/:tongPlaceUUID",
+        "fullPath": "/v1/emergency-sirenssettings/:tongPlaceUUID",
+        "methodName": "updateSettings",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "line": 1863,
+        "priority": "HIGH"
+      }
+    ],
+    "MEDIUM": [
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/profiles",
+        "route": "/",
+        "fullPath": "/v1/profiles/",
+        "methodName": "updateProfile",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/profiles/profiles.controller.ts",
+        "line": 176,
+        "priority": "MEDIUM"
+      }
+    ],
+    "LOW": [
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/admins",
+        "route": "contractors/:contractorUUID/business-register-number-image",
+        "fullPath": "/v1/adminscontractors/:contractorUUID/business-register-number-image",
+        "methodName": "replaceContractorBusinessRegisterNumberImg",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "line": 617,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/admins",
+        "route": "construction-types/add/:type/not-default/:uuid",
+        "fullPath": "/v1/adminsconstruction-types/add/:type/not-default/:uuid",
+        "methodName": "insertConstructionTypesFromExcel",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/admins/admins.controller.ts",
+        "line": 716,
+        "priority": "LOW"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/attendance-accidents",
+        "route": "/modify/:resource/:resourceUUID",
+        "fullPath": "/v1/attendance-accidents/modify/:resource/:resourceUUID",
+        "methodName": "modifyAttendanceAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+        "line": 486,
+        "priority": "LOW"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/consent-links",
+        "route": ":id",
+        "fullPath": "/v1/consent-links:id",
+        "methodName": "",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/consent-links/consent-links.controller.ts",
+        "line": 39,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/contractors",
+        "route": "/business-register-number-img/:contractorUUID",
+        "fullPath": "/v1/contractors/business-register-number-img/:contractorUUID",
+        "methodName": "requestChangeBusinessRegisterNumberImageToContractor",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "line": 535,
+        "priority": "LOW"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/contractors",
+        "route": "/tong-places/allow-states",
+        "fullPath": "/v1/contractors/tong-places/allow-states",
+        "methodName": "changeExistingContractorTongPlaceAllowState",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/contractors/contractors.controller.ts",
+        "line": 807,
+        "priority": "LOW"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/create-tong-places-transactions",
+        "route": "/back-office/tong-places/allow-states",
+        "fullPath": "/v1/create-tong-places-transactions/back-office/tong-places/allow-states",
+        "methodName": "changeBackOfficeTongPlaceAllowState",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/create-tong-places-transaction/create-tong-places-transaction.controller.ts",
+        "line": 251,
+        "priority": "LOW"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/create-tong-places-transactions",
+        "route": "/contractor/tong-places/allow-states",
+        "fullPath": "/v1/create-tong-places-transactions/contractor/tong-places/allow-states",
+        "methodName": "changeExistingContractorTongPlaceAllowState",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/create-tong-places-transaction/create-tong-places-transaction.controller.ts",
+        "line": 710,
+        "priority": "LOW"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/partner-companies",
+        "route": "/partnerCompany/:partnerCompanyUUID/name",
+        "fullPath": "/v1/partner-companies/partnerCompany/:partnerCompanyUUID/name",
+        "methodName": "updatePartnerCompanyName",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-companies/partner-companies.controller.ts",
+        "line": 479,
+        "priority": "LOW"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/partner-company-attendances",
+        "route": "/change-role/:role",
+        "fullPath": "/v1/partner-company-attendances/change-role/:role",
+        "methodName": "changePartnerCompanyRole",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/partner-company-attendances/partner-company-attendances.controller.ts",
+        "line": 1194,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/payments",
+        "route": "confirm",
+        "fullPath": "/v1/paymentsconfirm",
+        "methodName": "requestTestBillingKey",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "line": 36,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/payments",
+        "route": "test/orderId",
+        "fullPath": "/v1/paymentstest/orderId",
+        "methodName": "requestTestBillingKey",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "line": 40,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/payments",
+        "route": "test/card-docs",
+        "fullPath": "/v1/paymentstest/card-docs",
+        "methodName": "",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "line": 90,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/payments",
+        "route": "test/payment-docs",
+        "fullPath": "/v1/paymentstest/payment-docs",
+        "methodName": "",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "line": 94,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/payments",
+        "route": "test/promotion-card-docs",
+        "fullPath": "/v1/paymentstest/promotion-card-docs",
+        "methodName": "",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "line": 98,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/payments",
+        "route": "test/billing-docs",
+        "fullPath": "/v1/paymentstest/billing-docs",
+        "methodName": "",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "line": 104,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/payments",
+        "route": "test/cash-receipt-docs",
+        "fullPath": "/v1/paymentstest/cash-receipt-docs",
+        "methodName": "",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "line": 108,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/payments",
+        "route": "test/settlement-docs",
+        "fullPath": "/v1/paymentstest/settlement-docs",
+        "methodName": "",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "line": 114,
+        "priority": "LOW"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/payments",
+        "route": "test/transaction-docs",
+        "fullPath": "/v1/paymentstest/transaction-docs",
+        "methodName": "",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "line": 118,
+        "priority": "LOW"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/payments",
+        "route": ":id",
+        "fullPath": "/v1/payments:id",
+        "methodName": "",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/payments/payments.controller.ts",
+        "line": 130,
+        "priority": "LOW"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "",
+        "route": ":id",
+        "fullPath": ":id",
+        "methodName": "",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/quota-templates/quota-templates.controller.ts",
+        "line": 33,
+        "priority": "LOW"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/admins/referral-codes",
+        "route": "/discard/:referralCodeUUID",
+        "fullPath": "/v1/admins/referral-codes/discard/:referralCodeUUID",
+        "methodName": "discardReferralCode",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/referral-codes/admins-referral-codes.controller.ts",
+        "line": 329,
+        "priority": "LOW"
+      }
+    ]
+  },
+  "recommended": [
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/attendance-accidents",
+      "route": "update-measure/:resource/:resourceUUID",
+      "fullPath": "/v1/attendance-accidentsupdate-measure/:resource/:resourceUUID",
+      "methodName": "updateAttendanceAccident",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+      "line": 304,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "settings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+      "fullPath": "/v1/emergency-sirenssettings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+      "methodName": "createSettingByContractorRole",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1489,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "settings/tong-places/:tongPlaceUUID",
+      "fullPath": "/v1/emergency-sirenssettings/tong-places/:tongPlaceUUID",
+      "methodName": "createSettingByTongPlaceRole",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1599,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/approve",
+      "route": "back-office/tong-places",
+      "fullPath": "/v1/approveback-office/tong-places",
+      "methodName": "signApproveDataByAdmin",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+      "line": 101,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/approve",
+      "route": "sales-managers/tong-places",
+      "fullPath": "/v1/approvesales-managers/tong-places",
+      "methodName": "signApproveDataBySalesManager",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+      "line": 156,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/with-latest-attendance-history",
+      "fullPath": "/v1/tong-place-attendances/with-latest-attendance-history",
+      "methodName": "createTongPlaceAttendanceWithLatestAttendance",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 985,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "POST",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/qr-attendance",
+      "fullPath": "/v1/tong-place-attendances/qr-attendance",
+      "methodName": "createTongPlaceAttendanceWithQR",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 1552,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/tong-place-attendances",
+      "route": "/leave-work",
+      "fullPath": "/v1/tong-place-attendances/leave-work",
+      "methodName": "updateLeaveWorkTime",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+      "line": 2438,
+      "priority": "CRITICAL"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/emergency-sirens",
+      "route": "settings/:tongPlaceUUID",
+      "fullPath": "/v1/emergency-sirenssettings/:tongPlaceUUID",
+      "methodName": "updateSettings",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+      "line": 1863,
+      "priority": "HIGH"
+    },
+    {
+      "method": "PATCH",
+      "controllerPath": "/v1/profiles",
+      "route": "/",
+      "fullPath": "/v1/profiles/",
+      "methodName": "updateProfile",
+      "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/profiles/profiles.controller.ts",
+      "line": 176,
+      "priority": "MEDIUM"
+    }
+  ],
+  "implementationPhases": {
+    "phase1_critical": [
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/attendance-accidents",
+        "route": "update-measure/:resource/:resourceUUID",
+        "fullPath": "/v1/attendance-accidentsupdate-measure/:resource/:resourceUUID",
+        "methodName": "updateAttendanceAccident",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/attendance-accidents/attendance-accidents.controller.ts",
+        "line": 304,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/emergency-sirens",
+        "route": "settings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "fullPath": "/v1/emergency-sirenssettings/contractors/:contractorUUID/tong-places/:tongPlaceUUID",
+        "methodName": "createSettingByContractorRole",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "line": 1489,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/emergency-sirens",
+        "route": "settings/tong-places/:tongPlaceUUID",
+        "fullPath": "/v1/emergency-sirenssettings/tong-places/:tongPlaceUUID",
+        "methodName": "createSettingByTongPlaceRole",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "line": 1599,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/approve",
+        "route": "back-office/tong-places",
+        "fullPath": "/v1/approveback-office/tong-places",
+        "methodName": "signApproveDataByAdmin",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+        "line": 101,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/approve",
+        "route": "sales-managers/tong-places",
+        "fullPath": "/v1/approvesales-managers/tong-places",
+        "methodName": "signApproveDataBySalesManager",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-approve/tong-place-approve.controller.ts",
+        "line": 156,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/tong-place-attendances",
+        "route": "/with-latest-attendance-history",
+        "fullPath": "/v1/tong-place-attendances/with-latest-attendance-history",
+        "methodName": "createTongPlaceAttendanceWithLatestAttendance",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "line": 985,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "POST",
+        "controllerPath": "/v1/tong-place-attendances",
+        "route": "/qr-attendance",
+        "fullPath": "/v1/tong-place-attendances/qr-attendance",
+        "methodName": "createTongPlaceAttendanceWithQR",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "line": 1552,
+        "priority": "CRITICAL"
+      },
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/tong-place-attendances",
+        "route": "/leave-work",
+        "fullPath": "/v1/tong-place-attendances/leave-work",
+        "methodName": "updateLeaveWorkTime",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/tong-place-attendances/tong-place-attendances.controller.ts",
+        "line": 2438,
+        "priority": "CRITICAL"
+      }
+    ],
+    "phase2_high": [
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/emergency-sirens",
+        "route": "settings/:tongPlaceUUID",
+        "fullPath": "/v1/emergency-sirenssettings/:tongPlaceUUID",
+        "methodName": "updateSettings",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/emergency-sirens/emergency-sirens.controller.ts",
+        "line": 1863,
+        "priority": "HIGH"
+      }
+    ],
+    "phase3_medium": [
+      {
+        "method": "PATCH",
+        "controllerPath": "/v1/profiles",
+        "route": "/",
+        "fullPath": "/v1/profiles/",
+        "methodName": "updateProfile",
+        "file": "/mnt/d/claude_project/tongpeople/HongTongAPI-develop/src/handler/profiles/profiles.controller.ts",
+        "line": 176,
+        "priority": "MEDIUM"
+      }
+    ]
+  }
+}

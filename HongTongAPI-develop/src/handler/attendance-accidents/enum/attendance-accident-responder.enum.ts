@@ -1,0 +1,12 @@
+export type AttendanceAccidentResponder =
+  keyof typeof ATTENDANCE_ACCIDENT_RESPONDER;
+export enum ATTENDANCE_ACCIDENT_RESPONDER {
+  CONTRACTOR = 'CONTRACTOR',
+  PARTNER_COMPANY = 'PARTNER_COMPANY',
+  TONG_PLACE = 'TONG_PLACE',
+}
+export enum ATTENDANCE_ACCIDENT_SWAGGER {
+  CONTRACTOR = '시공사',
+  PARTNER_COMPANY = '협력사',
+  TONG_PLACE = '현장',
+}

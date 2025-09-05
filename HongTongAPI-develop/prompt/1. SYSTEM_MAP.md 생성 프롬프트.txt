@@ -1,0 +1,75 @@
+1. SYSTEM_MAP.md 생성 프롬프트
+markdown## 🗺️ SYSTEM_MAP.md 생성 작업
+
+### 목표
+프로젝트의 전체 구조를 한눈에 파악할 수 있는 시스템 맵을 생성합니다. 이 문서는 향후 모든 세부 문서화 작업의 네비게이션 역할을 합니다.
+
+### 사전 준비
+먼저 `/SYSTEM_ARCHITECTURE.md` 파일을 읽고 전체 아키텍처를 이해하세요.
+
+### 분석 작업
+
+1. **프로젝트 구조 스캔**
+```bash
+# 전체 디렉토리 구조 파악
+find . -type d -name "node_modules" -prune -o -type d -print | grep -v node_modules | sort
+
+# 주요 소스 파일 분포 확인
+find ./src -name "*.ts" -o -name "*.js" | grep -E "(controller|service|module|entity|dto)" | wc -l
+
+모듈별 분석
+
+bash# 각 모듈의 핵심 파일 확인
+for dir in ./src/modules/*; do
+  echo "=== $(basename $dir) ==="
+  find "$dir" -name "*.module.ts" -o -name "*.controller.ts" -o -name "*.service.ts" | head -5
+done
+
+의존성 관계 파악
+
+
+각 모듈의 imports 분석
+모듈 간 상호 참조 확인
+공통 모듈 식별
+
+문서 구조
+생성할 SYSTEM_MAP.md는 다음 구조를 따르세요:
+markdown# 현장통 시스템 맵
+
+## 1. 프로젝트 구조 개요
+[전체 폴더 트리 - 2단계 깊이까지]
+
+## 2. 핵심 모듈 맵
+### 2.1 비즈니스 모듈
+- 각 모듈의 위치와 핵심 책임
+- 모듈 간 의존 관계
+
+### 2.2 공통 모듈
+- 인증/인가
+- 데이터베이스
+- 유틸리티
+
+## 3. 레이어 구조
+[Controller → Service → Repository 구조 설명]
+
+## 4. 주요 진입점
+- API 라우트 구조
+- 주요 엔드포인트 그룹
+
+## 5. 데이터 흐름
+[요청 → 응답 기본 플로우]
+
+## 6. 파일 명명 규칙
+[발견한 패턴 문서화]
+품질 기준
+
+구체성: 전체 내용을 빠짐없이 작성
+시각성: 트리 구조와 다이어그램 활용
+실용성: 개발자가 즉시 위치를 찾을 수 있도록
+
+참고사항
+
+SYSTEM_ARCHITECTURE.md의 아키텍처 설계와 실제 코드 구조를 비교
+불일치 발견 시 명시적으로 표시
+각 모듈의 실제 파일 개수 포함
+

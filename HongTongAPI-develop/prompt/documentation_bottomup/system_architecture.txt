@@ -1,0 +1,199 @@
+# System Architecture Documentation Task Instructions
+
+## Overview
+Create comprehensive System Architecture documentation by analyzing all project documentation and source code to produce a complete architectural overview suitable for AI-assisted code reconstruction.
+
+## Prerequisites
+1. **MANDATORY**: Read PRD.md before ANY operation
+2. Locate and read SYSTEM_NAVIGATOR_INDEX.md and SYSTEM_NAVIGATOR_OVERVIEW.md
+3. Prepare documentation workspace with progress tracking
+
+## Task Execution Steps
+
+### Phase 1: Document Analysis and Planning
+1. **Read Navigation Documents**
+  - Open SYSTEM_NAVIGATOR_INDEX.md
+  - Open SYSTEM_NAVIGATOR_OVERVIEW.md
+  - Extract all referenced document paths and domain mappings
+
+2. **Create Analysis Checklist**
+  - Generate `system_architecture_analysis_checklist.yaml` with structure:
+  ```yaml
+  analysis_checklist:
+    navigation_docs:
+      - path: SYSTEM_NAVIGATOR_INDEX.md
+        status: pending
+        priority: critical
+      - path: SYSTEM_NAVIGATOR_OVERVIEW.md
+        status: pending
+        priority: critical
+    
+    domain_docs:
+      - domain_id: D01
+        path: docs/domains/DOMAIN_D01_*.md
+        status: pending
+        priority: high
+        category: Infrastructure
+    
+    indexed_files:
+      - id: 001
+        path: docs/.claude/README.md
+        source: .claude/settings.local.json
+        status: pending
+        priority: medium
+    
+    critical_code_files:
+      - path: src/main.ts
+        reason: Application entry point
+        status: pending
+
+Prioritize Analysis Order
+
+Critical: Navigation documents, main configuration files
+High: Core domain documents (Infrastructure, Core categories)
+Medium: Business domain documents and implementations
+Low: Support domains and auxiliary files
+
+
+
+Phase 2: Sequential Document Processing
+
+Process Each Document
+
+Read document completely
+Extract architectural insights
+Note relationships and dependencies
+Update checklist status to "completed"
+Record insights in temporary notes
+
+
+Verify Against Source
+
+For each documented file, verify actual source exists
+Compare documentation accuracy with implementation
+Log discrepancies in documentation_issues.md:
+
+markdown## Documentation Issues Log
+
+### Issue #001
+- Document: docs/src/handler/users/README.md
+- Type: Mismatch
+- Description: Documentation states 5 endpoints, source has 7
+- Action: Update documentation
+- Status: Pending
+
+Track Progress
+
+Update documentation_progress.md after each domain:
+
+markdown## System Architecture Documentation Progress
+
+### Overall Progress: 45%
+
+#### Completed:
+- [x] Navigation documents analysis
+- [x] Domain D01-D05 documentation review
+- [x] Core infrastructure code analysis
+
+#### In Progress:
+- [ ] Domain D06-D10 analysis (60% complete)
+
+#### Pending:
+- [ ] Remaining domains (D11-D44)
+- [ ] Integration patterns synthesis
+- [ ] Architecture diagram generation
+
+
+Phase 3: Architecture Documentation Creation
+
+Document Structure
+
+Create system_architecture.md with sections:
+
+Executive Summary
+System Overview
+Architectural Principles
+Technology Stack
+Component Architecture
+Data Architecture
+Integration Patterns
+Security Architecture
+Deployment Architecture
+Cross-cutting Concerns
+
+
+
+
+Handle Large Documents
+
+Monitor document size (threshold: 500KB)
+Split when necessary:
+markdown<!-- system_architecture_0.md -->
+# System Architecture Documentation - Part 0: Overview & Core
+
+> **Document Series**: This is part 0 of the System Architecture documentation.
+> **Next Document**: [system_architecture_1.md](./system_architecture_1.md) - Business Domains
+
+<!-- system_architecture_1.md -->
+# System Architecture Documentation - Part 1: Business Domains
+
+> **Document Series**: This is part 1 of the System Architecture documentation.
+> **Previous Document**: [system_architecture_0.md](./system_architecture_0.md) - Overview & Core
+> **Next Document**: [system_architecture_2.md](./system_architecture_2.md) - Infrastructure & Operations
+
+
+
+
+Phase 4: Quality Assurance
+
+Completeness Check
+
+Verify 100% checklist completion
+Ensure all domains covered
+Validate all critical files analyzed
+
+
+Consistency Validation
+
+Cross-reference with navigation documents
+Verify terminology consistency
+Validate architectural patterns
+
+
+AI Readability Test
+
+Ensure clear hierarchical structure
+Verify all decisions explained with rationale
+Include concrete examples for patterns
+
+
+
+Output Artifacts
+
+system_architecture_analysis_checklist.yaml - Analysis tracking
+documentation_progress.md - Progress reporting
+documentation_issues.md - Issue tracking
+system_architecture.md (or split series) - Final architecture documentation
+
+Execution Guidelines
+
+Process documents sequentially, not in parallel
+Update progress after each major section
+Maintain context by referencing related documents
+Focus on architectural decisions and their rationale
+Extract patterns and principles, not just structure
+
+Recovery Instructions
+If restarting:
+
+Check documentation_progress.md for last completed section
+Load system_architecture_analysis_checklist.yaml
+Resume from last pending item
+Merge any partial work from previous session
+
+Success Criteria
+
+All documents in checklist marked complete
+Architecture documentation covers all system aspects
+Issues log addressed or documented
+Document suitable for AI code generation

@@ -1,0 +1,167 @@
+Comprehensive Documentation Quality Assurance & Domain Validation
+🎯 Mission
+Systematically audit all domain documents and file classifications for accuracy, completeness, and proper domain assignment.
+📋 Execution Protocol
+Phase 1: Navigation Document Audit
+bash# 1.1 Domain Inventory & Validation
+"Scan SYSTEM_NAVIGATOR.md and create comprehensive audit:
+1. List ALL domain entries (D01-D[MAX])
+2. Verify each domain link points to existing file
+3. Check domain descriptions for accuracy
+4. Validate file count claims match actual assignments
+5. Record any inconsistencies or missing elements"
+
+# 1.2 Domain Document Existence Check
+"For each domain listed in navigator:
+1. Confirm domain document exists at specified path
+2. Verify document opens and contains required sections
+3. Check last update dates for staleness
+4. Flag any missing or corrupted domain files"
+Phase 2: Deep Content Validation
+bash# 2.1 Individual Domain Document Review
+"For each domain document sequentially:
+1. Read complete document content
+2. Verify domain overview matches navigator description
+3. Check component analysis accuracy against actual system
+4. Validate technical details for correctness
+5. Confirm file index section exists and is complete
+6. Note any content issues, inaccuracies, or gaps"
+
+# 2.2 File Classification Analysis
+"For each indexed file in current domain:
+1. Read actual file content thoroughly
+2. Determine primary function and business purpose
+3. Assess if current domain assignment is appropriate
+4. Identify if file belongs in different domain
+5. Check for multi-domain relevance requiring cross-references"
+Phase 3: Issue Documentation & Tracking
+bash# 3.1 Issue Categorization
+"Document findings in structured format:
+1. CONTENT_ERRORS: Factual inaccuracies in domain descriptions
+2. CLASSIFICATION_ERRORS: Files assigned to wrong domains
+3. MISSING_CONTENT: Incomplete sections or missing information
+4. FORMAT_ISSUES: Inconsistent formatting or structure
+5. CROSS_REFERENCE_ERRORS: Broken or missing relationships"
+
+# 3.2 Issue Tracking Setup
+"Create/update docs/doc_issues.md with:
+| Issue ID | Type | Domain | File | Description | Priority | Status |
+|----------|------|---------|------|-------------|----------|--------|
+[Systematic logging of all identified problems]"
+Phase 4: Systematic Corrections
+bash# 4.1 File Reclassification
+"For files requiring domain reassignment:
+1. Remove file entry from current domain document
+2. Add file entry to correct domain document
+3. Update file index in SYSTEM_NAVIGATOR.md
+4. Update cross-references in both domains
+5. Adjust file counts in affected domains"
+
+# 4.2 Content Corrections
+"For identified content issues:
+1. Research correct information from source files
+2. Update domain document content
+3. Verify technical accuracy
+4. Update last modified dates
+5. Cross-check for consistency across related domains"
+Phase 5: Quality Control Loop
+bash# 5.1 Validation Cycle
+"After each batch of corrections:
+1. Re-verify affected domain documents
+2. Check cross-reference integrity
+3. Validate file count accuracy
+4. Confirm format consistency
+5. Update issue tracking status"
+
+# 5.2 Progress Tracking
+"Maintain audit progress:
+- Domains reviewed: X of Y
+- Files validated: X of Z
+- Issues identified: X
+- Issues resolved: Y
+- Remaining work: Z domains, W files"
+📊 Audit Templates
+Domain Validation Checklist
+markdown## Domain D[XX] Audit Results
+**Document Path**: [Verified/Missing/Broken]
+**Content Quality**: [Accurate/Needs_Updates/Major_Issues]
+**File Index**: [Complete/Partial/Missing]
+**File Count**: [Claimed: X, Actual: Y, Match: Yes/No]
+**Classification Issues**: [None/Minor/Major - details]
+**Required Actions**: [List of needed corrections]
+File Classification Assessment
+markdown## File Classification Review
+**File ID**: [XXX]
+**Current Domain**: D[XX]
+**File Purpose**: [Actual function from content analysis]
+**Recommended Domain**: D[YY] or [Keep Current]
+**Rationale**: [Why reassignment needed or current is correct]
+**Cross-Domain Relevance**: [None/D[XX],D[YY]]
+🔄 Resumption Protocol
+Work Continuation
+bash# When resuming audit work:
+"Check docs/doc_issues.md for:
+1. Last completed domain number
+2. Current issue count and status
+3. Pending corrections list
+4. Priority items requiring immediate attention
+5. Continue from next unaudited domain"
+Progress Validation
+bash# Verify completion status:
+"Confirm audit completeness:
+1. All domains D01-D[MAX] reviewed
+2. All indexed files classified correctly
+3. All identified issues resolved
+4. Cross-references validated
+5. Format consistency achieved"
+📝 Issue Documentation Format
+docs/doc_issues.md Structure
+markdown# Documentation Quality Audit Report
+
+## Audit Summary
+**Total Domains**: [Number]
+**Domains Audited**: [Number] ([Percentage]%)
+**Total Files**: [Number]
+**Files Validated**: [Number] ([Percentage]%)
+**Issues Identified**: [Number]
+**Issues Resolved**: [Number]
+**Last Updated**: [Timestamp]
+
+## Critical Issues
+| ID | Type | Domain | Description | Status | Priority |
+|----|------|---------|-------------|--------|----------|
+
+## Domain Classification Changes
+| File ID | From Domain | To Domain | Rationale | Status |
+|---------|-------------|-----------|-----------|--------|
+
+## Content Corrections Made
+| Domain | Section | Issue | Correction | Date |
+|---------|---------|-------|------------|------|
+
+## Outstanding Issues
+[List of unresolved problems requiring attention]
+
+## Validation Status
+- [ ] All domains audited
+- [ ] All files classified correctly
+- [ ] All cross-references verified
+- [ ] Format consistency achieved
+- [ ] Content accuracy validated
+🚀 Execution Commands
+Start comprehensive audit:
+
+Inventory: List all domains and files systematically
+Validate: Review each domain document and file classification
+Document: Record all issues in structured format
+Correct: Fix identified problems systematically
+Verify: Confirm corrections and completeness
+Report: Update doc_issues.md with final status
+
+Resume audit from interruption:
+
+Check: Review doc_issues.md for last position
+Continue: From next unaudited domain/file
+Maintain: Issue tracking and progress logging
+
+Execute systematic quality assurance now, ensuring zero tolerance for classification errors or content inaccuracies.

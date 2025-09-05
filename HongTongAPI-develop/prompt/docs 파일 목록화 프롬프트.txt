@@ -1,0 +1,9 @@
+### Phase 1: 문서 인벤토리 생성
+```bash
+# 1.1 전체 문서 목록 생성
+find docs/ -name "*.md" -type f | sort > document_inventory.txt
+
+# 1.2 통계 정보 추가
+echo "=== 문서 통계 ===" >> document_inventory.txt
+echo "총 문서 수: $(find docs/ -name "*.md" | wc -l)" >> document_inventory.txt
+echo "생성일: $(date)" >> document_inventory.txt

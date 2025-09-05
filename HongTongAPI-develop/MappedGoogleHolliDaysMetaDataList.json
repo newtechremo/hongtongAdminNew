@@ -1,0 +1,1382 @@
+[
+  {
+    "nationalName": "Afghanistan",
+    "calendarId": "en.af#holiday@group.v.calendar.google.com",
+    "nationalCode": "fa-AF",
+    "timeZone": "Asia/Kabul"
+  },
+  {
+    "nationalName": "Albania",
+    "calendarId": "en.al#holiday@group.v.calendar.google.com",
+    "nationalCode": "sq-AL",
+    "timeZone": "Europe/Tirane"
+  },
+  {
+    "nationalName": "Algeria",
+    "calendarId": "en.dz#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-DZ",
+    "timeZone": "Africa/Algiers"
+  },
+  {
+    "nationalName": "American Samoa",
+    "calendarId": "en.as#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-AS",
+    "timeZone": "Pacific/Pago_Pago"
+  },
+  {
+    "nationalName": "Andorra",
+    "calendarId": "en.ad#holiday@group.v.calendar.google.com",
+    "nationalCode": "ca-AD",
+    "timeZone": "Europe/Andorra"
+  },
+  {
+    "nationalName": "Angola",
+    "calendarId": "en.ao#holiday@group.v.calendar.google.com",
+    "nationalCode": "pt-AO",
+    "timeZone": "Africa/Luanda"
+  },
+  {
+    "nationalName": "Anguilla",
+    "calendarId": "en.ai#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-AI",
+    "timeZone": "America/Anguilla"
+  },
+  {
+    "nationalName": "Antigua and Barbuda",
+    "calendarId": "en.ag#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-AG",
+    "timeZone": "America/Antigua"
+  },
+  {
+    "nationalName": "Argentina",
+    "calendarId": "en.ar#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-AR",
+    "timeZone": "America/Argentina/Buenos_Aires"
+  },
+  {
+    "nationalName": "Armenia",
+    "calendarId": "en.am#holiday@group.v.calendar.google.com",
+    "nationalCode": "hy-AM",
+    "timeZone": "Asia/Yerevan"
+  },
+  {
+    "nationalName": "Aruba",
+    "calendarId": "en.aw#holiday@group.v.calendar.google.com",
+    "nationalCode": "nl-AW",
+    "timeZone": "America/Aruba"
+  },
+  {
+    "nationalName": "Australia",
+    "calendarId": "en.australian#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-AU",
+    "timeZone": "Australia/Sydney"
+  },
+  {
+    "nationalName": "Austria",
+    "calendarId": "en.austrian#holiday@group.v.calendar.google.com",
+    "nationalCode": "de-AT",
+    "timeZone": "Europe/Vienna"
+  },
+  {
+    "nationalName": "Azerbaijan",
+    "calendarId": "en.az#holiday@group.v.calendar.google.com",
+    "nationalCode": "az-AZ",
+    "timeZone": "Asia/Baku"
+  },
+  {
+    "nationalName": "Bahamas",
+    "calendarId": "en.bs#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-BS",
+    "timeZone": "America/Nassau"
+  },
+  {
+    "nationalName": "Bahrain",
+    "calendarId": "en.bh#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-BH",
+    "timeZone": "Asia/Bahrain"
+  },
+  {
+    "nationalName": "Bangladesh",
+    "calendarId": "en.bd#holiday@group.v.calendar.google.com",
+    "nationalCode": "bn-BD",
+    "timeZone": "Asia/Dhaka"
+  },
+  {
+    "nationalName": "Barbados",
+    "calendarId": "en.bb#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-BB",
+    "timeZone": "America/Barbados"
+  },
+  {
+    "nationalName": "Belarus",
+    "calendarId": "en.by#holiday@group.v.calendar.google.com",
+    "nationalCode": "be-BY",
+    "timeZone": "Europe/Minsk"
+  },
+  {
+    "nationalName": "Belgium",
+    "calendarId": "en.be#holiday@group.v.calendar.google.com",
+    "nationalCode": "nl-BE",
+    "timeZone": "Europe/Brussels"
+  },
+  {
+    "nationalName": "Belize",
+    "calendarId": "en.bz#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-BZ",
+    "timeZone": "America/Belize"
+  },
+  {
+    "nationalName": "Benin",
+    "calendarId": "en.bj#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-BJ",
+    "timeZone": "Africa/Porto-Novo"
+  },
+  {
+    "nationalName": "Bermuda",
+    "calendarId": "en.bm#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-BM",
+    "timeZone": "Atlantic/Bermuda"
+  },
+  {
+    "nationalName": "Bhutan",
+    "calendarId": "en.bt#holiday@group.v.calendar.google.com",
+    "nationalCode": "dz-BT",
+    "timeZone": "Asia/Thimphu"
+  },
+  {
+    "nationalName": "Bolivia",
+    "calendarId": "en.bo#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-BO",
+    "timeZone": "America/La_Paz"
+  },
+  {
+    "nationalName": "Bosnia and Herzegovina",
+    "calendarId": "en.ba#holiday@group.v.calendar.google.com",
+    "nationalCode": "bs-BA",
+    "timeZone": "Europe/Sarajevo"
+  },
+  {
+    "nationalName": "Botswana",
+    "calendarId": "en.bw#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-BW",
+    "timeZone": "Africa/Gaborone"
+  },
+  {
+    "nationalName": "Brazil",
+    "calendarId": "en.brazilian#holiday@group.v.calendar.google.com",
+    "nationalCode": "pt-BR",
+    "timeZone": "America/Sao_Paulo"
+  },
+  {
+    "nationalName": "British Virgin Islands",
+    "calendarId": "en.vg#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-VG",
+    "timeZone": "America/Tortola"
+  },
+  {
+    "nationalName": "Brunei Darussalam",
+    "calendarId": "en.bn#holiday@group.v.calendar.google.com",
+    "nationalCode": "ms-BN",
+    "timeZone": "Asia/Brunei"
+  },
+  {
+    "nationalName": "Bulgaria",
+    "calendarId": "en.bulgarian#holiday@group.v.calendar.google.com",
+    "nationalCode": "bg-BG",
+    "timeZone": "Europe/Sofia"
+  },
+  {
+    "nationalName": "Burkina Faso",
+    "calendarId": "en.bf#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-BF",
+    "timeZone": "Africa/Ouagadougou"
+  },
+  {
+    "nationalName": "Burundi",
+    "calendarId": "en.bi#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-BI",
+    "timeZone": "Africa/Bujumbura"
+  },
+  {
+    "nationalName": "Cambodia",
+    "calendarId": "en.kh#holiday@group.v.calendar.google.com",
+    "nationalCode": "km-KH",
+    "timeZone": "Asia/Phnom_Penh"
+  },
+  {
+    "nationalName": "Cameroon",
+    "calendarId": "en.cm#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-CM",
+    "timeZone": "Africa/Douala"
+  },
+  {
+    "nationalName": "Canada",
+    "calendarId": "en.canadian#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-CA",
+    "timeZone": "America/Toronto"
+  },
+  {
+    "nationalName": "Cape Verde",
+    "calendarId": "en.cv#holiday@group.v.calendar.google.com",
+    "nationalCode": "pt-CV",
+    "timeZone": "Atlantic/Cape_Verde"
+  },
+  {
+    "nationalName": "Cayman Islands",
+    "calendarId": "en.ky#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-KY",
+    "timeZone": "America/Cayman"
+  },
+  {
+    "nationalName": "Central African Republic",
+    "calendarId": "en.cf#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-CF",
+    "timeZone": "Africa/Bangui"
+  },
+  {
+    "nationalName": "Chad",
+    "calendarId": "en.td#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-TD",
+    "timeZone": "Africa/Ndjamena"
+  },
+  {
+    "nationalName": "Chile",
+    "calendarId": "en.cl#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-CL",
+    "timeZone": "America/Santiago"
+  },
+  {
+    "nationalName": "China",
+    "calendarId": "en.china#holiday@group.v.calendar.google.com",
+    "nationalCode": "zh-CN",
+    "timeZone": "Asia/Shanghai"
+  },
+  {
+    "nationalName": "Colombia",
+    "calendarId": "en.co#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-CO",
+    "timeZone": "America/Bogota"
+  },
+  {
+    "nationalName": "Comoros",
+    "calendarId": "en.km#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-KM",
+    "timeZone": "Indian/Comoro"
+  },
+  {
+    "nationalName": "Congo",
+    "calendarId": "en.cg#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-CG",
+    "timeZone": "Africa/Brazzaville"
+  },
+  {
+    "nationalName": "Cook Islands",
+    "calendarId": "en.ck#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-CK",
+    "timeZone": "Pacific/Rarotonga"
+  },
+  {
+    "nationalName": "Costa Rica",
+    "calendarId": "en.cr#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-CR",
+    "timeZone": "America/Costa_Rica"
+  },
+  {
+    "nationalName": "Côte d'Ivoire",
+    "calendarId": "en.ci#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-CI",
+    "timeZone": "Africa/Abidjan"
+  },
+  {
+    "nationalName": "Croatia",
+    "calendarId": "en.croatian#holiday@group.v.calendar.google.com",
+    "nationalCode": "hr-HR",
+    "timeZone": "Europe/Zagreb"
+  },
+  {
+    "nationalName": "Cuba",
+    "calendarId": "en.cu#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-CU",
+    "timeZone": "America/Havana"
+  },
+  {
+    "nationalName": "Curaçao",
+    "calendarId": "en.cw#holiday@group.v.calendar.google.com",
+    "nationalCode": "nl-CW",
+    "timeZone": "America/Curacao"
+  },
+  {
+    "nationalName": "Cyprus",
+    "calendarId": "en.cy#holiday@group.v.calendar.google.com",
+    "nationalCode": "el-CY",
+    "timeZone": "Asia/Nicosia"
+  },
+  {
+    "nationalName": "Czechia",
+    "calendarId": "en.czech#holiday@group.v.calendar.google.com",
+    "nationalCode": "cs-CZ",
+    "timeZone": "Europe/Prague"
+  },
+  {
+    "nationalName": "Democratic People's Republic of Korea",
+    "calendarId": "en.kp#holiday@group.v.calendar.google.com",
+    "nationalCode": "ko-KP",
+    "timeZone": "Asia/Pyongyang"
+  },
+  {
+    "nationalName": "Denmark",
+    "calendarId": "en.danish#holiday@group.v.calendar.google.com",
+    "nationalCode": "da-DK",
+    "timeZone": "Europe/Copenhagen"
+  },
+  {
+    "nationalName": "Djibouti",
+    "calendarId": "en.dj#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-DJ",
+    "timeZone": "Africa/Djibouti"
+  },
+  {
+    "nationalName": "Dominica",
+    "calendarId": "en.dm#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-DM",
+    "timeZone": "America/Dominica"
+  },
+  {
+    "nationalName": "Dominican Republic",
+    "calendarId": "en.do#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-DO",
+    "timeZone": "America/Santo_Domingo"
+  },
+  {
+    "nationalName": "Ecuador",
+    "calendarId": "en.ec#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-EC",
+    "timeZone": "America/Guayaquil"
+  },
+  {
+    "nationalName": "Egypt",
+    "calendarId": "en.eg#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-EG",
+    "timeZone": "Africa/Cairo"
+  },
+  {
+    "nationalName": "El Salvador",
+    "calendarId": "en.sv#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-SV",
+    "timeZone": "America/El_Salvador"
+  },
+  {
+    "nationalName": "Equatorial Guinea",
+    "calendarId": "en.gq#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-GQ",
+    "timeZone": "Africa/Malabo"
+  },
+  {
+    "nationalName": "Eritrea",
+    "calendarId": "en.er#holiday@group.v.calendar.google.com",
+    "nationalCode": "ti-ER",
+    "timeZone": "Africa/Asmara"
+  },
+  {
+    "nationalName": "Estonia",
+    "calendarId": "en.ee#holiday@group.v.calendar.google.com",
+    "nationalCode": "et-EE",
+    "timeZone": "Europe/Tallinn"
+  },
+  {
+    "nationalName": "Ethiopia",
+    "calendarId": "en.et#holiday@group.v.calendar.google.com",
+    "nationalCode": "am-ET",
+    "timeZone": "Africa/Addis_Ababa"
+  },
+  {
+    "nationalName": "Falkland Islands (Malvinas)",
+    "calendarId": "en.fk#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-FK",
+    "timeZone": "Atlantic/Stanley"
+  },
+  {
+    "nationalName": "Faroe Islands",
+    "calendarId": "en.fo#holiday@group.v.calendar.google.com",
+    "nationalCode": "fo-FO",
+    "timeZone": "Atlantic/Faroe"
+  },
+  {
+    "nationalName": "Federated States of Micronesia",
+    "calendarId": "en.fm#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-FM",
+    "timeZone": "Pacific/Pohnpei"
+  },
+  {
+    "nationalName": "Fiji",
+    "calendarId": "en.fj#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-FJ",
+    "timeZone": "Pacific/Fiji"
+  },
+  {
+    "nationalName": "Finland",
+    "calendarId": "en.finnish#holiday@group.v.calendar.google.com",
+    "nationalCode": "fi-FI",
+    "timeZone": "Europe/Helsinki"
+  },
+  {
+    "nationalName": "France",
+    "calendarId": "en.french#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-FR",
+    "timeZone": "Europe/Paris"
+  },
+  {
+    "nationalName": "French Guiana",
+    "calendarId": "en.gf#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-GF",
+    "timeZone": "America/Cayenne"
+  },
+  {
+    "nationalName": "French Polynesia",
+    "calendarId": "en.pf#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-PF",
+    "timeZone": "Pacific/Tahiti"
+  },
+  {
+    "nationalName": "Gabon",
+    "calendarId": "en.ga#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-GA",
+    "timeZone": "Africa/Libreville"
+  },
+  {
+    "nationalName": "Gambia",
+    "calendarId": "en.gm#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-GM",
+    "timeZone": "Africa/Banjul"
+  },
+  {
+    "nationalName": "Georgia",
+    "calendarId": "en.ge#holiday@group.v.calendar.google.com",
+    "nationalCode": "ka-GE",
+    "timeZone": "Asia/Tbilisi"
+  },
+  {
+    "nationalName": "Germany",
+    "calendarId": "en.german#holiday@group.v.calendar.google.com",
+    "nationalCode": "de-DE",
+    "timeZone": "Europe/Berlin"
+  },
+  {
+    "nationalName": "Ghana",
+    "calendarId": "en.gh#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-GH",
+    "timeZone": "Africa/Accra"
+  },
+  {
+    "nationalName": "Gibraltar",
+    "calendarId": "en.gi#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-GI",
+    "timeZone": "Europe/Gibraltar"
+  },
+  {
+    "nationalName": "Greece",
+    "calendarId": "en.greek#holiday@group.v.calendar.google.com",
+    "nationalCode": "el-GR",
+    "timeZone": "Europe/Athens"
+  },
+  {
+    "nationalName": "Greenland",
+    "calendarId": "en.gl#holiday@group.v.calendar.google.com",
+    "nationalCode": "kl-GL",
+    "timeZone": "America/Godthab"
+  },
+  {
+    "nationalName": "Grenada",
+    "calendarId": "en.gd#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-GD",
+    "timeZone": "America/Grenada"
+  },
+  {
+    "nationalName": "Guam",
+    "calendarId": "en.gu#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-GU",
+    "timeZone": "Pacific/Guam"
+  },
+  {
+    "nationalName": "Guatemala",
+    "calendarId": "en.gt#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-GT",
+    "timeZone": "America/Guatemala"
+  },
+  {
+    "nationalName": "Guernsey",
+    "calendarId": "en.gg#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-GG",
+    "timeZone": "Europe/Guernsey"
+  },
+  {
+    "nationalName": "Guinea",
+    "calendarId": "en.gn#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-GN",
+    "timeZone": "Africa/Conakry"
+  },
+  {
+    "nationalName": "Guinea-Bissau",
+    "calendarId": "en.gw#holiday@group.v.calendar.google.com",
+    "nationalCode": "pt-GW",
+    "timeZone": "Africa/Bissau"
+  },
+  {
+    "nationalName": "Guyana",
+    "calendarId": "en.gy#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-GY",
+    "timeZone": "America/Guyana"
+  },
+  {
+    "nationalName": "Haiti",
+    "calendarId": "en.ht#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-HT",
+    "timeZone": "America/Port-au-Prince"
+  },
+  {
+    "nationalName": "Holy See (Vatican City State)",
+    "calendarId": "en.va#holiday@group.v.calendar.google.com",
+    "nationalCode": "it-VA",
+    "timeZone": "Europe/Vatican"
+  },
+  {
+    "nationalName": "Honduras",
+    "calendarId": "en.hn#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-HN",
+    "timeZone": "America/Tegucigalpa"
+  },
+  {
+    "nationalName": "Hong Kong",
+    "calendarId": "en.hong_kong#holiday@group.v.calendar.google.com",
+    "nationalCode": "zh-HK",
+    "timeZone": "Asia/Hong_Kong"
+  },
+  {
+    "nationalName": "Hungary",
+    "calendarId": "en.hungarian#holiday@group.v.calendar.google.com",
+    "nationalCode": "hu-HU",
+    "timeZone": "Europe/Budapest"
+  },
+  {
+    "nationalName": "Iceland",
+    "calendarId": "en.is#holiday@group.v.calendar.google.com",
+    "nationalCode": "is-IS",
+    "timeZone": "Atlantic/Reykjavik"
+  },
+  {
+    "nationalName": "India",
+    "calendarId": "en.indian#holiday@group.v.calendar.google.com",
+    "nationalCode": "hi-IN",
+    "timeZone": "Asia/Kolkata"
+  },
+  {
+    "nationalName": "Indonesia",
+    "calendarId": "en.indonesian#holiday@group.v.calendar.google.com",
+    "nationalCode": "id-ID",
+    "timeZone": "Asia/Jakarta"
+  },
+  {
+    "nationalName": "Iraq",
+    "calendarId": "en.iq#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-IQ",
+    "timeZone": "Asia/Baghdad"
+  },
+  {
+    "nationalName": "Ireland",
+    "calendarId": "en.irish#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-IE",
+    "timeZone": "Europe/Dublin"
+  },
+  {
+    "nationalName": "Islamic Republic of Iran",
+    "calendarId": "en.ir#holiday@group.v.calendar.google.com",
+    "nationalCode": "fa-IR",
+    "timeZone": "Asia/Tehran"
+  },
+  {
+    "nationalName": "Isle of Man",
+    "calendarId": "en.im#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-IM",
+    "timeZone": "Europe/Isle_of_Man"
+  },
+  {
+    "nationalName": "Israel",
+    "calendarId": "en.jewish#holiday@group.v.calendar.google.com",
+    "nationalCode": "he-IL",
+    "timeZone": "Asia/Jerusalem"
+  },
+  {
+    "nationalName": "Italy",
+    "calendarId": "en.italian#holiday@group.v.calendar.google.com",
+    "nationalCode": "it-IT",
+    "timeZone": "Europe/Rome"
+  },
+  {
+    "nationalName": "Jamaica",
+    "calendarId": "en.jm#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-JM",
+    "timeZone": "America/Jamaica"
+  },
+  {
+    "nationalName": "Japan",
+    "calendarId": "en.japanese#holiday@group.v.calendar.google.com",
+    "nationalCode": "ja-JP",
+    "timeZone": "Asia/Tokyo"
+  },
+  {
+    "nationalName": "Jersey",
+    "calendarId": "en.je#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-JE",
+    "timeZone": "Europe/Jersey"
+  },
+  {
+    "nationalName": "Jordan",
+    "calendarId": "en.jo#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-JO",
+    "timeZone": "Asia/Amman"
+  },
+  {
+    "nationalName": "Kazakhstan",
+    "calendarId": "en.kz#holiday@group.v.calendar.google.com",
+    "nationalCode": "kk-KZ",
+    "timeZone": "Asia/Almaty"
+  },
+  {
+    "nationalName": "Kenya",
+    "calendarId": "en.ke#holiday@group.v.calendar.google.com",
+    "nationalCode": "sw-KE",
+    "timeZone": "Africa/Nairobi"
+  },
+  {
+    "nationalName": "Kiribati",
+    "calendarId": "en.ki#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-KI",
+    "timeZone": "Pacific/Tarawa"
+  },
+  {
+    "nationalName": "Kuwait",
+    "calendarId": "en.kw#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-KW",
+    "timeZone": "Asia/Kuwait"
+  },
+  {
+    "nationalName": "Kyrgyzstan",
+    "calendarId": "en.kg#holiday@group.v.calendar.google.com",
+    "nationalCode": "ky-KG",
+    "timeZone": "Asia/Bishkek"
+  },
+  {
+    "nationalName": "Lao People's Democratic Republic",
+    "calendarId": "en.la#holiday@group.v.calendar.google.com",
+    "nationalCode": "lo-LA",
+    "timeZone": "Asia/Vientiane"
+  },
+  {
+    "nationalName": "Latvia",
+    "calendarId": "en.latvian#holiday@group.v.calendar.google.com",
+    "nationalCode": "lv-LV",
+    "timeZone": "Europe/Riga"
+  },
+  {
+    "nationalName": "Lebanon",
+    "calendarId": "en.lb#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-LB",
+    "timeZone": "Asia/Beirut"
+  },
+  {
+    "nationalName": "Lesotho",
+    "calendarId": "en.ls#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-LS",
+    "timeZone": "Africa/Maseru"
+  },
+  {
+    "nationalName": "Liberia",
+    "calendarId": "en.lr#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-LR",
+    "timeZone": "Africa/Monrovia"
+  },
+  {
+    "nationalName": "Libya",
+    "calendarId": "en.ly#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-LY",
+    "timeZone": "Africa/Tripoli"
+  },
+  {
+    "nationalName": "Liechtenstein",
+    "calendarId": "en.li#holiday@group.v.calendar.google.com",
+    "nationalCode": "de-LI",
+    "timeZone": "Europe/Vaduz"
+  },
+  {
+    "nationalName": "Lithuania",
+    "calendarId": "en.lithuanian#holiday@group.v.calendar.google.com",
+    "nationalCode": "lt-LT",
+    "timeZone": "Europe/Vilnius"
+  },
+  {
+    "nationalName": "Luxembourg",
+    "calendarId": "en.lu#holiday@group.v.calendar.google.com",
+    "nationalCode": "lb-LU",
+    "timeZone": "Europe/Luxembourg"
+  },
+  {
+    "nationalName": "Macao",
+    "calendarId": "en.mo#holiday@group.v.calendar.google.com",
+    "nationalCode": "zh-MO",
+    "timeZone": "Asia/Macau"
+  },
+  {
+    "nationalName": "Madagascar",
+    "calendarId": "en.mg#holiday@group.v.calendar.google.com",
+    "nationalCode": "mg-MG",
+    "timeZone": "Indian/Antananarivo"
+  },
+  {
+    "nationalName": "Malawi",
+    "calendarId": "en.mw#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-MW",
+    "timeZone": "Africa/Blantyre"
+  },
+  {
+    "nationalName": "Malaysia",
+    "calendarId": "en.malaysia#holiday@group.v.calendar.google.com",
+    "nationalCode": "ms-MY",
+    "timeZone": "Asia/Kuala_Lumpur"
+  },
+  {
+    "nationalName": "Maldives",
+    "calendarId": "en.mv#holiday@group.v.calendar.google.com",
+    "nationalCode": "dv-MV",
+    "timeZone": "Indian/Maldives"
+  },
+  {
+    "nationalName": "Mali",
+    "calendarId": "en.ml#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-ML",
+    "timeZone": "Africa/Bamako"
+  },
+  {
+    "nationalName": "Malta",
+    "calendarId": "en.mt#holiday@group.v.calendar.google.com",
+    "nationalCode": "mt-MT",
+    "timeZone": "Europe/Malta"
+  },
+  {
+    "nationalName": "Marshall Islands",
+    "calendarId": "en.mh#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-MH",
+    "timeZone": "Pacific/Majuro"
+  },
+  {
+    "nationalName": "Martinique",
+    "calendarId": "en.mq#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-MQ",
+    "timeZone": "America/Martinique"
+  },
+  {
+    "nationalName": "Mauritania",
+    "calendarId": "en.mr#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-MR",
+    "timeZone": "Africa/Nouakchott"
+  },
+  {
+    "nationalName": "Mauritius",
+    "calendarId": "en.mu#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-MU",
+    "timeZone": "Indian/Mauritius"
+  },
+  {
+    "nationalName": "Mayotte",
+    "calendarId": "en.yt#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-YT",
+    "timeZone": "Indian/Mayotte"
+  },
+  {
+    "nationalName": "Mexico",
+    "calendarId": "en.mexican#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-MX",
+    "timeZone": "America/Mexico_City"
+  },
+  {
+    "nationalName": "Moldova",
+    "calendarId": "en.md#holiday@group.v.calendar.google.com",
+    "nationalCode": "ro-MD",
+    "timeZone": "Europe/Chisinau"
+  },
+  {
+    "nationalName": "Monaco",
+    "calendarId": "en.mc#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-MC",
+    "timeZone": "Europe/Monaco"
+  },
+  {
+    "nationalName": "Mongolia",
+    "calendarId": "en.mn#holiday@group.v.calendar.google.com",
+    "nationalCode": "mn-MN",
+    "timeZone": "Asia/Ulaanbaatar"
+  },
+  {
+    "nationalName": "Montenegro",
+    "calendarId": "en.me#holiday@group.v.calendar.google.com",
+    "nationalCode": "sr-ME",
+    "timeZone": "Europe/Podgorica"
+  },
+  {
+    "nationalName": "Montserrat",
+    "calendarId": "en.ms#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-MS",
+    "timeZone": "America/Montserrat"
+  },
+  {
+    "nationalName": "Morocco",
+    "calendarId": "en.ma#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-MA",
+    "timeZone": "Africa/Casablanca"
+  },
+  {
+    "nationalName": "Mozambique",
+    "calendarId": "en.mz#holiday@group.v.calendar.google.com",
+    "nationalCode": "pt-MZ",
+    "timeZone": "Africa/Maputo"
+  },
+  {
+    "nationalName": "Myanmar",
+    "calendarId": "en.mm#holiday@group.v.calendar.google.com",
+    "nationalCode": "my-MM",
+    "timeZone": "Asia/Yangon"
+  },
+  {
+    "nationalName": "Namibia",
+    "calendarId": "en.na#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-NA",
+    "timeZone": "Africa/Windhoek"
+  },
+  {
+    "nationalName": "Nauru",
+    "calendarId": "en.nr#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-NR",
+    "timeZone": "Pacific/Nauru"
+  },
+  {
+    "nationalName": "Nepal",
+    "calendarId": "en.np#holiday@group.v.calendar.google.com",
+    "nationalCode": "ne-NP",
+    "timeZone": "Asia/Kathmandu"
+  },
+  {
+    "nationalName": "Netherlands",
+    "calendarId": "en.dutch#holiday@group.v.calendar.google.com",
+    "nationalCode": "nl-NL",
+    "timeZone": "Europe/Amsterdam"
+  },
+  {
+    "nationalName": "New Caledonia",
+    "calendarId": "en.nc#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-NC",
+    "timeZone": "Pacific/Noumea"
+  },
+  {
+    "nationalName": "New Zealand",
+    "calendarId": "en.new_zealand#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-NZ",
+    "timeZone": "Pacific/Auckland"
+  },
+  {
+    "nationalName": "Nicaragua",
+    "calendarId": "en.ni#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-NI",
+    "timeZone": "America/Managua"
+  },
+  {
+    "nationalName": "Niger",
+    "calendarId": "en.ne#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-NE",
+    "timeZone": "Africa/Niamey"
+  },
+  {
+    "nationalName": "Nigeria",
+    "calendarId": "en.ng#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-NG",
+    "timeZone": "Africa/Lagos"
+  },
+  {
+    "nationalName": "Northern Mariana Islands",
+    "calendarId": "en.mp#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-MP",
+    "timeZone": "Pacific/Saipan"
+  },
+  {
+    "nationalName": "Norway",
+    "calendarId": "en.norwegian#holiday@group.v.calendar.google.com",
+    "nationalCode": "nb-NO",
+    "timeZone": "Europe/Oslo"
+  },
+  {
+    "nationalName": "Oman",
+    "calendarId": "en.om#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-OM",
+    "timeZone": "Asia/Muscat"
+  },
+  {
+    "nationalName": "Pakistan",
+    "calendarId": "en.pk#holiday@group.v.calendar.google.com",
+    "nationalCode": "ur-PK",
+    "timeZone": "Asia/Karachi"
+  },
+  {
+    "nationalName": "Palau",
+    "calendarId": "en.pw#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-PW",
+    "timeZone": "Pacific/Palau"
+  },
+  {
+    "nationalName": "Panama",
+    "calendarId": "en.pa#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-PA",
+    "timeZone": "America/Panama"
+  },
+  {
+    "nationalName": "Papua New Guinea",
+    "calendarId": "en.pg#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-PG",
+    "timeZone": "Pacific/Port_Moresby"
+  },
+  {
+    "nationalName": "Paraguay",
+    "calendarId": "en.py#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-PY",
+    "timeZone": "America/Asuncion"
+  },
+  {
+    "nationalName": "Peru",
+    "calendarId": "en.pe#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-PE",
+    "timeZone": "America/Lima"
+  },
+  {
+    "nationalName": "Philippines",
+    "calendarId": "en.philippines#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-PH",
+    "timeZone": "Asia/Manila"
+  },
+  {
+    "nationalName": "Poland",
+    "calendarId": "en.polish#holiday@group.v.calendar.google.com",
+    "nationalCode": "pl-PL",
+    "timeZone": "Europe/Warsaw"
+  },
+  {
+    "nationalName": "Portugal",
+    "calendarId": "en.portuguese#holiday@group.v.calendar.google.com",
+    "nationalCode": "pt-PT",
+    "timeZone": "Europe/Lisbon"
+  },
+  {
+    "nationalName": "Puerto Rico",
+    "calendarId": "en.pr#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-PR",
+    "timeZone": "America/Puerto_Rico"
+  },
+  {
+    "nationalName": "Qatar",
+    "calendarId": "en.qa#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-QA",
+    "timeZone": "Asia/Qatar"
+  },
+  {
+    "nationalName": "Republic of Korea",
+    "calendarId": "en.south_korea#holiday@group.v.calendar.google.com",
+    "nationalCode": "ko-KR",
+    "timeZone": "Asia/Seoul"
+  },
+  {
+    "nationalName": "Réunion",
+    "calendarId": "en.re#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-RE",
+    "timeZone": "Indian/Reunion"
+  },
+  {
+    "nationalName": "Romania",
+    "calendarId": "en.romanian#holiday@group.v.calendar.google.com",
+    "nationalCode": "ro-RO",
+    "timeZone": "Europe/Bucharest"
+  },
+  {
+    "nationalName": "Russian Federation",
+    "calendarId": "en.russian#holiday@group.v.calendar.google.com",
+    "nationalCode": "ru-RU",
+    "timeZone": "Europe/Moscow"
+  },
+  {
+    "nationalName": "Rwanda",
+    "calendarId": "en.rw#holiday@group.v.calendar.google.com",
+    "nationalCode": "rw-RW",
+    "timeZone": "Africa/Kigali"
+  },
+  {
+    "nationalName": "Saint Barthélemy",
+    "calendarId": "en.bl#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-BL",
+    "timeZone": "America/St_Barthelemy"
+  },
+  {
+    "nationalName": "Saint Helena",
+    "calendarId": "en.sh#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-SH",
+    "timeZone": "Atlantic/St_Helena"
+  },
+  {
+    "nationalName": "Saint Kitts and Nevis",
+    "calendarId": "en.kn#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-KN",
+    "timeZone": "America/St_Kitts"
+  },
+  {
+    "nationalName": "Saint Lucia",
+    "calendarId": "en.lc#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-LC",
+    "timeZone": "America/St_Lucia"
+  },
+  {
+    "nationalName": "Saint Martin (French part)",
+    "calendarId": "en.mf#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-MF",
+    "timeZone": "America/Marigot"
+  },
+  {
+    "nationalName": "Saint Pierre and Miquelon",
+    "calendarId": "en.pm#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-PM",
+    "timeZone": "America/Miquelon"
+  },
+  {
+    "nationalName": "Saint Vincent and the Grenadines",
+    "calendarId": "en.vc#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-VC",
+    "timeZone": "America/St_Vincent"
+  },
+  {
+    "nationalName": "Samoa",
+    "calendarId": "en.ws#holiday@group.v.calendar.google.com",
+    "nationalCode": "sm-WS",
+    "timeZone": "Pacific/Apia"
+  },
+  {
+    "nationalName": "San Marino",
+    "calendarId": "en.sm#holiday@group.v.calendar.google.com",
+    "nationalCode": "it-SM",
+    "timeZone": "Europe/San_Marino"
+  },
+  {
+    "nationalName": "Sao Tome and Principe",
+    "calendarId": "en.st#holiday@group.v.calendar.google.com",
+    "nationalCode": "pt-ST",
+    "timeZone": "Africa/Sao_Tome"
+  },
+  {
+    "nationalName": "Saudi Arabia",
+    "calendarId": "en.saudiarabian#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-SA",
+    "timeZone": "Asia/Riyadh"
+  },
+  {
+    "nationalName": "Senegal",
+    "calendarId": "en.sn#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-SN",
+    "timeZone": "Africa/Dakar"
+  },
+  {
+    "nationalName": "Serbia",
+    "calendarId": "en.rs#holiday@group.v.calendar.google.com",
+    "nationalCode": "sr-RS",
+    "timeZone": "Europe/Belgrade"
+  },
+  {
+    "nationalName": "Seychelles",
+    "calendarId": "en.sc#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-SC",
+    "timeZone": "Indian/Mahe"
+  },
+  {
+    "nationalName": "Sierra Leone",
+    "calendarId": "en.sl#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-SL",
+    "timeZone": "Africa/Freetown"
+  },
+  {
+    "nationalName": "Singapore",
+    "calendarId": "en.singapore#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-SG",
+    "timeZone": "Asia/Singapore"
+  },
+  {
+    "nationalName": "Sint Maarten (Dutch part)",
+    "calendarId": "en.sx#holiday@group.v.calendar.google.com",
+    "nationalCode": "nl-SX",
+    "timeZone": "America/Lower_Princes"
+  },
+  {
+    "nationalName": "Slovakia",
+    "calendarId": "en.slovak#holiday@group.v.calendar.google.com",
+    "nationalCode": "sk-SK",
+    "timeZone": "Europe/Bratislava"
+  },
+  {
+    "nationalName": "Slovenia",
+    "calendarId": "en.slovenian#holiday@group.v.calendar.google.com",
+    "nationalCode": "sl-SI",
+    "timeZone": "Europe/Ljubljana"
+  },
+  {
+    "nationalName": "Solomon Islands",
+    "calendarId": "en.sb#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-SB",
+    "timeZone": "Pacific/Guadalcanal"
+  },
+  {
+    "nationalName": "Somalia",
+    "calendarId": "en.so#holiday@group.v.calendar.google.com",
+    "nationalCode": "so-SO",
+    "timeZone": "Africa/Mogadishu"
+  },
+  {
+    "nationalName": "South Africa",
+    "calendarId": "en.sa#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-ZA",
+    "timeZone": "Africa/Johannesburg"
+  },
+  {
+    "nationalName": "South Sudan",
+    "calendarId": "en.ss#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-SS",
+    "timeZone": "Africa/Juba"
+  },
+  {
+    "nationalName": "Spain",
+    "calendarId": "en.spain#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-ES",
+    "timeZone": "Europe/Madrid"
+  },
+  {
+    "nationalName": "Sri Lanka",
+    "calendarId": "en.lk#holiday@group.v.calendar.google.com",
+    "nationalCode": "si-LK",
+    "timeZone": "Asia/Colombo"
+  },
+  {
+    "nationalName": "Sudan",
+    "calendarId": "en.sd#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-SD",
+    "timeZone": "Africa/Khartoum"
+  },
+  {
+    "nationalName": "Suriname",
+    "calendarId": "en.sr#holiday@group.v.calendar.google.com",
+    "nationalCode": "nl-SR",
+    "timeZone": "America/Paramaribo"
+  },
+  {
+    "nationalName": "Swaziland",
+    "calendarId": "en.sz#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-SZ",
+    "timeZone": "Africa/Mbabane"
+  },
+  {
+    "nationalName": "Sweden",
+    "calendarId": "en.swedish#holiday@group.v.calendar.google.com",
+    "nationalCode": "sv-SE",
+    "timeZone": "Europe/Stockholm"
+  },
+  {
+    "nationalName": "Switzerland",
+    "calendarId": "en.ch#holiday@group.v.calendar.google.com",
+    "nationalCode": "de-CH",
+    "timeZone": "Europe/Zurich"
+  },
+  {
+    "nationalName": "Syrian Arab Republic",
+    "calendarId": "en.sy#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-SY",
+    "timeZone": "Asia/Damascus"
+  },
+  {
+    "nationalName": "Taiwan",
+    "calendarId": "en.taiwan#holiday@group.v.calendar.google.com",
+    "nationalCode": "zh-TW",
+    "timeZone": "Asia/Taipei"
+  },
+  {
+    "nationalName": "Tajikistan",
+    "calendarId": "en.tj#holiday@group.v.calendar.google.com",
+    "nationalCode": "tg-TJ",
+    "timeZone": "Asia/Dushanbe"
+  },
+  {
+    "nationalName": "Thailand",
+    "calendarId": "en.th#holiday@group.v.calendar.google.com",
+    "nationalCode": "th-TH",
+    "timeZone": "Asia/Bangkok"
+  },
+  {
+    "nationalName": "The Democratic Republic of the Congo",
+    "calendarId": "en.cd#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-CD",
+    "timeZone": "Africa/Kinshasa"
+  },
+  {
+    "nationalName": "The Former Yugoslav Republic of Macedonia",
+    "calendarId": "en.mk#holiday@group.v.calendar.google.com",
+    "nationalCode": "mk-MK",
+    "timeZone": "Europe/Skopje"
+  },
+  {
+    "nationalName": "Timor-Leste",
+    "calendarId": "en.tl#holiday@group.v.calendar.google.com",
+    "nationalCode": "pt-TL",
+    "timeZone": "Asia/Dili"
+  },
+  {
+    "nationalName": "Togo",
+    "calendarId": "en.tg#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-TG",
+    "timeZone": "Africa/Lome"
+  },
+  {
+    "nationalName": "Tonga",
+    "calendarId": "en.to#holiday@group.v.calendar.google.com",
+    "nationalCode": "to-TO",
+    "timeZone": "Pacific/Tongatapu"
+  },
+  {
+    "nationalName": "Trinidad and Tobago",
+    "calendarId": "en.tt#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-TT",
+    "timeZone": "America/Port_of_Spain"
+  },
+  {
+    "nationalName": "Tunisia",
+    "calendarId": "en.tn#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-TN",
+    "timeZone": "Africa/Tunis"
+  },
+  {
+    "nationalName": "Turkey",
+    "calendarId": "en.turkish#holiday@group.v.calendar.google.com",
+    "nationalCode": "tr-TR",
+    "timeZone": "Europe/Istanbul"
+  },
+  {
+    "nationalName": "Turkmenistan",
+    "calendarId": "en.tm#holiday@group.v.calendar.google.com",
+    "nationalCode": "tk-TM",
+    "timeZone": "Asia/Ashgabat"
+  },
+  {
+    "nationalName": "Turks and Caicos Islands",
+    "calendarId": "en.tc#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-TC",
+    "timeZone": "America/Grand_Turk"
+  },
+  {
+    "nationalName": "Tuvalu",
+    "calendarId": "en.tv#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-TV",
+    "timeZone": "Pacific/Funafuti"
+  },
+  {
+    "nationalName": "U.S. Virgin Islands",
+    "calendarId": "en.vi#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-VI",
+    "timeZone": "America/St_Thomas"
+  },
+  {
+    "nationalName": "Uganda",
+    "calendarId": "en.ug#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-UG",
+    "timeZone": "Africa/Kampala"
+  },
+  {
+    "nationalName": "Ukraine",
+    "calendarId": "en.ukrainian#holiday@group.v.calendar.google.com",
+    "nationalCode": "uk-UA",
+    "timeZone": "Europe/Kyiv"
+  },
+  {
+    "nationalName": "United Arab Emirates",
+    "calendarId": "en.ae#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-AE",
+    "timeZone": "Asia/Dubai"
+  },
+  {
+    "nationalName": "United Kingdom",
+    "calendarId": "en.uk#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-GB",
+    "timeZone": "Europe/London"
+  },
+  {
+    "nationalName": "United Republic of Tanzania",
+    "calendarId": "en.tz#holiday@group.v.calendar.google.com",
+    "nationalCode": "sw-TZ",
+    "timeZone": "Africa/Dar_es_Salaam"
+  },
+  {
+    "nationalName": "United States",
+    "calendarId": "en.usa#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-US",
+    "timeZone": "America/New_York"
+  },
+  {
+    "nationalName": "Uruguay",
+    "calendarId": "en.uy#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-UY",
+    "timeZone": "America/Montevideo"
+  },
+  {
+    "nationalName": "Uzbekistan",
+    "calendarId": "en.uz#holiday@group.v.calendar.google.com",
+    "nationalCode": "uz-UZ",
+    "timeZone": "Asia/Tashkent"
+  },
+  {
+    "nationalName": "Vanuatu",
+    "calendarId": "en.vu#holiday@group.v.calendar.google.com",
+    "nationalCode": "bi-VU",
+    "timeZone": "Pacific/Efate"
+  },
+  {
+    "nationalName": "Venezuela",
+    "calendarId": "en.ve#holiday@group.v.calendar.google.com",
+    "nationalCode": "es-VE",
+    "timeZone": "America/Caracas"
+  },
+  {
+    "nationalName": "Vietnam",
+    "calendarId": "en.vietnamese#holiday@group.v.calendar.google.com",
+    "nationalCode": "vi-VN",
+    "timeZone": "Asia/Ho_Chi_Minh"
+  },
+  {
+    "nationalName": "Wallis and Futuna",
+    "calendarId": "en.wf#holiday@group.v.calendar.google.com",
+    "nationalCode": "fr-WF",
+    "timeZone": "Pacific/Wallis"
+  },
+  {
+    "nationalName": "Yemen",
+    "calendarId": "en.ye#holiday@group.v.calendar.google.com",
+    "nationalCode": "ar-YE",
+    "timeZone": "Asia/Aden"
+  },
+  {
+    "nationalName": "Zambia",
+    "calendarId": "en.zm#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-ZM",
+    "timeZone": "Africa/Lusaka"
+  },
+  {
+    "nationalName": "Zimbabwe",
+    "calendarId": "en.zw#holiday@group.v.calendar.google.com",
+    "nationalCode": "en-ZW",
+    "timeZone": "Africa/Harare"
+  }
+]

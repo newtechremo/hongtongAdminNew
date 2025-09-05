@@ -1,0 +1,125 @@
+## 4. TERMS.md 생성 프롬프트
+
+```markdown
+## 📖 TERMS.md 생성 작업
+
+### 목표
+코드에서 사용되는 도메인 용어를 추출하고 일관된 용어 사전을 만듭니다.
+
+### 사전 준비
+1. `/SYSTEM_ARCHITECTURE.md`에서 도메인 용어 확인
+2. 주요 Entity, DTO, Service 파일 목록 작성
+
+### 분석 작업
+
+1. **도메인 용어 추출**
+```bash
+# Entity 파일에서 클래스명 추출
+find . -name "*.entity.ts" -exec grep -h "export class" {} \; | sort | uniq
+
+# DTO 파일에서 용어 추출  
+find . -name "*.dto.ts" -exec grep -h "export class" {} \; | sort | uniq
+
+# Enum 정의 찾기
+find . -name "*.ts" -exec grep -h "export enum" {} \; | sort | uniq
+
+변수명 패턴 분석
+
+bash# 주요 도메인 관련 변수명 패턴
+grep -r "attendance\|safety\|risk\|assessment" --include="*.ts" | grep -E "(const|let|var|interface|type)" | head -20
+
+# 데이터베이스 테이블/컬렉션명
+grep -r "@Entity\|@Schema" --include="*.ts" -A 1
+
+주석에서 한글 용어 찾기
+
+bash# 한글 주석 찾기 (용어 매핑 힌트)
+grep -r "//.*[가-힣]" --include="*.ts" | grep -v node_modules | head -30
+문서 구조
+markdown# 현장통 용어 사전 (Domain Dictionary)
+
+## 1. 핵심 도메인 용어
+
+### 1.1 사용자 관련
+| 한글 | 영문 (코드) | 설명 | 사용 예시 |
+|------|-------------|------|----------|
+| 근로자 | Worker | 현장 작업자 | WorkerEntity, WorkerDto |
+| 안전관리자 | SafetyManager | 안전 관리 책임자 | safety-manager.role.ts |
+| [추출된 용어들] | | | |
+
+### 1.2 안전관리 관련
+| 한글 | 영문 (코드) | 설명 | 사용 예시 |
+|------|-------------|------|----------|
+| 위험성평가 | RiskAssessment | 작업 전 위험 평가 | risk-assessment.entity.ts |
+| TBM | TBM | Tool Box Meeting | tbm.service.ts |
+| [추출된 용어들] | | | |
+
+### 1.3 근태관리 관련
+| 한글 | 영문 (코드) | 설명 | 사용 예시 |
+|------|-------------|------|----------|
+| 출퇴근 | Attendance | 출근/퇴근 기록 | attendance.module.ts |
+| [추출된 용어들] | | | |
+
+## 2. 기술 용어
+| 용어 | 설명 | 컨텍스트 |
+|------|------|----------|
+| DTO | Data Transfer Object | API 요청/응답 |
+| Entity | 데이터베이스 모델 | TypeORM |
+| [기술 용어들] | | |
+
+## 3. 명명 규칙 패턴
+
+### 3.1 파일명 규칙
+- Entity: `*.entity.ts`
+- DTO: `*.dto.ts`
+- Service: `*.service.ts`
+- Controller: `*.controller.ts`
+
+### 3.2 변수명 규칙
+- camelCase: 일반 변수
+- PascalCase: 클래스, 인터페이스
+- UPPER_SNAKE_CASE: 상수
+- kebab-case: 파일명, URL
+
+## 4. 주의사항
+### 4.1 혼용 금지 용어
+- site vs workplace vs tongPlace → **tongPlace** 사용
+- employee vs worker → **worker** 사용
+- [발견된 비일관성]
+
+### 4.2 약어 정의
+| 약어 | 전체 | 사용처 |
+|------|------|---------|
+| TBM | Tool Box Meeting | 안전회의 |
+| PPE | Personal Protective Equipment | 개인보호구 |
+| [프로젝트 약어들] | | |
+
+## 5. 데이터베이스 명명
+### 5.1 테이블명 (MySQL)
+- 복수형 사용: workers, attendances
+- snake_case: risk_assessments
+
+### 5.2 컬렉션명 (MongoDB)
+- 복수형 사용: logs, notifications
+- camelCase: safetyEducations
+특별 지시사항
+
+한글↔영문 매핑 추론
+
+주석에서 힌트 찾기
+변수명 컨텍스트로 추론
+불확실한 경우 [확인필요] 표시
+
+
+일관성 검사
+
+같은 개념에 다른 용어 사용 발견 시 명시
+권장 용어 제안
+
+
+
+품질 기준
+
+정확성: 실제 코드 사용 예시 포함
+완전성: 주요 도메인 용어 90% 이상 커버
+실용성: 개발자가 즉시 참조 가능

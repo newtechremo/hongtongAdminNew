@@ -1,0 +1,52 @@
+import { FindOptionsSelect } from 'typeorm';
+import { PartnerCompanyPermissionProfile } from '../entities/partner-company-permission-profile.entity';
+
+export const PartnerCompanyPermissionProfileDefaultSelect: FindOptionsSelect<PartnerCompanyPermissionProfile> =
+  {
+    uuid: true,
+    createdAt: true,
+    updatedAt: true,
+    deletedAt: true,
+    state: true,
+    affiliation: true,
+    phone: true,
+    locale: true,
+    name: true,
+    birthDay: true,
+    gender: true,
+    nationality: true,
+    address: true,
+    addressDetail: true,
+    representativeIndustry: true,
+    career: true,
+    emergencyContactName: true,
+    emergencyContactGender: true,
+    emergencyContactRelation: true,
+    emergencyContactPhone: true,
+    emergencyContactLocale: true,
+    bloodType: true,
+    dailySmoking: true,
+    weeklyDrinking: true,
+    oneTimeAlcoholDrink: true,
+    careerDisclosureStatus: true,
+    highestBloodPressure: true,
+    lowestBloodPressure: true,
+    underlyingDiseases: true,
+    profileImg: true,
+    profileImg_thumbnail: true,
+    signature: true,
+    signature_thumbnail: true,
+    userUUID: true,
+    partnerCompanyUUID: true,
+  };
+export const PartnerCompanyPermissionProfileSelectForSendEmergencySiren: FindOptionsSelect<PartnerCompanyPermissionProfile> =
+  {
+    uuid: true,
+    createdAt: true,
+    updatedAt: true,
+    deletedAt: true,
+    state: true,
+    userUUID: true,
+    partnerCompanyUUID: true,
+    phone: true,
+  };

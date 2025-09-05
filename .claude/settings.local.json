@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(node:*)",
+      "Bash(grep:*)",
+      "Bash(python3:*)",
+      "Bash(npm start)",
+      "Bash(npm run start:local:*)",
+      "Bash(npm install)",
+      "Bash(PORT=3001 npm run start:local)",
+      "Bash(npm run build:*)",
+      "Bash(npm install:*)",
+      "Bash(curl:*)",
+      "Bash(/dev/null)",
+      "Bash(API_BASE_URL=\"http://localhost:3001\" node test-complete-e2e.js)",
+      "Bash(API_BASE_URL=\"http://localhost:3001\" node test-api-endpoints.js)",
+      "Bash(PORT=3000 npm run start:local)",
+      "Bash(PORT=3002 npm run start:local)",
+      "Bash(npm run start:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git reset:*)",
+      "Bash(git init:*)",
+      "Read(///**)",
+      "Bash(find:*)",
+      "Bash(lsof:*)",
+      "Bash(sed:*)",
+      "Bash(awk:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

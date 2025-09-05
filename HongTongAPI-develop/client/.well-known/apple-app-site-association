@@ -1,0 +1,10 @@
+{
+    "applinks": {
+        "details": [
+            {
+                "appIDs": ["6480398386.com.tongpeoples.user","7PAHZ447D3.com.tongpeoples.user"],
+                "paths": ["*"]
+            }
+        ]
+    }
+}
